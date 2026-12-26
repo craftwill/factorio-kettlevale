@@ -1,0 +1,7085 @@
+{
+ "phases": [
+  {
+   "n": 1,
+   "id": "hearth",
+   "name": "Hearth and Grain",
+   "goal": "country-loaf",
+   "color": "#d9973f",
+   "story": "An abandoned valley full of old kitchens. Wild wheat still grows, and dented copper pots lie in the grass. You start with bare hands and end with a bakery that runs by itself.",
+   "problem": "Two loops to learn: spare bran from the mill can fuel the ovens, and the sourdough starter has to feed itself before it feeds the dough."
+  },
+  {
+   "n": 2,
+   "id": "dairy",
+   "name": "Dairy and Orchard",
+   "goal": "orchard-tart",
+   "color": "#c8553d",
+   "story": "Line shafts bring turning power. Cows eat the bran you used to burn, their compost feeds the orchard, and the prunings feed the fires.",
+   "problem": "Fluids that split in two. A churn always gives cream and skimmed milk, but a tart needs twice as much cream. Cheese and the cows have to take what is left."
+  },
+  {
+   "n": 3,
+   "id": "confectionery",
+   "name": "The Confectionery",
+   "goal": "praline-box",
+   "color": "#7a4427",
+   "story": "Sugar beet, glasshouse cocoa and roasted hazelnuts. Copper pans, granite rollers and melted chocolate in pipes.",
+   "problem": "Moulds that go round. Every four pralines leave one sticky mould to wash and send back. Too few and the table waits, too many and the return lane jams."
+  },
+  {
+   "n": 4,
+   "id": "banquet",
+   "name": "The Grand Banquet",
+   "goal": "banquet-cake",
+   "color": "#b8862b",
+   "story": "Eggs, vanilla, cherries and very large mixers. Then one long table for the whole valley.",
+   "problem": "Scale and surges. The cake uses every earlier chain at once, and four different menus end with coffee and tea."
+  }
+ ],
+ "fluids": {
+  "spring-water": {
+   "name": "Spring water",
+   "color": "#7fb6c9",
+   "phase": 1,
+   "n": 1
+  },
+  "wort": {
+   "name": "Wort",
+   "color": "#a8672a",
+   "phase": 1,
+   "n": 2
+  },
+  "apple-must": {
+   "name": "Apple must",
+   "color": "#d6a03c",
+   "phase": 2,
+   "n": 3
+  },
+  "young-cider": {
+   "name": "Young cider",
+   "color": "#e6b84f",
+   "phase": 2,
+   "n": 4
+  },
+  "milk": {
+   "name": "Milk",
+   "color": "#f7f1e2",
+   "phase": 2,
+   "n": 5
+  },
+  "cream": {
+   "name": "Cream",
+   "color": "#fbe9bf",
+   "phase": 2,
+   "n": 6
+  },
+  "skimmed-milk": {
+   "name": "Skimmed milk",
+   "color": "#dfe7ea",
+   "phase": 2,
+   "n": 7
+  },
+  "beet-syrup": {
+   "name": "Beet syrup",
+   "color": "#c9812b",
+   "phase": 3,
+   "n": 8
+  },
+  "chocolate": {
+   "name": "Melted chocolate",
+   "color": "#4a2413",
+   "phase": 3,
+   "n": 9
+  },
+  "beet-wash": {
+   "name": "Beet wash",
+   "color": "#b9853f",
+   "phase": 3,
+   "n": 10
+  },
+  "raw-spirit": {
+   "name": "Raw spirit",
+   "color": "#e4ecec",
+   "phase": 3,
+   "n": 11
+  },
+  "tails": {
+   "name": "Tails",
+   "color": "#cfd2c2",
+   "phase": 3,
+   "n": 12
+  },
+  "grape-must": {
+   "name": "Grape must",
+   "color": "#9a4a63",
+   "phase": 4,
+   "n": 13
+  },
+  "base-wine": {
+   "name": "Still wine",
+   "color": "#ecd98a",
+   "phase": 4,
+   "n": 14
+  },
+  "cake-batter": {
+   "name": "Cake batter",
+   "color": "#f0cf83",
+   "phase": 4,
+   "n": 15
+  },
+  "vanilla-cream": {
+   "name": "Vanilla cream",
+   "color": "#fdf0cd",
+   "phase": 4,
+   "n": 16
+  }
+ },
+ "items": {
+  "wheat": {
+   "name": "Wheat sheaf",
+   "group": "raw",
+   "stack": 100,
+   "phase": 1,
+   "look": "A tied sheaf of golden ears",
+   "n": 1
+  },
+  "salt": {
+   "name": "Rock salt",
+   "group": "raw",
+   "stack": 100,
+   "phase": 1,
+   "look": "Pink and white salt crystals",
+   "n": 2
+  },
+  "fieldstone": {
+   "name": "Fieldstone",
+   "group": "raw",
+   "stack": 50,
+   "phase": 1,
+   "look": "Three rounded grey stones with moss",
+   "n": 3
+  },
+  "old-kitchenware": {
+   "name": "Old copper pots",
+   "group": "raw",
+   "stack": 50,
+   "phase": 1,
+   "look": "A dented copper pot with a bent ladle",
+   "n": 4
+  },
+  "firewood": {
+   "name": "Firewood",
+   "group": "raw",
+   "stack": 100,
+   "phase": 1,
+   "look": "Split logs with pale heartwood",
+   "fuel": 4.0,
+   "n": 5
+  },
+  "sugar-beet": {
+   "name": "Sugar beet",
+   "group": "raw",
+   "stack": 100,
+   "phase": 3,
+   "look": "A pale fat root with green leaves",
+   "n": 6
+  },
+  "plank": {
+   "name": "Plank",
+   "group": "parts",
+   "stack": 100,
+   "phase": 1,
+   "look": "Two sawn boards",
+   "fuel": 1.5,
+   "n": 7
+  },
+  "hearth-brick": {
+   "name": "Hearth brick",
+   "group": "parts",
+   "stack": 100,
+   "phase": 1,
+   "look": "Stacked red bricks with worn corners",
+   "n": 8
+  },
+  "copper-sheet": {
+   "name": "Copper sheet",
+   "group": "parts",
+   "stack": 100,
+   "phase": 1,
+   "look": "Two hammered copper sheets",
+   "n": 9
+  },
+  "crank": {
+   "name": "Crank",
+   "group": "parts",
+   "stack": 100,
+   "phase": 1,
+   "look": "A copper gear with a wooden handle",
+   "n": 10
+  },
+  "kitchen-timer": {
+   "name": "Kitchen timer",
+   "group": "parts",
+   "stack": 200,
+   "phase": 1,
+   "look": "A round wind-up timer with a dial",
+   "n": 11
+  },
+  "mixer-motor": {
+   "name": "Mixer motor",
+   "group": "parts",
+   "stack": 50,
+   "phase": 2,
+   "look": "A cream enamel motor with a copper shaft",
+   "n": 12
+  },
+  "salt-glass": {
+   "name": "Salt glass",
+   "group": "parts",
+   "stack": 100,
+   "phase": 3,
+   "look": "Clear thick panes with a green edge",
+   "n": 13
+  },
+  "thermostat": {
+   "name": "Thermostat",
+   "group": "parts",
+   "stack": 200,
+   "phase": 3,
+   "look": "A brass dial thermometer",
+   "n": 14
+  },
+  "fine-china": {
+   "name": "Fine china",
+   "group": "parts",
+   "stack": 100,
+   "phase": 4,
+   "look": "White plates with a gold rim",
+   "n": 15
+  },
+  "praline-mould": {
+   "name": "Praline mould",
+   "group": "parts",
+   "stack": 50,
+   "phase": 3,
+   "look": "A clean copper tray with six hollows",
+   "n": 16
+  },
+  "used-mould": {
+   "name": "Sticky mould",
+   "group": "parts",
+   "stack": 50,
+   "phase": 3,
+   "look": "The same tray smeared with chocolate",
+   "n": 17
+  },
+  "gift-box": {
+   "name": "Gift box",
+   "group": "parts",
+   "stack": 100,
+   "phase": 3,
+   "look": "A cream box with a red ribbon",
+   "n": 18
+  },
+  "flour": {
+   "name": "Flour",
+   "group": "food",
+   "stack": 100,
+   "phase": 1,
+   "look": "An open paper sack of flour",
+   "n": 19
+  },
+  "bran": {
+   "name": "Bran",
+   "group": "food",
+   "stack": 100,
+   "phase": 1,
+   "look": "A small heap of brown flakes",
+   "fuel": 1.5,
+   "n": 20
+  },
+  "levain": {
+   "name": "Sourdough starter",
+   "group": "food",
+   "stack": 50,
+   "phase": 1,
+   "look": "A jar of bubbling starter",
+   "n": 21
+  },
+  "dough": {
+   "name": "Dough",
+   "group": "food",
+   "stack": 50,
+   "phase": 1,
+   "look": "A smooth floured ball of dough",
+   "n": 22
+  },
+  "country-loaf": {
+   "name": "Country Loaf",
+   "group": "course",
+   "stack": 200,
+   "phase": 1,
+   "look": "A round scored loaf with a dark crust",
+   "n": 23
+  },
+  "compost": {
+   "name": "Compost",
+   "group": "food",
+   "stack": 50,
+   "phase": 2,
+   "look": "Dark crumbly soil with a sprout",
+   "fuel": 1.0,
+   "n": 24
+  },
+  "butter": {
+   "name": "Butter",
+   "group": "food",
+   "stack": 50,
+   "phase": 2,
+   "look": "A yellow block with two slices cut",
+   "n": 25
+  },
+  "cheese": {
+   "name": "Farm cheese",
+   "group": "food",
+   "stack": 100,
+   "phase": 2,
+   "look": "A wheel with one wedge cut out",
+   "n": 26
+  },
+  "apple": {
+   "name": "Apples",
+   "group": "food",
+   "stack": 50,
+   "phase": 2,
+   "look": "Two red apples with a leaf",
+   "n": 27
+  },
+  "pastry": {
+   "name": "Pastry",
+   "group": "food",
+   "stack": 50,
+   "phase": 2,
+   "look": "A folded sheet of layered pastry",
+   "n": 28
+  },
+  "raw-tart": {
+   "name": "Unbaked tart",
+   "group": "food",
+   "stack": 50,
+   "phase": 2,
+   "look": "A pale tart with raw apple slices",
+   "n": 29
+  },
+  "orchard-tart": {
+   "name": "Orchard Tart",
+   "group": "course",
+   "stack": 200,
+   "phase": 2,
+   "look": "A glazed apple tart with a browned rim",
+   "n": 30
+  },
+  "beet-pulp": {
+   "name": "Beet pulp",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Pale shredded beet",
+   "fuel": 1.0,
+   "n": 31
+  },
+  "sugar": {
+   "name": "Sugar",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "White cubes and loose crystals",
+   "n": 32
+  },
+  "caramel": {
+   "name": "Caramel",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Glossy amber squares",
+   "n": 33
+  },
+  "hazelnut": {
+   "name": "Hazelnuts",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Three round nuts in their shells",
+   "n": 34
+  },
+  "roasted-hazelnut": {
+   "name": "Roasted hazelnuts",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Peeled golden nuts",
+   "n": 35
+  },
+  "cocoa-pod": {
+   "name": "Cocoa pods",
+   "group": "food",
+   "stack": 50,
+   "phase": 3,
+   "look": "A ridged orange pod, one half open",
+   "n": 36
+  },
+  "roasted-cocoa": {
+   "name": "Roasted cocoa",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Dark shiny beans",
+   "n": 37
+  },
+  "praline": {
+   "name": "Praline",
+   "group": "food",
+   "stack": 100,
+   "phase": 3,
+   "look": "Two chocolates with a drizzle and a nut",
+   "n": 38
+  },
+  "praline-box": {
+   "name": "Praline Box",
+   "group": "course",
+   "stack": 200,
+   "phase": 3,
+   "look": "An open box of six chocolates",
+   "n": 39
+  },
+  "egg": {
+   "name": "Eggs",
+   "group": "food",
+   "stack": 50,
+   "phase": 4,
+   "look": "Three brown and white eggs",
+   "n": 40
+  },
+  "cherry": {
+   "name": "Cherries",
+   "group": "food",
+   "stack": 100,
+   "phase": 4,
+   "look": "A pair of dark cherries on a stem",
+   "n": 41
+  },
+  "vanilla": {
+   "name": "Vanilla",
+   "group": "food",
+   "stack": 100,
+   "phase": 4,
+   "look": "Two black pods and a white flower",
+   "n": 42
+  },
+  "cherry-jam": {
+   "name": "Cherry jam",
+   "group": "food",
+   "stack": 50,
+   "phase": 4,
+   "look": "A jar with a cloth lid",
+   "n": 43
+  },
+  "sponge": {
+   "name": "Sponge cake",
+   "group": "food",
+   "stack": 50,
+   "phase": 4,
+   "look": "Two golden round layers",
+   "n": 44
+  },
+  "banquet-cake": {
+   "name": "Banquet Cake",
+   "group": "course",
+   "stack": 200,
+   "phase": 4,
+   "look": "A three-tier cake with cream, cherries and chocolate drips",
+   "n": 45
+  },
+  "malt": {
+   "name": "Malt",
+   "group": "food",
+   "stack": 100,
+   "phase": 1,
+   "look": "A scoop of toasted sprouted grain",
+   "n": 46
+  },
+  "draff": {
+   "name": "Spent grain",
+   "group": "food",
+   "stack": 100,
+   "phase": 1,
+   "look": "A wet steaming heap of brewed husks",
+   "fuel": 1.0,
+   "n": 47
+  },
+  "clay-jug": {
+   "name": "Clay jug",
+   "group": "parts",
+   "stack": 100,
+   "phase": 1,
+   "look": "A salt-glazed jug with a handle",
+   "n": 48
+  },
+  "valley-ale": {
+   "name": "Valley Ale",
+   "group": "drink",
+   "stack": 200,
+   "phase": 1,
+   "look": "A clay mug of amber ale with a thick head of foam",
+   "n": 49
+  },
+  "pomace": {
+   "name": "Pomace",
+   "group": "food",
+   "stack": 100,
+   "phase": 2,
+   "look": "A pressed cake of fruit skins",
+   "fuel": 1.0,
+   "n": 50
+  },
+  "cellar-cider": {
+   "name": "Cellar Cider",
+   "group": "drink",
+   "stack": 200,
+   "phase": 2,
+   "look": "A stoneware jug and a glass of golden cider, half an apple beside it",
+   "n": 51
+  },
+  "glass-bottle": {
+   "name": "Glass bottle",
+   "group": "parts",
+   "stack": 100,
+   "phase": 3,
+   "look": "An empty dark green bottle",
+   "n": 52
+  },
+  "beet-rum": {
+   "name": "Beet Rum",
+   "group": "drink",
+   "stack": 200,
+   "phase": 3,
+   "look": "A squat bottle of dark rum with a wax seal",
+   "n": 53
+  },
+  "grape": {
+   "name": "Grapes",
+   "group": "food",
+   "stack": 50,
+   "phase": 4,
+   "look": "A heavy bunch of dark grapes with bloom and one leaf",
+   "n": 54
+  },
+  "cherry-liqueur": {
+   "name": "Cherry Chocolate Liqueur",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "A cut-glass decanter of dark red liqueur, two cherries at its foot",
+   "n": 55
+  },
+  "valley-sparkling": {
+   "name": "Valley Sparkling",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "A gold-necked green bottle and a tall glass full of fine bubbles",
+   "n": 56
+  },
+  "coin": {
+   "name": "Market coin",
+   "group": "trade",
+   "stack": 1000,
+   "phase": 1,
+   "look": "Three stamped gold coins with a wheat ear",
+   "n": 57
+  },
+  "tea-leaf": {
+   "name": "Wild tea leaves",
+   "group": "raw",
+   "stack": 150,
+   "phase": 2,
+   "look": "Three pointed leaves and an unopened tip",
+   "n": 58
+  },
+  "rolled-tea": {
+   "name": "Rolled tea",
+   "group": "food",
+   "stack": 200,
+   "phase": 2,
+   "look": "Twists of oxidised tea in a bamboo tray",
+   "n": 59
+  },
+  "coffee-cherry": {
+   "name": "Coffee cherries",
+   "group": "raw",
+   "stack": 80,
+   "phase": 3,
+   "look": "Ripe red berries in tight bunches on a branch",
+   "n": 60
+  },
+  "green-coffee": {
+   "name": "Washed beans",
+   "group": "food",
+   "stack": 200,
+   "phase": 3,
+   "look": "Pale beans in a wooden scoop",
+   "n": 61
+  },
+  "roasted-coffee": {
+   "name": "Roasted coffee",
+   "group": "food",
+   "stack": 200,
+   "phase": 3,
+   "look": "Split dark beans spilling from a sack",
+   "n": 62
+  },
+  "green-tea": {
+   "name": "Green tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 2,
+   "look": "A celadon bowl with two fresh leaves",
+   "n": 63
+  },
+  "black-tea": {
+   "name": "Black tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 2,
+   "look": "Amber tea in a handled glass with pierced brass",
+   "n": 64
+  },
+  "apple-tea": {
+   "name": "Apple tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 2,
+   "look": "A red stoneware cup and a green apple slice",
+   "n": 65
+  },
+  "milk-tea": {
+   "name": "Milk tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 2,
+   "look": "Creamy tea in a blue pouring jug",
+   "n": 66
+  },
+  "cherry-tea": {
+   "name": "Cherry tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "A ruby infusion and two cherries on the rim",
+   "n": 67
+  },
+  "blossom-tea": {
+   "name": "Vanilla blossom tea",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "A flowered teapot with a pale vanilla orchid",
+   "n": 68
+  },
+  "espresso": {
+   "name": "Espresso",
+   "group": "drink",
+   "stack": 200,
+   "phase": 3,
+   "look": "A black demitasse with crema and roasted beans",
+   "n": 69
+  },
+  "milk-coffee": {
+   "name": "Milk coffee",
+   "group": "drink",
+   "stack": 200,
+   "phase": 3,
+   "look": "A tall layered glass of pale coffee and foam",
+   "n": 70
+  },
+  "mocha": {
+   "name": "Mocha",
+   "group": "drink",
+   "stack": 200,
+   "phase": 3,
+   "look": "A cocoa cup with cream and chocolate curls",
+   "n": 71
+  },
+  "caramel-coffee": {
+   "name": "Caramel coffee",
+   "group": "drink",
+   "stack": 200,
+   "phase": 3,
+   "look": "A copper mug with caramel drizzled over foam",
+   "n": 72
+  },
+  "vanilla-coffee": {
+   "name": "Vanilla cream coffee",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "An ivory cup with piped cream and black vanilla pods",
+   "n": 73
+  },
+  "spirit-coffee": {
+   "name": "Stillhouse coffee",
+   "group": "drink",
+   "stack": 200,
+   "phase": 4,
+   "look": "Dark coffee under a collar of cream in a stemmed glass",
+   "n": 74
+  }
+ },
+ "machines": {
+  "gatherer": {
+   "name": "Gatherer",
+   "size": 3,
+   "phase": 1,
+   "kind": "drill",
+   "look": "A wooden reel with copper teeth sweeps the ground in front of a collection bin.",
+   "kw": 90,
+   "power": "burn",
+   "speed": 0.5,
+   "moves": "The reel turns, the rakes dip into the ground and lift",
+   "n": 1
+  },
+  "kiln": {
+   "name": "Clay kiln",
+   "size": 2,
+   "phase": 1,
+   "kind": "kiln",
+   "look": "A clay dome with an iron door and a glowing firebox.",
+   "kw": 90,
+   "power": "burn",
+   "speed": 1,
+   "cats": [
+    "kiln"
+   ],
+   "moves": "The firebox glows and smoke rises from the top",
+   "n": 2
+  },
+  "millstone": {
+   "name": "Millstone",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "A granite runner stone rolls round a stone bed while a wooden hopper shakes grain under it.",
+   "kw": 75,
+   "power": "burn",
+   "speed": 1,
+   "cats": [
+    "milling"
+   ],
+   "moves": "The runner stone turns and the hopper shakes",
+   "n": 3
+  },
+  "kneader": {
+   "name": "Kneading trough",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "Two geared hooks knead dough in a wooden trough.",
+   "kw": 75,
+   "power": "burn",
+   "speed": 1,
+   "cats": [
+    "kneading"
+   ],
+   "fluid_in": 1,
+   "moves": "The hooks turn and the dough folds around them",
+   "n": 4
+  },
+  "brick-oven": {
+   "name": "Brick oven",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "A domed brick oven with an arched glowing mouth, loaves on the stone and a peel leaning beside it.",
+   "kw": 120,
+   "power": "burn",
+   "speed": 1,
+   "cats": [
+    "baking"
+   ],
+   "moves": "Fire moves behind the loaves, smoke leaves the chimney",
+   "n": 5
+  },
+  "tasting-table": {
+   "name": "Tasting table",
+   "size": 3,
+   "phase": 1,
+   "kind": "lab",
+   "look": "A round table set for one with a silver cloche, a candle and an open notebook.",
+   "power": "free",
+   "speed": 1,
+   "moves": "The cloche lifts to reveal a loaf and the candle flickers",
+   "n": 6
+  },
+  "spring-pump": {
+   "name": "Spring pump",
+   "size": 1,
+   "phase": 1,
+   "kind": "pump",
+   "look": "A blue hand pump with a long lever, a curved spout and a wooden bucket.",
+   "rate": 1200,
+   "n": 7
+  },
+  "tinkers-bench": {
+   "name": "Tinker's bench",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "A workbench with a vice, a small hammer on a cam and shelves of cranks.",
+   "kw": 75,
+   "power": "burn",
+   "speed": 0.75,
+   "cats": [
+    "crafting"
+   ],
+   "moves": "The cam lifts the hammer and drops it on the copper",
+   "n": 8
+  },
+  "market-stall": {
+   "name": "Market stall",
+   "size": 3,
+   "phase": 1,
+   "kind": "sell",
+   "look": "A red and cream striped awning over crates of goods, with a swinging brass scale.",
+   "kw": 5,
+   "power": "free",
+   "speed": 1,
+   "cats": [
+    "selling"
+   ],
+   "moves": "The scale tips and the awning edge moves in the wind",
+   "n": 9
+  },
+  "range-engine": {
+   "name": "Stove engine",
+   "size": 3,
+   "phase": 2,
+   "kind": "generator",
+   "look": "A black iron kitchen range that boils a copper boiler and turns a spoked flywheel.",
+   "kw": 900,
+   "power": "burn",
+   "moves": "The flywheel turns, the piston rod follows it, fire shows behind the grate",
+   "n": 10
+  },
+  "powered-gatherer": {
+   "name": "Powered gatherer",
+   "size": 3,
+   "phase": 2,
+   "kind": "drill",
+   "look": "The gatherer in enamel and copper, with a double reel.",
+   "kw": 120,
+   "power": "line",
+   "speed": 1,
+   "moves": "Two reels turn against each other",
+   "n": 11
+  },
+  "dairy-barn": {
+   "name": "Dairy barn",
+   "size": 5,
+   "phase": 2,
+   "kind": "oven",
+   "look": "Two cows feed in the fenced yard of a red barn. A copper pipe links the barn to a milk tank.",
+   "kw": 100,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "dairy"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 1,
+   "moves": "The cows chew and flick their ears, milk pulses in the glass",
+   "n": 12
+  },
+  "churn": {
+   "name": "Barrel churn",
+   "size": 3,
+   "phase": 2,
+   "kind": "oven",
+   "look": "A banded oak barrel turns end over end on an iron stand over a copper tray.",
+   "kw": 90,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "churning",
+    "washing"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 2,
+   "moves": "The barrel turns end over end",
+   "n": 13
+  },
+  "cheese-press": {
+   "name": "Cheese press",
+   "size": 3,
+   "phase": 2,
+   "kind": "oven",
+   "look": "Two screw presses squeeze wheels of cheese on an oak board. A pail catches the whey.",
+   "kw": 90,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "pressing"
+   ],
+   "fluid_in": 1,
+   "moves": "The screws wind down and up, whey drips",
+   "n": 14
+  },
+  "orchard": {
+   "name": "Orchard plot",
+   "size": 5,
+   "phase": 2,
+   "kind": "oven",
+   "look": "Four trees flank a stone water channel inside a square fence.",
+   "kw": 40,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "orchard"
+   ],
+   "fluid_in": 1,
+   "moves": "Branches and fruit sway over the channel",
+   "n": 15
+  },
+  "pastry-table": {
+   "name": "Pastry table",
+   "size": 3,
+   "phase": 2,
+   "kind": "oven",
+   "look": "A marble table with a heavy rolling pin on rails, floured and set with tart rings.",
+   "kw": 100,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "pastry"
+   ],
+   "moves": "The pin rolls from end to end over the pastry",
+   "n": 16
+  },
+  "sugar-boiler": {
+   "name": "Sugar boiler",
+   "size": 3,
+   "phase": 3,
+   "kind": "oven",
+   "look": "A paddle sweeps through bubbling syrup in a broad copper pan on a brick hearth.",
+   "kw": 180,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "boiling"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 1,
+   "moves": "The paddle turns through the syrup and bubbles burst",
+   "n": 17
+  },
+  "glasshouse": {
+   "name": "Glasshouse",
+   "size": 5,
+   "phase": 3,
+   "kind": "oven",
+   "look": "A glass roof shelters trees laden with pods. Hinged vents sit on both slopes.",
+   "kw": 200,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "glasshouse"
+   ],
+   "fluid_in": 1,
+   "moves": "The vents tilt and the branches sway",
+   "n": 18
+  },
+  "roaster": {
+   "name": "Drum roaster",
+   "size": 3,
+   "phase": 3,
+   "kind": "oven",
+   "look": "A perforated steel drum full of beans turns over blue flames, a round cooling tray in front.",
+   "kw": 180,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "roasting"
+   ],
+   "moves": "The drum turns, the arm sweeps the cooling tray",
+   "n": 19
+  },
+  "conche": {
+   "name": "Chocolate conche",
+   "size": 3,
+   "phase": 3,
+   "kind": "oven",
+   "look": "Two granite rollers push glossy waves of chocolate round a copper-rimmed bowl.",
+   "kw": 220,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "conching"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 1,
+   "moves": "The rollers circle and the chocolate folds behind them",
+   "n": 20
+  },
+  "chocolatier": {
+   "name": "Chocolatier's table",
+   "size": 3,
+   "phase": 3,
+   "kind": "oven",
+   "look": "A curtain of chocolate falls over a row of pralines moving on a wire belt.",
+   "kw": 150,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "chocolate-work"
+   ],
+   "fluid_in": 1,
+   "moves": "Pralines pass under the falling curtain",
+   "n": 21
+  },
+  "import-store": {
+   "name": "Import store",
+   "size": 4,
+   "phase": 2,
+   "kind": "oven",
+   "look": "A brick warehouse with green doors and a hoist above an open hatch.",
+   "kw": 60,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "importing"
+   ],
+   "moves": "The hoist lifts a sack out of the hatch and carries it inside",
+   "n": 22
+  },
+  "export-store": {
+   "name": "Export store",
+   "size": 4,
+   "phase": 4,
+   "kind": "sell",
+   "look": "A tiled roof and a striped awning shelter a ramp leading to a covered cart.",
+   "kw": 60,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "exporting"
+   ],
+   "moves": "Crates roll down the ramp and lift the flaps of the awning",
+   "n": 23
+  },
+  "hen-house": {
+   "name": "Hen house",
+   "size": 3,
+   "phase": 4,
+   "kind": "oven",
+   "look": "Four hens gather around a blue coop with a ramp, a water dish and a nest of three eggs.",
+   "kw": 40,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "hens"
+   ],
+   "fluid_in": 1,
+   "moves": "Three hens peck at grain while a fourth looks around from the ramp",
+   "n": 24
+  },
+  "stand-mixer": {
+   "name": "Grand mixer",
+   "size": 4,
+   "phase": 4,
+   "kind": "oven",
+   "look": "A huge mint enamel stand mixer. Its whisk circles in a steel bowl of batter.",
+   "kw": 350,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "mixing"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 1,
+   "moves": "The whisk spins and circles round the bowl",
+   "n": 25
+  },
+  "tunnel-oven": {
+   "name": "Tunnel oven",
+   "size": 5,
+   "phase": 4,
+   "kind": "oven",
+   "look": "A long steel and enamel oven, trays gliding past a row of glowing windows.",
+   "kw": 600,
+   "power": "line",
+   "speed": 4,
+   "cats": [
+    "baking",
+    "sponge-baking"
+   ],
+   "fluid_in": 1,
+   "moves": "Trays pass the windows from left to right",
+   "n": 26
+  },
+  "decorating-table": {
+   "name": "Decorating table",
+   "size": 4,
+   "phase": 4,
+   "kind": "oven",
+   "look": "A turning stand with a three-tier cake and three piping arms around it.",
+   "kw": 250,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "decorating"
+   ],
+   "fluid_in": 2,
+   "moves": "The cake turns and the piping bags dip",
+   "n": 27
+  },
+  "grand-banquet": {
+   "name": "The Grand Banquet",
+   "size": 9,
+   "phase": 4,
+   "kind": "banquet",
+   "look": "A U-shaped table with place settings, candles and strings of lanterns. It fills dish by dish.",
+   "kw": 2000,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "banquet"
+   ],
+   "moves": "Lanterns sway, candles flicker, dishes appear as courses are served",
+   "n": 28
+  },
+  "brew-kettle": {
+   "name": "Brewing kettle",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "A copper kettle on a brick hearth, with an open hood and a paddle in the wort.",
+   "kw": 90,
+   "power": "burn",
+   "speed": 1,
+   "cats": [
+    "brewing"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 1,
+   "moves": "The paddle turns through the wort as bubbles rise and burst",
+   "n": 29
+  },
+  "fermenting-tub": {
+   "name": "Fermenting tub",
+   "size": 3,
+   "phase": 1,
+   "kind": "oven",
+   "look": "A wide open oak tub, bound in copper, under a slowly heaving cap of cream foam.",
+   "power": "free",
+   "speed": 1,
+   "cats": [
+    "fermenting"
+   ],
+   "fluid_in": 2,
+   "fluid_out": 1,
+   "moves": "The foam swells and sinks, bubbles rise and burst",
+   "n": 30
+  },
+  "fruit-press": {
+   "name": "Fruit press",
+   "size": 3,
+   "phase": 2,
+   "kind": "oven",
+   "look": "A screw and handwheel drive a wooden plate into a slatted basket. Juice collects in a stone trough.",
+   "kw": 100,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "fruit-pressing"
+   ],
+   "fluid_in": 0,
+   "fluid_out": 1,
+   "moves": "The wheel turns, the plate sinks into the fruit and juice runs faster",
+   "n": 31
+  },
+  "barrel-cellar": {
+   "name": "Barrel cellar",
+   "size": 5,
+   "phase": 2,
+   "kind": "oven",
+   "look": "Five oak barrels sit in two rows under a stone arch cut into a grassy bank.",
+   "kw": 30,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "ageing"
+   ],
+   "fluid_in": 2,
+   "moves": "A lantern swings above the barrels and the central tap drips",
+   "n": 32
+  },
+  "pot-still": {
+   "name": "Copper still",
+   "size": 4,
+   "phase": 3,
+   "kind": "oven",
+   "look": "A curved copper neck leads from the pot into a cooling coil. Clear spirit runs into a glass safe.",
+   "kw": 260,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "distilling"
+   ],
+   "fluid_in": 1,
+   "fluid_out": 2,
+   "moves": "A pulley turns behind the pot and spirit runs into the safe",
+   "n": 33
+  },
+  "vineyard": {
+   "name": "Vineyard",
+   "size": 5,
+   "phase": 4,
+   "kind": "oven",
+   "look": "Four rows of vines hang heavy with dark grapes on either side of a stone path.",
+   "kw": 40,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "vineyard"
+   ],
+   "fluid_in": 1,
+   "moves": "Leaves sway and water drips from copper irrigation lines",
+   "n": 34
+  },
+  "riddling-rack": {
+   "name": "Riddling rack",
+   "size": 4,
+   "phase": 4,
+   "kind": "oven",
+   "look": "Two leaning oak boards full of dark bottles, neck down. A brass comb gives each row a quarter turn.",
+   "kw": 120,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "riddling"
+   ],
+   "fluid_in": 2,
+   "moves": "The comb travels along the board and the bottles turn row by row",
+   "n": 35
+  },
+  "conveyor": {
+   "name": "Canvas conveyor",
+   "size": 1,
+   "phase": 1,
+   "kind": "belt",
+   "look": "Floured canvas over wooden rollers between copper rails.",
+   "speed": 0.03125,
+   "n": 36
+  },
+  "cellar-chute": {
+   "name": "Underfloor conveyor",
+   "size": 1,
+   "phase": 1,
+   "kind": "under",
+   "look": "A wooden hatch that leads the canvas under the floor.",
+   "speed": 0.03125,
+   "reach": 8,
+   "n": 37
+  },
+  "sorting-gate": {
+   "name": "Conveyor splitter",
+   "size": 2,
+   "phase": 1,
+   "kind": "splitter",
+   "look": "A copper cover spans two canvas conveyors, with a brass gear on top.",
+   "speed": 0.03125,
+   "n": 38
+  },
+  "marble-conveyor": {
+   "name": "Marble conveyor",
+   "size": 1,
+   "phase": 3,
+   "kind": "belt",
+   "look": "Pale slats between white rails with brass trim, twice as quick as canvas.",
+   "speed": 0.0625,
+   "n": 39
+  },
+  "marble-chute": {
+   "name": "Marble underfloor conveyor",
+   "size": 1,
+   "phase": 3,
+   "kind": "under",
+   "look": "A mint green hatch with a brass edge and an iron ring.",
+   "speed": 0.0625,
+   "reach": 10,
+   "n": 40
+  },
+  "marble-gate": {
+   "name": "Marble splitter",
+   "size": 2,
+   "phase": 3,
+   "kind": "splitter",
+   "look": "A mint green cover with brass trim and a gear over two lanes.",
+   "speed": 0.0625,
+   "n": 41
+  },
+  "tongs-arm": {
+   "name": "Tongs arm",
+   "size": 1,
+   "phase": 1,
+   "kind": "arm",
+   "look": "A brass arm that ends in a pair of kitchen tongs.",
+   "power": "free",
+   "rot": 0.0145,
+   "ext": 0.034,
+   "n": 42
+  },
+  "ladle-arm": {
+   "name": "Ladle arm",
+   "size": 1,
+   "phase": 1,
+   "kind": "arm",
+   "look": "A jointed wooden arm with a deep copper ladle reaches two tiles.",
+   "power": "free",
+   "rot": 0.02,
+   "ext": 0.05,
+   "long": true,
+   "n": 43
+  },
+  "quick-tongs": {
+   "name": "Quick tongs arm",
+   "size": 1,
+   "phase": 3,
+   "kind": "arm",
+   "look": "A red enamel arm ends in a pair of steel tongs.",
+   "kw": 15,
+   "power": "line",
+   "rot": 0.04,
+   "ext": 0.1,
+   "n": 44
+  },
+  "produce-crate": {
+   "name": "Produce crate",
+   "size": 1,
+   "phase": 1,
+   "kind": "crate",
+   "look": "A slatted crate with a cloth lining.",
+   "slots": 16,
+   "n": 45
+  },
+  "pantry-cupboard": {
+   "name": "Pantry cupboard",
+   "size": 1,
+   "phase": 2,
+   "kind": "crate",
+   "look": "A wooden cupboard with wire doors, jars and a loaf on top.",
+   "slots": 48,
+   "n": 46
+  },
+  "copper-pipe": {
+   "name": "Copper pipe",
+   "size": 1,
+   "phase": 1,
+   "kind": "pipe",
+   "look": "Polished copper pipe with brass collars.",
+   "n": 47
+  },
+  "cellar-pipe": {
+   "name": "Underfloor pipe",
+   "size": 1,
+   "phase": 1,
+   "kind": "pipeunder",
+   "look": "A copper pipe that dives through the floor.",
+   "reach": 16,
+   "n": 48
+  },
+  "copper-vat": {
+   "name": "Copper vat",
+   "size": 3,
+   "phase": 2,
+   "kind": "tank",
+   "look": "A round hammered copper vat with a sight glass.",
+   "volume": 25000,
+   "n": 49
+  },
+  "line-post": {
+   "name": "Power post",
+   "size": 1,
+   "phase": 2,
+   "kind": "pole",
+   "look": "A wooden post with copper fittings at both ends of its crossbar.",
+   "reach": 9,
+   "area": 3.5,
+   "n": 50
+  },
+  "lantern": {
+   "name": "Lantern",
+   "size": 1,
+   "phase": 2,
+   "kind": "lamp",
+   "look": "A warm glass storm lantern on a hook.",
+   "kw": 5,
+   "power": "line",
+   "n": 51
+  },
+  "samovar": {
+   "name": "Orchard samovar",
+   "size": 3,
+   "phase": 2,
+   "kind": "oven",
+   "look": "A fluted copper urn, a blue teapot and a tap above a tea glass.",
+   "kw": 85,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "steeping"
+   ],
+   "fluid_in": 2,
+   "moves": "The tap opens over the cup and steam escapes at the lid",
+   "n": 52
+  },
+  "espresso-bar": {
+   "name": "Lever espresso bar",
+   "size": 3,
+   "phase": 3,
+   "kind": "oven",
+   "look": "An enamel bar with a bean hopper, pressure gauge and twin brass groups.",
+   "kw": 155,
+   "power": "line",
+   "speed": 1,
+   "cats": [
+    "espresso"
+   ],
+   "fluid_in": 2,
+   "moves": "Two levers work their pistons in turn as espresso runs into the cups",
+   "n": 53
+  }
+ },
+ "recipes": [
+  {
+   "id": "plank",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "firewood": 1
+   },
+   "out": {
+    "plank": 2
+   },
+   "phase": 1
+  },
+  {
+   "id": "hearth-brick",
+   "at": "kiln",
+   "t": 3.2,
+   "inp": {
+    "fieldstone": 2
+   },
+   "out": {
+    "hearth-brick": 1
+   },
+   "phase": 1
+  },
+  {
+   "id": "copper-sheet",
+   "at": "kiln",
+   "t": 3.2,
+   "inp": {
+    "old-kitchenware": 1
+   },
+   "out": {
+    "copper-sheet": 1
+   },
+   "phase": 1
+  },
+  {
+   "id": "crank",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "copper-sheet": 2
+   },
+   "out": {
+    "crank": 1
+   },
+   "phase": 1
+  },
+  {
+   "id": "kitchen-timer",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "crank": 1,
+    "copper-sheet": 1,
+    "plank": 1
+   },
+   "out": {
+    "kitchen-timer": 1
+   },
+   "phase": 1
+  },
+  {
+   "id": "flour",
+   "at": "milling",
+   "t": 4,
+   "inp": {
+    "wheat": 4
+   },
+   "out": {
+    "flour": 4,
+    "bran": 1
+   },
+   "phase": 1,
+   "main": "flour"
+  },
+  {
+   "id": "wild-levain",
+   "at": "crafting",
+   "t": 15,
+   "inp": {
+    "flour": 5
+   },
+   "out": {
+    "levain": 1
+   },
+   "phase": 1,
+   "side": true
+  },
+  {
+   "id": "levain",
+   "at": "kneading",
+   "t": 6,
+   "inp": {
+    "levain": 1,
+    "flour": 1,
+    "spring-water": 10
+   },
+   "out": {
+    "levain": 2
+   },
+   "phase": 1,
+   "main": "levain"
+  },
+  {
+   "id": "dough",
+   "at": "kneading",
+   "t": 6,
+   "inp": {
+    "flour": 4,
+    "levain": 1,
+    "salt": 1,
+    "spring-water": 20
+   },
+   "out": {
+    "dough": 4
+   },
+   "phase": 1
+  },
+  {
+   "id": "country-loaf",
+   "at": "baking",
+   "t": 12,
+   "inp": {
+    "dough": 2
+   },
+   "out": {
+    "country-loaf": 1
+   },
+   "phase": 1
+  },
+  {
+   "id": "mixer-motor",
+   "at": "crafting",
+   "t": 5,
+   "inp": {
+    "crank": 2,
+    "copper-sheet": 2,
+    "kitchen-timer": 1
+   },
+   "out": {
+    "mixer-motor": 1
+   },
+   "phase": 2
+  },
+  {
+   "id": "milk",
+   "at": "dairy",
+   "t": 10,
+   "inp": {
+    "bran": 2,
+    "wheat": 1,
+    "spring-water": 20
+   },
+   "out": {
+    "milk": 60,
+    "compost": 2
+   },
+   "phase": 2,
+   "main": "milk"
+  },
+  {
+   "id": "hay-milk",
+   "at": "dairy",
+   "t": 10,
+   "inp": {
+    "wheat": 5,
+    "spring-water": 20
+   },
+   "out": {
+    "milk": 60,
+    "compost": 2
+   },
+   "phase": 2,
+   "main": "milk",
+   "side": true
+  },
+  {
+   "id": "skim-feed",
+   "at": "dairy",
+   "t": 10,
+   "inp": {
+    "bran": 2,
+    "skimmed-milk": 25
+   },
+   "out": {
+    "milk": 60,
+    "compost": 2
+   },
+   "phase": 2,
+   "main": "milk",
+   "side": true
+  },
+  {
+   "id": "skimming",
+   "at": "churning",
+   "t": 4,
+   "inp": {
+    "milk": 40
+   },
+   "out": {
+    "cream": 20,
+    "skimmed-milk": 20
+   },
+   "phase": 2,
+   "main": "cream"
+  },
+  {
+   "id": "butter",
+   "at": "churning",
+   "t": 4,
+   "inp": {
+    "cream": 20
+   },
+   "out": {
+    "butter": 2
+   },
+   "phase": 2
+  },
+  {
+   "id": "cheese",
+   "at": "pressing",
+   "t": 16,
+   "inp": {
+    "skimmed-milk": 20,
+    "salt": 1
+   },
+   "out": {
+    "cheese": 2
+   },
+   "phase": 2
+  },
+  {
+   "id": "apple",
+   "at": "orchard",
+   "t": 30,
+   "inp": {
+    "compost": 1,
+    "spring-water": 60
+   },
+   "out": {
+    "apple": 8,
+    "firewood": 1
+   },
+   "phase": 2,
+   "main": "apple"
+  },
+  {
+   "id": "pastry",
+   "at": "pastry",
+   "t": 4,
+   "inp": {
+    "flour": 3,
+    "butter": 2
+   },
+   "out": {
+    "pastry": 2
+   },
+   "phase": 2
+  },
+  {
+   "id": "raw-tart",
+   "at": "pastry",
+   "t": 8,
+   "inp": {
+    "pastry": 2,
+    "apple": 4,
+    "cheese": 1
+   },
+   "out": {
+    "raw-tart": 2
+   },
+   "phase": 2
+  },
+  {
+   "id": "orchard-tart",
+   "at": "baking",
+   "t": 14,
+   "inp": {
+    "raw-tart": 1
+   },
+   "out": {
+    "orchard-tart": 1
+   },
+   "phase": 2
+  },
+  {
+   "id": "salt-glass",
+   "at": "kiln",
+   "t": 6.4,
+   "inp": {
+    "salt": 2
+   },
+   "out": {
+    "salt-glass": 1
+   },
+   "phase": 3
+  },
+  {
+   "id": "thermostat",
+   "at": "crafting",
+   "t": 6,
+   "inp": {
+    "kitchen-timer": 2,
+    "salt-glass": 1,
+    "copper-sheet": 2
+   },
+   "out": {
+    "thermostat": 1
+   },
+   "phase": 3
+  },
+  {
+   "id": "beet-syrup",
+   "at": "boiling",
+   "t": 4,
+   "inp": {
+    "sugar-beet": 4,
+    "spring-water": 20
+   },
+   "out": {
+    "beet-syrup": 40,
+    "beet-pulp": 2
+   },
+   "phase": 3,
+   "main": "beet-syrup"
+  },
+  {
+   "id": "sugar",
+   "at": "boiling",
+   "t": 4,
+   "inp": {
+    "beet-syrup": 20
+   },
+   "out": {
+    "sugar": 3
+   },
+   "phase": 3
+  },
+  {
+   "id": "pulp-milk",
+   "at": "dairy",
+   "t": 10,
+   "inp": {
+    "beet-pulp": 3,
+    "spring-water": 20
+   },
+   "out": {
+    "milk": 60,
+    "compost": 2
+   },
+   "phase": 3,
+   "main": "milk",
+   "side": true
+  },
+  {
+   "id": "caramel",
+   "at": "boiling",
+   "t": 8,
+   "inp": {
+    "sugar": 2,
+    "cream": 10,
+    "butter": 1
+   },
+   "out": {
+    "caramel": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "hazelnut",
+   "at": "orchard",
+   "t": 30,
+   "inp": {
+    "compost": 1,
+    "spring-water": 60
+   },
+   "out": {
+    "hazelnut": 10,
+    "firewood": 1
+   },
+   "phase": 3,
+   "main": "hazelnut"
+  },
+  {
+   "id": "cocoa-pod",
+   "at": "glasshouse",
+   "t": 40,
+   "inp": {
+    "compost": 1,
+    "spring-water": 80
+   },
+   "out": {
+    "cocoa-pod": 8
+   },
+   "phase": 3
+  },
+  {
+   "id": "roasted-hazelnut",
+   "at": "roasting",
+   "t": 8,
+   "inp": {
+    "hazelnut": 4
+   },
+   "out": {
+    "roasted-hazelnut": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "roasted-cocoa",
+   "at": "roasting",
+   "t": 8,
+   "inp": {
+    "cocoa-pod": 2
+   },
+   "out": {
+    "roasted-cocoa": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "chocolate",
+   "at": "conching",
+   "t": 10,
+   "inp": {
+    "roasted-cocoa": 4,
+    "sugar": 2,
+    "skimmed-milk": 30
+   },
+   "out": {
+    "chocolate": 60
+   },
+   "phase": 3
+  },
+  {
+   "id": "praline",
+   "at": "chocolate-work",
+   "t": 8,
+   "inp": {
+    "caramel": 2,
+    "roasted-hazelnut": 2,
+    "chocolate": 20,
+    "praline-mould": 1
+   },
+   "out": {
+    "praline": 4,
+    "used-mould": 1
+   },
+   "phase": 3,
+   "main": "praline"
+  },
+  {
+   "id": "new-mould",
+   "at": "crafting",
+   "t": 2,
+   "inp": {
+    "copper-sheet": 2
+   },
+   "out": {
+    "praline-mould": 1
+   },
+   "phase": 3,
+   "side": true
+  },
+  {
+   "id": "mould-washing",
+   "at": "washing",
+   "t": 4,
+   "inp": {
+    "used-mould": 1,
+    "spring-water": 10
+   },
+   "out": {
+    "praline-mould": 1
+   },
+   "phase": 3
+  },
+  {
+   "id": "gift-box",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 1,
+    "copper-sheet": 1
+   },
+   "out": {
+    "gift-box": 2
+   },
+   "phase": 3
+  },
+  {
+   "id": "praline-box",
+   "at": "chocolate-work",
+   "t": 10,
+   "inp": {
+    "praline": 6,
+    "gift-box": 1
+   },
+   "out": {
+    "praline-box": 1
+   },
+   "phase": 3
+  },
+  {
+   "id": "egg",
+   "at": "hens",
+   "t": 15,
+   "inp": {
+    "wheat": 3,
+    "spring-water": 10
+   },
+   "out": {
+    "egg": 5
+   },
+   "phase": 4
+  },
+  {
+   "id": "cherry",
+   "at": "orchard",
+   "t": 30,
+   "inp": {
+    "compost": 1,
+    "spring-water": 60
+   },
+   "out": {
+    "cherry": 12,
+    "firewood": 1
+   },
+   "phase": 4,
+   "main": "cherry"
+  },
+  {
+   "id": "vanilla",
+   "at": "glasshouse",
+   "t": 40,
+   "inp": {
+    "compost": 1,
+    "spring-water": 80
+   },
+   "out": {
+    "vanilla": 5
+   },
+   "phase": 4
+  },
+  {
+   "id": "cherry-jam",
+   "at": "boiling",
+   "t": 8,
+   "inp": {
+    "cherry": 4,
+    "sugar": 2
+   },
+   "out": {
+    "cherry-jam": 2
+   },
+   "phase": 4
+  },
+  {
+   "id": "cake-batter",
+   "at": "mixing",
+   "t": 8,
+   "inp": {
+    "flour": 6,
+    "sugar": 4,
+    "egg": 4,
+    "butter": 2,
+    "skimmed-milk": 40
+   },
+   "out": {
+    "cake-batter": 80
+   },
+   "phase": 4
+  },
+  {
+   "id": "sponge",
+   "at": "sponge-baking",
+   "t": 32,
+   "inp": {
+    "cake-batter": 40
+   },
+   "out": {
+    "sponge": 2
+   },
+   "phase": 4
+  },
+  {
+   "id": "vanilla-cream",
+   "at": "mixing",
+   "t": 6,
+   "inp": {
+    "cream": 40,
+    "sugar": 1,
+    "vanilla": 1
+   },
+   "out": {
+    "vanilla-cream": 40
+   },
+   "phase": 4
+  },
+  {
+   "id": "fine-china",
+   "at": "crafting",
+   "t": 8,
+   "inp": {
+    "hearth-brick": 2,
+    "salt-glass": 1,
+    "copper-sheet": 1
+   },
+   "out": {
+    "fine-china": 2
+   },
+   "phase": 4
+  },
+  {
+   "id": "banquet-cake",
+   "at": "decorating",
+   "t": 20,
+   "inp": {
+    "sponge": 2,
+    "cherry-jam": 1,
+    "vanilla-cream": 20,
+    "chocolate": 20
+   },
+   "out": {
+    "banquet-cake": 1
+   },
+   "phase": 4
+  },
+  {
+   "id": "malt",
+   "at": "baking",
+   "t": 8,
+   "inp": {
+    "wheat": 4
+   },
+   "out": {
+    "malt": 4
+   },
+   "phase": 1
+  },
+  {
+   "id": "wort",
+   "at": "brewing",
+   "t": 20,
+   "inp": {
+    "malt": 4,
+    "spring-water": 60
+   },
+   "out": {
+    "wort": 60,
+    "draff": 2
+   },
+   "phase": 1,
+   "main": "wort"
+  },
+  {
+   "id": "clay-jug",
+   "at": "kiln",
+   "t": 3.2,
+   "inp": {
+    "hearth-brick": 1
+   },
+   "out": {
+    "clay-jug": 2
+   },
+   "phase": 1
+  },
+  {
+   "id": "valley-ale",
+   "at": "fermenting",
+   "t": 60,
+   "inp": {
+    "wort": 60,
+    "levain": 1,
+    "clay-jug": 6
+   },
+   "out": {
+    "valley-ale": 6
+   },
+   "phase": 1
+  },
+  {
+   "id": "draff-milk",
+   "at": "dairy",
+   "t": 10,
+   "inp": {
+    "draff": 3,
+    "spring-water": 20
+   },
+   "out": {
+    "milk": 60,
+    "compost": 2
+   },
+   "phase": 2,
+   "main": "milk",
+   "side": true
+  },
+  {
+   "id": "apple-must",
+   "at": "fruit-pressing",
+   "t": 12,
+   "inp": {
+    "apple": 5
+   },
+   "out": {
+    "apple-must": 40,
+    "pomace": 1
+   },
+   "phase": 2,
+   "main": "apple-must"
+  },
+  {
+   "id": "young-cider",
+   "at": "fermenting",
+   "t": 60,
+   "inp": {
+    "apple-must": 80,
+    "levain": 1
+   },
+   "out": {
+    "young-cider": 80
+   },
+   "phase": 2
+  },
+  {
+   "id": "cellar-cider",
+   "at": "ageing",
+   "t": 90,
+   "inp": {
+    "young-cider": 80,
+    "clay-jug": 8
+   },
+   "out": {
+    "cellar-cider": 8
+   },
+   "phase": 2
+  },
+  {
+   "id": "beet-wash",
+   "at": "fermenting",
+   "t": 60,
+   "inp": {
+    "beet-syrup": 40,
+    "spring-water": 40,
+    "levain": 1
+   },
+   "out": {
+    "beet-wash": 80
+   },
+   "phase": 3
+  },
+  {
+   "id": "raw-spirit",
+   "at": "distilling",
+   "t": 20,
+   "inp": {
+    "beet-wash": 80
+   },
+   "out": {
+    "raw-spirit": 15,
+    "tails": 15,
+    "compost": 1
+   },
+   "phase": 3,
+   "main": "raw-spirit"
+  },
+  {
+   "id": "second-run",
+   "at": "distilling",
+   "t": 20,
+   "inp": {
+    "tails": 30
+   },
+   "out": {
+    "raw-spirit": 10
+   },
+   "phase": 3,
+   "side": true
+  },
+  {
+   "id": "glass-bottle",
+   "at": "kiln",
+   "t": 3.2,
+   "inp": {
+    "salt-glass": 1
+   },
+   "out": {
+    "glass-bottle": 2
+   },
+   "phase": 3
+  },
+  {
+   "id": "beet-rum",
+   "at": "ageing",
+   "t": 180,
+   "inp": {
+    "raw-spirit": 40,
+    "caramel": 1,
+    "glass-bottle": 8
+   },
+   "out": {
+    "beet-rum": 8
+   },
+   "phase": 3
+  },
+  {
+   "id": "grape",
+   "at": "vineyard",
+   "t": 40,
+   "inp": {
+    "compost": 1,
+    "spring-water": 60
+   },
+   "out": {
+    "grape": 8,
+    "firewood": 1
+   },
+   "phase": 4,
+   "main": "grape"
+  },
+  {
+   "id": "grape-must",
+   "at": "fruit-pressing",
+   "t": 12,
+   "inp": {
+    "grape": 6
+   },
+   "out": {
+    "grape-must": 40,
+    "pomace": 1
+   },
+   "phase": 4,
+   "main": "grape-must"
+  },
+  {
+   "id": "base-wine",
+   "at": "fermenting",
+   "t": 60,
+   "inp": {
+    "grape-must": 80,
+    "levain": 1
+   },
+   "out": {
+    "base-wine": 80
+   },
+   "phase": 4
+  },
+  {
+   "id": "cherry-liqueur",
+   "at": "ageing",
+   "t": 240,
+   "inp": {
+    "raw-spirit": 40,
+    "chocolate": 40,
+    "cherry": 8,
+    "glass-bottle": 8
+   },
+   "out": {
+    "cherry-liqueur": 8
+   },
+   "phase": 4
+  },
+  {
+   "id": "valley-sparkling",
+   "at": "riddling",
+   "t": 240,
+   "inp": {
+    "base-wine": 80,
+    "raw-spirit": 20,
+    "sugar": 3,
+    "levain": 1,
+    "glass-bottle": 6
+   },
+   "out": {
+    "valley-sparkling": 6
+   },
+   "phase": 4
+  },
+  {
+   "id": "gatherer",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 6,
+    "crank": 3,
+    "copper-sheet": 4
+   },
+   "out": {
+    "gatherer": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "kiln",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "fieldstone": 8
+   },
+   "out": {
+    "kiln": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "millstone",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "fieldstone": 12,
+    "plank": 6,
+    "crank": 3
+   },
+   "out": {
+    "millstone": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "kneader",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 10,
+    "crank": 4,
+    "copper-sheet": 4
+   },
+   "out": {
+    "kneader": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "brick-oven",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 14,
+    "plank": 2
+   },
+   "out": {
+    "brick-oven": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "tasting-table",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 10,
+    "kitchen-timer": 4,
+    "copper-sheet": 4
+   },
+   "out": {
+    "tasting-table": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "spring-pump",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 4,
+    "crank": 1
+   },
+   "out": {
+    "spring-pump": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "tinkers-bench",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 8,
+    "crank": 5,
+    "kitchen-timer": 3
+   },
+   "out": {
+    "tinkers-bench": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "market-stall",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 20,
+    "copper-sheet": 10,
+    "kitchen-timer": 5
+   },
+   "out": {
+    "market-stall": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "range-engine",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 15,
+    "copper-sheet": 20,
+    "crank": 10
+   },
+   "out": {
+    "range-engine": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "powered-gatherer",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "gatherer": 1,
+    "mixer-motor": 1,
+    "copper-sheet": 10
+   },
+   "out": {
+    "powered-gatherer": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "dairy-barn",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 50,
+    "hearth-brick": 20,
+    "copper-pipe": 10,
+    "kitchen-timer": 5
+   },
+   "out": {
+    "dairy-barn": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "churn",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 15,
+    "mixer-motor": 1,
+    "copper-sheet": 10
+   },
+   "out": {
+    "churn": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "cheese-press",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 15,
+    "crank": 10,
+    "mixer-motor": 1
+   },
+   "out": {
+    "cheese-press": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "orchard",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 20,
+    "compost": 10,
+    "copper-pipe": 8
+   },
+   "out": {
+    "orchard": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "pastry-table",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 10,
+    "plank": 10,
+    "mixer-motor": 2
+   },
+   "out": {
+    "pastry-table": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "sugar-boiler",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 30,
+    "hearth-brick": 15,
+    "mixer-motor": 2
+   },
+   "out": {
+    "sugar-boiler": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "glasshouse",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "salt-glass": 40,
+    "copper-sheet": 30,
+    "thermostat": 3,
+    "plank": 20
+   },
+   "out": {
+    "glasshouse": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "roaster",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 25,
+    "mixer-motor": 3,
+    "thermostat": 3
+   },
+   "out": {
+    "roaster": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "conche",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "fieldstone": 40,
+    "copper-sheet": 25,
+    "mixer-motor": 4,
+    "thermostat": 3
+   },
+   "out": {
+    "conche": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "chocolatier",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 20,
+    "copper-sheet": 25,
+    "mixer-motor": 3,
+    "thermostat": 2
+   },
+   "out": {
+    "chocolatier": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "import-store",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 60,
+    "plank": 40,
+    "kitchen-timer": 10
+   },
+   "out": {
+    "import-store": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "export-store",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 80,
+    "plank": 60,
+    "thermostat": 10
+   },
+   "out": {
+    "export-store": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "hen-house",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 40,
+    "copper-pipe": 5,
+    "thermostat": 1
+   },
+   "out": {
+    "hen-house": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "stand-mixer",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 80,
+    "mixer-motor": 10,
+    "thermostat": 8,
+    "hearth-brick": 20
+   },
+   "out": {
+    "stand-mixer": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "tunnel-oven",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 100,
+    "copper-sheet": 100,
+    "mixer-motor": 10,
+    "thermostat": 20,
+    "salt-glass": 20
+   },
+   "out": {
+    "tunnel-oven": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "decorating-table",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 60,
+    "mixer-motor": 8,
+    "thermostat": 8,
+    "fine-china": 10
+   },
+   "out": {
+    "decorating-table": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "grand-banquet",
+   "at": "crafting",
+   "t": 30,
+   "inp": {
+    "plank": 1000,
+    "hearth-brick": 1000,
+    "copper-sheet": 1000,
+    "salt-glass": 300,
+    "fine-china": 300,
+    "thermostat": 200,
+    "mixer-motor": 100
+   },
+   "out": {
+    "grand-banquet": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "brew-kettle",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "hearth-brick": 12,
+    "copper-sheet": 15,
+    "crank": 4
+   },
+   "out": {
+    "brew-kettle": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "fermenting-tub",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 20,
+    "copper-sheet": 6
+   },
+   "out": {
+    "fermenting-tub": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "fruit-press",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 20,
+    "crank": 12,
+    "fieldstone": 10,
+    "mixer-motor": 1
+   },
+   "out": {
+    "fruit-press": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "barrel-cellar",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 80,
+    "hearth-brick": 40,
+    "fieldstone": 30,
+    "copper-pipe": 6
+   },
+   "out": {
+    "barrel-cellar": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "pot-still",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 80,
+    "hearth-brick": 20,
+    "copper-pipe": 10,
+    "thermostat": 3
+   },
+   "out": {
+    "pot-still": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "vineyard",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 30,
+    "compost": 10,
+    "copper-pipe": 8,
+    "fieldstone": 10
+   },
+   "out": {
+    "vineyard": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "riddling-rack",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 60,
+    "mixer-motor": 4,
+    "thermostat": 4,
+    "crank": 20
+   },
+   "out": {
+    "riddling-rack": 1
+   },
+   "phase": 4,
+   "build": true
+  },
+  {
+   "id": "conveyor",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "plank": 1,
+    "crank": 1
+   },
+   "out": {
+    "conveyor": 2
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "cellar-chute",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "conveyor": 5,
+    "plank": 4
+   },
+   "out": {
+    "cellar-chute": 2
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "sorting-gate",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "conveyor": 4,
+    "kitchen-timer": 3,
+    "copper-sheet": 2
+   },
+   "out": {
+    "sorting-gate": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "marble-conveyor",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "conveyor": 1,
+    "fieldstone": 2,
+    "crank": 2
+   },
+   "out": {
+    "marble-conveyor": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "marble-chute",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "cellar-chute": 2,
+    "fieldstone": 20,
+    "crank": 10
+   },
+   "out": {
+    "marble-chute": 2
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "marble-gate",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "sorting-gate": 1,
+    "fieldstone": 10,
+    "thermostat": 2
+   },
+   "out": {
+    "marble-gate": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "tongs-arm",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "copper-sheet": 1,
+    "crank": 1,
+    "kitchen-timer": 1
+   },
+   "out": {
+    "tongs-arm": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "ladle-arm",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "tongs-arm": 1,
+    "copper-sheet": 1,
+    "crank": 1
+   },
+   "out": {
+    "ladle-arm": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "quick-tongs",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "tongs-arm": 1,
+    "mixer-motor": 1
+   },
+   "out": {
+    "quick-tongs": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "produce-crate",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "plank": 4
+   },
+   "out": {
+    "produce-crate": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "pantry-cupboard",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "plank": 12,
+    "copper-sheet": 6
+   },
+   "out": {
+    "pantry-cupboard": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "copper-pipe",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "copper-sheet": 1
+   },
+   "out": {
+    "copper-pipe": 1
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "cellar-pipe",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-pipe": 10,
+    "copper-sheet": 4
+   },
+   "out": {
+    "cellar-pipe": 2
+   },
+   "phase": 1,
+   "build": true
+  },
+  {
+   "id": "copper-vat",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 25,
+    "plank": 5
+   },
+   "out": {
+    "copper-vat": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "line-post",
+   "at": "crafting",
+   "t": 0.5,
+   "inp": {
+    "plank": 2,
+    "copper-sheet": 1
+   },
+   "out": {
+    "line-post": 2
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "lantern",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 2,
+    "plank": 1
+   },
+   "out": {
+    "lantern": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "samovar",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 16,
+    "copper-pipe": 4,
+    "hearth-brick": 6,
+    "mixer-motor": 1
+   },
+   "out": {
+    "samovar": 1
+   },
+   "phase": 2,
+   "build": true
+  },
+  {
+   "id": "espresso-bar",
+   "at": "crafting",
+   "t": 1,
+   "inp": {
+    "copper-sheet": 22,
+    "copper-pipe": 6,
+    "thermostat": 2,
+    "mixer-motor": 2,
+    "salt-glass": 4
+   },
+   "out": {
+    "espresso-bar": 1
+   },
+   "phase": 3,
+   "build": true
+  },
+  {
+   "id": "rolled-tea",
+   "at": "pastry",
+   "t": 6,
+   "inp": {
+    "tea-leaf": 8
+   },
+   "out": {
+    "rolled-tea": 4
+   },
+   "phase": 2
+  },
+  {
+   "id": "green-coffee",
+   "at": "washing",
+   "t": 6,
+   "inp": {
+    "coffee-cherry": 8,
+    "spring-water": 20
+   },
+   "out": {
+    "green-coffee": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "roasted-coffee",
+   "at": "roasting",
+   "t": 8,
+   "inp": {
+    "green-coffee": 4
+   },
+   "out": {
+    "roasted-coffee": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "green-tea",
+   "at": "steeping",
+   "t": 6,
+   "inp": {
+    "tea-leaf": 4,
+    "spring-water": 40
+   },
+   "out": {
+    "green-tea": 4
+   },
+   "phase": 2
+  },
+  {
+   "id": "black-tea",
+   "at": "steeping",
+   "t": 8,
+   "inp": {
+    "rolled-tea": 4,
+    "spring-water": 40
+   },
+   "out": {
+    "black-tea": 4
+   },
+   "phase": 2
+  },
+  {
+   "id": "apple-tea",
+   "at": "steeping",
+   "t": 10,
+   "inp": {
+    "rolled-tea": 4,
+    "spring-water": 40,
+    "apple": 2
+   },
+   "out": {
+    "apple-tea": 4
+   },
+   "phase": 2
+  },
+  {
+   "id": "milk-tea",
+   "at": "steeping",
+   "t": 12,
+   "inp": {
+    "rolled-tea": 4,
+    "spring-water": 40,
+    "milk": 20
+   },
+   "out": {
+    "milk-tea": 4
+   },
+   "phase": 2
+  },
+  {
+   "id": "cherry-tea",
+   "at": "steeping",
+   "t": 14,
+   "inp": {
+    "rolled-tea": 4,
+    "spring-water": 40,
+    "cherry": 4,
+    "sugar": 1
+   },
+   "out": {
+    "cherry-tea": 4
+   },
+   "phase": 4
+  },
+  {
+   "id": "blossom-tea",
+   "at": "steeping",
+   "t": 16,
+   "inp": {
+    "rolled-tea": 4,
+    "spring-water": 40,
+    "vanilla": 1,
+    "sugar": 2,
+    "apple": 2
+   },
+   "out": {
+    "blossom-tea": 4
+   },
+   "phase": 4
+  },
+  {
+   "id": "espresso",
+   "at": "espresso",
+   "t": 6,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32
+   },
+   "out": {
+    "espresso": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "milk-coffee",
+   "at": "espresso",
+   "t": 8,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32,
+    "milk": 24
+   },
+   "out": {
+    "milk-coffee": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "mocha",
+   "at": "espresso",
+   "t": 10,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32,
+    "chocolate": 20,
+    "sugar": 1
+   },
+   "out": {
+    "mocha": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "caramel-coffee",
+   "at": "espresso",
+   "t": 12,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32,
+    "cream": 12,
+    "caramel": 2
+   },
+   "out": {
+    "caramel-coffee": 4
+   },
+   "phase": 3
+  },
+  {
+   "id": "vanilla-coffee",
+   "at": "espresso",
+   "t": 14,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32,
+    "vanilla-cream": 20,
+    "sugar": 1
+   },
+   "out": {
+    "vanilla-coffee": 4
+   },
+   "phase": 4
+  },
+  {
+   "id": "spirit-coffee",
+   "at": "espresso",
+   "t": 16,
+   "inp": {
+    "roasted-coffee": 4,
+    "spring-water": 32,
+    "raw-spirit": 10,
+    "butter": 1,
+    "sugar": 2
+   },
+   "out": {
+    "spirit-coffee": 4
+   },
+   "phase": 4
+  }
+ ],
+ "techs": [
+  {
+   "id": "first-copper",
+   "name": "Copper sense",
+   "count": 0,
+   "packs": [],
+   "req": [],
+   "gives": [
+    "gatherer",
+    "conveyor",
+    "tongs-arm",
+    "produce-crate",
+    "millstone",
+    "flour"
+   ],
+   "desc": "Bake ten copper sheets to learn how to build gatherers, millstones, conveyors and arms.",
+   "time": 20,
+   "trigger": [
+    "copper-sheet",
+    10
+   ]
+  },
+  {
+   "id": "first-flour",
+   "name": "Something to knead",
+   "count": 0,
+   "packs": [],
+   "req": [
+    "first-copper"
+   ],
+   "gives": [
+    "spring-pump",
+    "copper-pipe",
+    "kneader",
+    "wild-levain",
+    "levain",
+    "dough"
+   ],
+   "desc": "Mill ten flour to learn how to build a pump and a kneading trough.",
+   "time": 20,
+   "trigger": [
+    "flour",
+    10
+   ]
+  },
+  {
+   "id": "first-dough",
+   "name": "Into the fire",
+   "count": 0,
+   "packs": [],
+   "req": [
+    "first-flour"
+   ],
+   "gives": [
+    "brick-oven",
+    "country-loaf"
+   ],
+   "desc": "Knead your first dough to learn how to build a brick oven.",
+   "time": 20,
+   "trigger": [
+    "dough",
+    4
+   ]
+  },
+  {
+   "id": "first-loaf",
+   "name": "A place at the table",
+   "count": 0,
+   "packs": [],
+   "req": [
+    "first-dough"
+   ],
+   "gives": [
+    "tasting-table"
+   ],
+   "desc": "Bake your first Country Loaf to learn how to build a tasting table. From then on, food is research.",
+   "time": 20,
+   "trigger": [
+    "country-loaf",
+    1
+   ]
+  },
+  {
+   "id": "tinkering",
+   "name": "Tinkering",
+   "count": 10,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "first-loaf"
+   ],
+   "gives": [
+    "tinkers-bench"
+   ],
+   "desc": "A bench that builds parts for you.",
+   "time": 20
+  },
+  {
+   "id": "sorting",
+   "name": "Under the floor",
+   "count": 10,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "first-loaf"
+   ],
+   "gives": [
+    "cellar-chute",
+    "sorting-gate",
+    "cellar-pipe"
+   ],
+   "desc": "Conveyors and pipes that run under the floor, and a splitter for conveyors.",
+   "time": 20
+  },
+  {
+   "id": "long-reach",
+   "name": "Long reach",
+   "count": 15,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "sorting"
+   ],
+   "gives": [
+    "ladle-arm"
+   ],
+   "desc": "A ladle arm picks up and drops off items two tiles away, reaching over the nearer row.",
+   "time": 20
+  },
+  {
+   "id": "strong-hands",
+   "name": "Strong hands",
+   "count": 15,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "tinkering"
+   ],
+   "gives": [],
+   "desc": "Gather by hand 50% faster.",
+   "time": 20,
+   "effect": {
+    "type": "character-mining-speed",
+    "modifier": 0.5
+   }
+  },
+  {
+   "id": "market-day",
+   "name": "Market day",
+   "count": 20,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "tinkering"
+   ],
+   "gives": [
+    "market-stall"
+   ],
+   "desc": "Sell extra food, ingredients and leftovers to pay for your garden.",
+   "time": 20,
+   "decor": true
+  },
+  {
+   "id": "line-shafts",
+   "name": "Line shafts",
+   "count": 40,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "tinkering"
+   ],
+   "gives": [
+    "range-engine",
+    "line-post",
+    "lantern",
+    "mixer-motor"
+   ],
+   "desc": "A stove engine that burns fuel for line power, posts to carry it, and the mixer motor.",
+   "time": 20
+  },
+  {
+   "id": "powered-gathering",
+   "name": "Powered gathering",
+   "count": 50,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "line-shafts"
+   ],
+   "gives": [
+    "powered-gatherer"
+   ],
+   "desc": "A gatherer that works twice as fast and runs on line power.",
+   "time": 20
+  },
+  {
+   "id": "storage",
+   "name": "A proper pantry",
+   "count": 40,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "line-shafts"
+   ],
+   "gives": [
+    "pantry-cupboard",
+    "copper-vat"
+   ],
+   "desc": "A bigger crate, and a vat for liquids.",
+   "time": 20
+  },
+  {
+   "id": "deep-pockets",
+   "name": "Deep pockets",
+   "count": 40,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "storage"
+   ],
+   "gives": [],
+   "desc": "An apron with twenty more pockets.",
+   "time": 20,
+   "effect": {
+    "type": "character-inventory-slots-bonus",
+    "modifier": 20
+   }
+  },
+  {
+   "id": "imports",
+   "name": "Import store",
+   "count": 25,
+   "packs": [
+    "country-loaf",
+    "valley-ale"
+   ],
+   "req": [
+    "market-day",
+    "line-shafts",
+    "brewing"
+   ],
+   "gives": [
+    "import-store"
+   ],
+   "desc": "Buy raw ingredients with coins. Tea leaves cost three times as much as wheat and coffee cherries cost six times as much. More goods arrive with later research.",
+   "time": 20,
+   "imports": [
+    "wheat",
+    "salt",
+    "fieldstone",
+    "firewood",
+    "tea-leaf",
+    "coffee-cherry"
+   ]
+  },
+  {
+   "id": "dairy",
+   "name": "Dairy",
+   "count": 60,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "line-shafts"
+   ],
+   "gives": [
+    "dairy-barn",
+    "milk",
+    "hay-milk",
+    "churn",
+    "skimming",
+    "butter",
+    "skim-feed"
+   ],
+   "desc": "Feed cows bran, wheat and water for milk. Skim it for cream and feed spare skimmed milk back to the cows with bran.",
+   "time": 20
+  },
+  {
+   "id": "cheesemaking",
+   "name": "Cheesemaking",
+   "count": 60,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "dairy"
+   ],
+   "gives": [
+    "cheese-press",
+    "cheese"
+   ],
+   "desc": "Press skimmed milk and salt into farm cheese, which every tart needs.",
+   "time": 20
+  },
+  {
+   "id": "orchards",
+   "name": "Orchards",
+   "count": 60,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "dairy"
+   ],
+   "gives": [
+    "orchard",
+    "apple"
+   ],
+   "desc": "Trees turn compost and water into apples, and give some firewood.",
+   "time": 20
+  },
+  {
+   "id": "pastry-making",
+   "name": "Pastry making",
+   "count": 80,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "cheesemaking",
+    "orchards"
+   ],
+   "gives": [
+    "pastry-table",
+    "pastry",
+    "raw-tart",
+    "orchard-tart"
+   ],
+   "desc": "Pastry from flour and butter, and the Orchard Tart, the second research food.",
+   "time": 20
+  },
+  {
+   "id": "keen-palate",
+   "name": "Keen palate",
+   "count": 80,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "pastry-making"
+   ],
+   "gives": [],
+   "desc": "Tasting tables work 25% faster.",
+   "time": 30,
+   "effect": {
+    "type": "laboratory-speed",
+    "modifier": 0.25
+   }
+  },
+  {
+   "id": "glazing",
+   "name": "Salt glass",
+   "count": 60,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "pastry-making"
+   ],
+   "gives": [
+    "salt-glass",
+    "thermostat"
+   ],
+   "desc": "Bake rock salt into glass and build thermostats. The machines of the Confectionery need both.",
+   "time": 30,
+   "imports": [
+    "apple"
+   ]
+  },
+  {
+   "id": "sugar-boiling",
+   "name": "Sugar boiling",
+   "count": 80,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "pastry-making"
+   ],
+   "gives": [
+    "sugar-boiler",
+    "beet-syrup",
+    "sugar",
+    "pulp-milk"
+   ],
+   "desc": "Boil sugar beets into syrup and sugar. The cows eat the pulp that is left.",
+   "time": 30,
+   "imports": [
+    "sugar-beet"
+   ]
+  },
+  {
+   "id": "caramel",
+   "name": "Caramel",
+   "count": 80,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "sugar-boiling"
+   ],
+   "gives": [
+    "caramel"
+   ],
+   "desc": "Boil sugar, cream and butter into caramel for pralines.",
+   "time": 30
+  },
+  {
+   "id": "quick-carrying",
+   "name": "Marble conveyors",
+   "count": 45,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "cellar-cider"
+   ],
+   "req": [
+    "glazing",
+    "sorting",
+    "cider-making"
+   ],
+   "gives": [
+    "marble-conveyor",
+    "marble-chute",
+    "marble-gate",
+    "quick-tongs"
+   ],
+   "desc": "Conveyors that are twice as fast, and a quick tongs arm to match.",
+   "time": 30
+  },
+  {
+   "id": "sure-grip",
+   "name": "Sure grip",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "quick-carrying"
+   ],
+   "gives": [],
+   "desc": "Arms carry one more item at a time.",
+   "time": 30,
+   "effect": {
+    "type": "inserter-stack-size-bonus",
+    "modifier": 1
+   }
+  },
+  {
+   "id": "glasshouses",
+   "name": "Glasshouses",
+   "count": 100,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "glazing"
+   ],
+   "gives": [
+    "glasshouse",
+    "cocoa-pod"
+   ],
+   "desc": "A glasshouse that grows cocoa pods from compost and water.",
+   "time": 30
+  },
+  {
+   "id": "roasting",
+   "name": "Roasting",
+   "count": 100,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "glasshouses"
+   ],
+   "gives": [
+    "roaster",
+    "roasted-cocoa",
+    "roasted-hazelnut",
+    "hazelnut"
+   ],
+   "desc": "A roaster for cocoa and hazelnuts, and hazelnut trees for your orchards.",
+   "time": 30
+  },
+  {
+   "id": "conching",
+   "name": "Conching",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "roasting",
+    "sugar-boiling"
+   ],
+   "gives": [
+    "conche",
+    "chocolate"
+   ],
+   "desc": "A machine that rolls cocoa, sugar and skimmed milk into melted chocolate.",
+   "time": 30
+  },
+  {
+   "id": "chocolate-work",
+   "name": "Chocolate work",
+   "count": 150,
+   "packs": [
+    "country-loaf",
+    "orchard-tart"
+   ],
+   "req": [
+    "conching",
+    "caramel"
+   ],
+   "gives": [
+    "chocolatier",
+    "praline",
+    "new-mould",
+    "mould-washing",
+    "gift-box",
+    "praline-box"
+   ],
+   "desc": "Pralines and the Praline Box, the third research food. Craft copper moulds and gift boxes by hand or at a bench. Wash sticky moulds in a barrel churn.",
+   "time": 30
+  },
+  {
+   "id": "refined-palate",
+   "name": "Refined palate",
+   "count": 150,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "chocolate-work",
+    "keen-palate"
+   ],
+   "gives": [],
+   "desc": "Tasting tables work 50% faster.",
+   "time": 30,
+   "effect": {
+    "type": "laboratory-speed",
+    "modifier": 0.5
+   }
+  },
+  {
+   "id": "exports",
+   "name": "Export store",
+   "count": 100,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "imports",
+    "chocolate-work"
+   ],
+   "gives": [
+    "export-store"
+   ],
+   "desc": "Sell finished food in crates of 50 for a better price.",
+   "time": 30,
+   "imports": [
+    "cocoa-pod",
+    "hazelnut"
+   ]
+  },
+  {
+   "id": "full-trays",
+   "name": "Full trays",
+   "count": 145,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "beet-rum"
+   ],
+   "req": [
+    "sure-grip",
+    "chocolate-work",
+    "distilling"
+   ],
+   "gives": [],
+   "desc": "Arms carry another item at a time.",
+   "time": 30,
+   "effect": {
+    "type": "inserter-stack-size-bonus",
+    "modifier": 1
+   }
+  },
+  {
+   "id": "cherry-trees",
+   "name": "Cherries and jam",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "chocolate-work"
+   ],
+   "gives": [
+    "cherry",
+    "cherry-jam"
+   ],
+   "desc": "Cherry trees for your orchards, and cherry jam from the sugar boiler.",
+   "time": 30
+  },
+  {
+   "id": "fine-china",
+   "name": "Fine china",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "chocolate-work"
+   ],
+   "gives": [
+    "fine-china"
+   ],
+   "desc": "Plates for the decorating table and for every course of the banquet.",
+   "time": 30
+  },
+  {
+   "id": "grand-mixing",
+   "name": "Grand mixing",
+   "count": 200,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "chocolate-work"
+   ],
+   "gives": [
+    "hen-house",
+    "egg",
+    "stand-mixer",
+    "cake-batter"
+   ],
+   "desc": "Hens that lay eggs, and a large mixer for cake batter.",
+   "time": 40
+  },
+  {
+   "id": "vanilla-vines",
+   "name": "Vanilla",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "grand-mixing"
+   ],
+   "gives": [
+    "vanilla",
+    "vanilla-cream"
+   ],
+   "desc": "Vanilla from the glasshouse, and vanilla cream from the grand mixer.",
+   "time": 30
+  },
+  {
+   "id": "tunnel-baking",
+   "name": "Tunnel baking",
+   "count": 200,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box"
+   ],
+   "req": [
+    "grand-mixing"
+   ],
+   "gives": [
+    "tunnel-oven",
+    "sponge"
+   ],
+   "desc": "An oven four times as fast as brick, and the only one that bakes sponge cake.",
+   "time": 40
+  },
+  {
+   "id": "cake-decorating",
+   "name": "Cake decorating",
+   "count": 165,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "cherry-liqueur"
+   ],
+   "req": [
+    "tunnel-baking",
+    "vanilla-vines",
+    "cherry-trees",
+    "fine-china",
+    "cherry-liqueur"
+   ],
+   "gives": [
+    "decorating-table",
+    "banquet-cake"
+   ],
+   "desc": "Serve liqueur at the tasting table to learn how to decorate the Banquet Cake.",
+   "time": 40
+  },
+  {
+   "id": "the-grand-banquet",
+   "name": "The Grand Banquet",
+   "count": 140,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "banquet-cake",
+    "valley-ale",
+    "cellar-cider",
+    "beet-rum",
+    "cherry-liqueur",
+    "valley-sparkling"
+   ],
+   "req": [
+    "cake-decorating",
+    "wine-growing",
+    "after-dinner"
+   ],
+   "gives": [
+    "grand-banquet"
+   ],
+   "desc": "Taste four dishes and all five cellar drinks. Serve four sittings in any order, then finish with five rounds of coffee and tea.",
+   "time": 45
+  },
+  {
+   "id": "brewing",
+   "name": "Brewing",
+   "count": 30,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "tinkering"
+   ],
+   "gives": [
+    "brew-kettle",
+    "fermenting-tub",
+    "malt",
+    "wort",
+    "clay-jug",
+    "valley-ale"
+   ],
+   "desc": "Toast wheat into malt, boil it in a kettle and let your sourdough starter turn it into Valley Ale.",
+   "time": 20
+  },
+  {
+   "id": "good-company",
+   "name": "Good company",
+   "count": 40,
+   "packs": [
+    "country-loaf",
+    "valley-ale"
+   ],
+   "req": [
+    "brewing"
+   ],
+   "gives": [],
+   "desc": "A song on the way: you walk 10% faster.",
+   "time": 20,
+   "effect": {
+    "type": "character-running-speed",
+    "modifier": 0.1
+   }
+  },
+  {
+   "id": "spent-grain",
+   "name": "Spent grain for the cows",
+   "count": 10,
+   "packs": [
+    "country-loaf",
+    "valley-ale"
+   ],
+   "req": [
+    "brewing",
+    "dairy"
+   ],
+   "gives": [
+    "draff-milk"
+   ],
+   "desc": "Cows like what the brewing kettle leaves behind.",
+   "time": 20
+  },
+  {
+   "id": "cider-making",
+   "name": "Cider making",
+   "count": 80,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "valley-ale"
+   ],
+   "req": [
+    "pastry-making",
+    "brewing"
+   ],
+   "gives": [
+    "fruit-press",
+    "apple-must",
+    "young-cider",
+    "barrel-cellar",
+    "cellar-cider"
+   ],
+   "desc": "Press apples, ferment the juice and let it rest in oak. Cellar Cider takes three machines and patience.",
+   "time": 30
+  },
+  {
+   "id": "merry-hands",
+   "name": "Merry hands",
+   "count": 80,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "cellar-cider"
+   ],
+   "req": [
+    "cider-making"
+   ],
+   "gives": [],
+   "desc": "You craft 50% faster by hand.",
+   "time": 30,
+   "effect": {
+    "type": "character-crafting-speed",
+    "modifier": 0.5
+   }
+  },
+  {
+   "id": "distilling",
+   "name": "Distilling",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "cellar-cider"
+   ],
+   "req": [
+    "caramel",
+    "glazing",
+    "cider-making"
+   ],
+   "gives": [
+    "pot-still",
+    "beet-wash",
+    "raw-spirit",
+    "second-run",
+    "glass-bottle",
+    "beet-rum"
+   ],
+   "desc": "A copper still splits fermented beet syrup into raw spirit and weak tails, and the tails run through a still once more. Bake bottles from salt glass and age raw spirit with caramel for three minutes to make Beet Rum.",
+   "time": 30
+  },
+  {
+   "id": "toast-the-cooks",
+   "name": "A toast to the cooks",
+   "count": 100,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "beet-rum"
+   ],
+   "req": [
+    "distilling",
+    "chocolate-work"
+   ],
+   "gives": [],
+   "desc": "Tasting tables get 20% more out of every meal.",
+   "time": 30,
+   "effect": {
+    "type": "laboratory-productivity",
+    "modifier": 0.2
+   }
+  },
+  {
+   "id": "cherry-liqueur",
+   "name": "Cherry Chocolate Liqueur",
+   "count": 150,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "beet-rum"
+   ],
+   "req": [
+    "distilling",
+    "cherry-trees"
+   ],
+   "gives": [
+    "cherry-liqueur"
+   ],
+   "desc": "Raw spirit, melted chocolate and cherries, left together in the barrel cellar.",
+   "time": 30
+  },
+  {
+   "id": "wine-growing",
+   "name": "Wine growing",
+   "count": 120,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "cherry-liqueur"
+   ],
+   "req": [
+    "cherry-liqueur"
+   ],
+   "gives": [
+    "vineyard",
+    "grape",
+    "grape-must",
+    "base-wine",
+    "riddling-rack",
+    "valley-sparkling"
+   ],
+   "desc": "Grapes, still wine, a dose of raw spirit and a second ferment inside the bottle. Valley Sparkling is the hardest drink to make.",
+   "time": 40
+  },
+  {
+   "id": "grand-toast",
+   "name": "The grand toast",
+   "count": 60,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "banquet-cake",
+    "cherry-liqueur",
+    "valley-sparkling"
+   ],
+   "req": [
+    "toast-the-cooks",
+    "cherry-liqueur",
+    "wine-growing",
+    "cake-decorating"
+   ],
+   "gives": [],
+   "desc": "Glasses up: arms carry two more items at a time, just in time for the banquet.",
+   "time": 45,
+   "effect": {
+    "type": "inserter-stack-size-bonus",
+    "modifier": 2
+   }
+  },
+  {
+   "id": "generous-harvest",
+   "name": "Generous harvest",
+   "count": 300,
+   "packs": [
+    "country-loaf",
+    "orchard-tart",
+    "praline-box",
+    "banquet-cake"
+   ],
+   "req": [
+    "cake-decorating"
+   ],
+   "gives": [],
+   "desc": "Gatherers bring in 10% more. Can be repeated.",
+   "time": 45,
+   "effect": {
+    "type": "mining-drill-productivity-bonus",
+    "modifier": 0.1
+   },
+   "infinite": "300*1.5^(L-1)"
+  },
+  {
+   "id": "tea-house",
+   "name": "Orchard tea",
+   "count": 18,
+   "packs": [
+    "country-loaf"
+   ],
+   "req": [
+    "pastry-making"
+   ],
+   "gives": [
+    "samovar",
+    "green-tea",
+    "rolled-tea",
+    "black-tea"
+   ],
+   "desc": "Follow the green leaf east. Steep fresh leaves straight away or roll them on a pastry table for black tea.",
+   "time": 20
+  },
+  {
+   "id": "tea-break",
+   "name": "Tea break",
+   "count": 20,
+   "packs": [
+    "green-tea",
+    "black-tea"
+   ],
+   "req": [
+    "tea-house"
+   ],
+   "gives": [
+    "apple-tea",
+    "milk-tea"
+   ],
+   "desc": "Unlock apple tea and milk tea. Gather by hand 25% faster.",
+   "time": 20,
+   "effect": {
+    "type": "character-mining-speed",
+    "modifier": 0.25
+   }
+  },
+  {
+   "id": "tea-basket",
+   "name": "Travelling basket",
+   "count": 20,
+   "packs": [
+    "apple-tea",
+    "milk-tea"
+   ],
+   "req": [
+    "tea-break"
+   ],
+   "gives": [],
+   "desc": "Carry ten extra stacks on a gathering trip.",
+   "time": 20,
+   "effect": {
+    "type": "character-inventory-slots-bonus",
+    "modifier": 10
+   }
+  },
+  {
+   "id": "coffee-house",
+   "name": "Coffee roasting",
+   "count": 24,
+   "packs": [
+    "orchard-tart"
+   ],
+   "req": [
+    "roasting",
+    "tea-basket"
+   ],
+   "gives": [
+    "green-coffee",
+    "roasted-coffee",
+    "espresso-bar",
+    "espresso",
+    "milk-coffee"
+   ],
+   "desc": "Follow the red coffee cherries west. Wash them in a churn, roast the beans and pull a shot at the bar.",
+   "time": 20
+  },
+  {
+   "id": "barista",
+   "name": "The barista",
+   "count": 24,
+   "packs": [
+    "espresso",
+    "milk-coffee"
+   ],
+   "req": [
+    "coffee-house",
+    "conching",
+    "caramel"
+   ],
+   "gives": [
+    "mocha",
+    "caramel-coffee"
+   ],
+   "desc": "Add chocolate or caramel to coffee and craft 25% faster by hand.",
+   "time": 20,
+   "effect": {
+    "type": "character-crafting-speed",
+    "modifier": 0.25
+   }
+  },
+  {
+   "id": "coffee-break",
+   "name": "Coffee break",
+   "count": 28,
+   "packs": [
+    "mocha",
+    "caramel-coffee"
+   ],
+   "req": [
+    "barista"
+   ],
+   "gives": [],
+   "desc": "Tongs and ladles pick up one more item.",
+   "time": 20,
+   "effect": {
+    "type": "inserter-stack-size-bonus",
+    "modifier": 1
+   }
+  },
+  {
+   "id": "evening-tea",
+   "name": "Evening tea",
+   "count": 16,
+   "packs": [
+    "apple-tea",
+    "milk-tea"
+   ],
+   "req": [
+    "tea-basket",
+    "cherry-trees",
+    "vanilla-vines"
+   ],
+   "gives": [
+    "cherry-tea",
+    "blossom-tea"
+   ],
+   "desc": "Steep cherries or vanilla with rolled tea for the closing round.",
+   "time": 20
+  },
+  {
+   "id": "evening-coffee",
+   "name": "Stillhouse coffees",
+   "count": 16,
+   "packs": [
+    "mocha",
+    "caramel-coffee"
+   ],
+   "req": [
+    "coffee-break",
+    "distilling",
+    "vanilla-vines"
+   ],
+   "gives": [
+    "vanilla-coffee",
+    "spirit-coffee"
+   ],
+   "desc": "Finish coffee with vanilla cream or a measure of spirit and a pat of butter.",
+   "time": 20
+  },
+  {
+   "id": "after-dinner",
+   "name": "After-dinner service",
+   "count": 28,
+   "packs": [
+    "vanilla-coffee",
+    "spirit-coffee",
+    "cherry-tea",
+    "blossom-tea"
+   ],
+   "req": [
+    "evening-tea",
+    "evening-coffee"
+   ],
+   "gives": [],
+   "desc": "Carry ten extra stacks to the banquet and save twenty of each cup for the last round.",
+   "time": 20,
+   "effect": {
+    "type": "character-inventory-slots-bonus",
+    "modifier": 10
+   }
+  }
+ ],
+ "feast": {
+  "t": 20,
+  "sittings": [
+   {
+    "id": "bread",
+    "name": "Bread, butter and cheese",
+    "courses": 15,
+    "inp": {
+     "country-loaf": 50,
+     "cheese": 30,
+     "butter": 20,
+     "valley-ale": 20,
+     "fine-china": 10
+    }
+   },
+   {
+    "id": "tarts",
+    "name": "The tarts",
+    "courses": 15,
+    "inp": {
+     "orchard-tart": 30,
+     "cheese": 10,
+     "country-loaf": 20,
+     "cellar-cider": 20,
+     "fine-china": 10
+    }
+   },
+   {
+    "id": "chocolates",
+    "name": "The chocolates",
+    "courses": 15,
+    "inp": {
+     "praline-box": 30,
+     "country-loaf": 10,
+     "orchard-tart": 5,
+     "beet-rum": 10,
+     "fine-china": 10
+    }
+   },
+   {
+    "id": "cakes",
+    "name": "The cake",
+    "courses": 15,
+    "inp": {
+     "banquet-cake": 40,
+     "praline-box": 10,
+     "valley-sparkling": 10,
+     "cherry-liqueur": 5,
+     "fine-china": 10
+    }
+   },
+   {
+    "id": "cups",
+    "name": "Coffee and tea",
+    "courses": 5,
+    "t": 10,
+    "inp": {
+     "vanilla-coffee": 4,
+     "spirit-coffee": 4,
+     "cherry-tea": 4,
+     "blossom-tea": 4
+    }
+   }
+  ]
+ },
+ "sell": [
+  "flour",
+  "bran",
+  "country-loaf",
+  "butter",
+  "cheese",
+  "orchard-tart",
+  "sugar",
+  "caramel",
+  "hazelnut",
+  "praline",
+  "praline-box",
+  "egg",
+  "cherry",
+  "cherry-jam",
+  "banquet-cake",
+  "compost",
+  "beet-pulp",
+  "valley-ale",
+  "cellar-cider",
+  "beet-rum",
+  "cherry-liqueur",
+  "valley-sparkling",
+  "grape",
+  "draff",
+  "pomace",
+  "green-tea",
+  "black-tea",
+  "apple-tea",
+  "milk-tea",
+  "cherry-tea",
+  "blossom-tea",
+  "espresso",
+  "milk-coffee",
+  "mocha",
+  "caramel-coffee",
+  "vanilla-coffee",
+  "spirit-coffee"
+ ],
+ "export": [
+  "country-loaf",
+  "cheese",
+  "orchard-tart",
+  "praline-box",
+  "banquet-cake",
+  "valley-ale",
+  "cellar-cider",
+  "beet-rum",
+  "cherry-liqueur",
+  "valley-sparkling",
+  "green-tea",
+  "black-tea",
+  "apple-tea",
+  "milk-tea",
+  "cherry-tea",
+  "blossom-tea",
+  "espresso",
+  "milk-coffee",
+  "mocha",
+  "caramel-coffee",
+  "vanilla-coffee",
+  "spirit-coffee"
+ ],
+ "imports": {
+  "wheat": 20,
+  "salt": 20,
+  "fieldstone": 20,
+  "firewood": 20,
+  "apple": 10,
+  "sugar-beet": 20,
+  "hazelnut": 10,
+  "cocoa-pod": 8,
+  "tea-leaf": 20,
+  "coffee-cherry": 20
+ },
+ "patches": {
+  "wheat": [
+   7,
+   2.4,
+   0.7,
+   "#d9b04a"
+  ],
+  "old-kitchenware": [
+   9,
+   2.2,
+   1.0,
+   "#b8683a"
+  ],
+  "fieldstone": [
+   4,
+   1.8,
+   1.0,
+   "#8d8f86"
+  ],
+  "fallen-timber": [
+   8,
+   2.0,
+   0.7,
+   "#7a5636"
+  ],
+  "salt": [
+   4,
+   1.6,
+   1.0,
+   "#ecc9c4"
+  ],
+  "sugar-beet": [
+   9,
+   8.0,
+   0.8,
+   "#b65c78"
+  ],
+  "tea-leaf": [
+   5,
+   2,
+   0.65,
+   "#92e24b"
+  ],
+  "coffee-cherry": [
+   5,
+   2,
+   0.75,
+   "#f34827"
+  ]
+ },
+ "start_patch": [
+  "wheat",
+  "salt",
+  "fieldstone",
+  "old-kitchenware",
+  "fallen-timber",
+  "sugar-beet"
+ ],
+ "start": {
+  "firewood": 10,
+  "levain": 1,
+  "fieldstone": 8,
+  "old-kitchenware": 10
+ },
+ "trade": {
+  "import_t": 60,
+  "sell_t": 4,
+  "export_t": 30,
+  "export_n": 50,
+  "sell_rate": 0.3,
+  "import_x": 10,
+  "export_bonus": 1.35,
+  "import_prices": {
+   "wheat": 60,
+   "firewood": 60,
+   "apple": 16,
+   "tea-leaf": 180,
+   "coffee-cherry": 360
+  }
+ },
+ "sink": {
+  "tails": "second-run",
+  "draff": "fuel",
+  "pomace": "fuel",
+  "bran": "fuel",
+  "compost": "fuel",
+  "beet-pulp": "fuel",
+  "firewood": "fuel",
+  "skimmed-milk": "cheese",
+  "cream": "butter",
+  "used-mould": "mould-washing"
+ },
+ "decor": {
+  "flower-bed": {
+   "name": "Flower bed",
+   "coins": 10,
+   "n": 1
+  },
+  "pumpkin-patch": {
+   "name": "Pumpkin patch",
+   "coins": 15,
+   "n": 1
+  },
+  "garden-tree": {
+   "name": "Garden apple tree",
+   "coins": 25,
+   "n": 1
+  },
+  "old-oven": {
+   "name": "Old stone oven",
+   "coins": 60,
+   "n": 1
+  },
+  "garden-path": {
+   "name": "Garden path",
+   "coins": 10,
+   "n": 10
+  }
+ },
+ "edible": {
+  "apple": [
+   0.1,
+   30
+  ],
+  "country-loaf": [
+   0.25,
+   60
+  ],
+  "orchard-tart": [
+   0.4,
+   120
+  ],
+  "praline-box": [
+   0.5,
+   180
+  ],
+  "banquet-cake": [
+   0.6,
+   300
+  ],
+  "valley-ale": [
+   0.15,
+   60
+  ],
+  "cellar-cider": [
+   0.2,
+   90
+  ],
+  "beet-rum": [
+   0.3,
+   120
+  ],
+  "cherry-liqueur": [
+   0.35,
+   150
+  ],
+  "valley-sparkling": [
+   0.45,
+   180
+  ],
+  "green-tea": [
+   0.12,
+   100
+  ],
+  "black-tea": [
+   0.16,
+   110
+  ],
+  "apple-tea": [
+   0.18,
+   130
+  ],
+  "milk-tea": [
+   0.2,
+   145
+  ],
+  "cherry-tea": [
+   0.28,
+   190
+  ],
+  "blossom-tea": [
+   0.32,
+   230
+  ],
+  "espresso": [
+   0.32,
+   55
+  ],
+  "milk-coffee": [
+   0.28,
+   100
+  ],
+  "mocha": [
+   0.33,
+   120
+  ],
+  "caramel-coffee": [
+   0.36,
+   135
+  ],
+  "vanilla-coffee": [
+   0.4,
+   165
+  ],
+  "spirit-coffee": [
+   0.42,
+   180
+  ]
+ },
+ "goals": [
+  [
+   "1",
+   "kiln",
+   1,
+   "Craft and place a clay kiln.",
+   [
+    "kiln"
+   ]
+  ],
+  [
+   "1",
+   "copper-sheet",
+   10,
+   "Burn firewood to bake old pots into copper sheets.",
+   [
+    "kiln"
+   ]
+  ],
+  [
+   "1",
+   "gatherer",
+   2,
+   "Fuel a gatherer on old pots, then one on wheat.",
+   [
+    "gatherer",
+    "produce-crate"
+   ]
+  ],
+  [
+   "1",
+   "flour",
+   20,
+   "Grind wheat into flour and clear the bran.",
+   [
+    "millstone"
+   ]
+  ],
+  [
+   "1",
+   "spring-pump",
+   1,
+   "Place a spring pump at the water's edge.",
+   [
+    "spring-pump"
+   ]
+  ],
+  [
+   "1",
+   "kneader",
+   1,
+   "Place a kneading trough on the pump's water line.",
+   [
+    "kneader",
+    "copper-pipe"
+   ]
+  ],
+  [
+   "1",
+   "levain",
+   4,
+   "Feed the starter with flour and water.",
+   [
+    "kneader"
+   ]
+  ],
+  [
+   "1",
+   "dough",
+   4,
+   "Knead dough with salt and save one starter.",
+   [
+    "kneader"
+   ]
+  ],
+  [
+   "1",
+   "hearth-brick",
+   14,
+   "Bake fieldstone into hearth bricks.",
+   [
+    "kiln"
+   ]
+  ],
+  [
+   "1",
+   "country-loaf",
+   1,
+   "Bake your first Country Loaf.",
+   [
+    "brick-oven"
+   ]
+  ],
+  [
+   "1",
+   "tasting-table",
+   1,
+   "Place a tasting table.",
+   [
+    "tasting-table"
+   ]
+  ],
+  [
+   "1",
+   "conveyor",
+   20,
+   "Craft 20 conveyors for the bakery.",
+   [
+    "conveyor"
+   ]
+  ],
+  [
+   "1",
+   "country-loaf",
+   100,
+   "Use arms to feed and unload the oven for 100 loaves.",
+   [
+    "gatherer",
+    "millstone",
+    "kneader",
+    "brick-oven",
+    "conveyor",
+    "tongs-arm"
+   ]
+  ],
+  [
+   "1",
+   "tinkers-bench",
+   1,
+   "Place a tinker's bench to craft parts.",
+   [
+    "tinkers-bench"
+   ]
+  ],
+  [
+   "2",
+   "range-engine",
+   1,
+   "Place a stove engine to burn firewood for power.",
+   [
+    "range-engine"
+   ]
+  ],
+  [
+   "2",
+   "line-post",
+   3,
+   "Place three power posts to carry line power.",
+   [
+    "line-post"
+   ]
+  ],
+  [
+   "2",
+   "malt",
+   20,
+   "Roast wheat into malt.",
+   [
+    "brick-oven"
+   ]
+  ],
+  [
+   "2",
+   "wort",
+   300,
+   "Boil malt and water into wort.",
+   [
+    "brew-kettle"
+   ]
+  ],
+  [
+   "2",
+   "clay-jug",
+   30,
+   "Bake hearth bricks into clay jugs.",
+   [
+    "kiln"
+   ]
+  ],
+  [
+   "2",
+   "valley-ale",
+   80,
+   "Ferment wort with starter for jugs of Valley Ale.",
+   [
+    "fermenting-tub"
+   ]
+  ],
+  [
+   "2",
+   "milk",
+   500,
+   "Feed cows bran, wheat and water for milk.",
+   [
+    "dairy-barn"
+   ]
+  ],
+  [
+   "2",
+   "butter",
+   10,
+   "Skim milk and pipe cream to a second churn for butter.",
+   [
+    "churn"
+   ]
+  ],
+  [
+   "2",
+   "cheese",
+   10,
+   "Press skimmed milk and salt into cheese.",
+   [
+    "cheese-press"
+   ]
+  ],
+  [
+   "2",
+   "apple",
+   40,
+   "Grow apples with compost and water.",
+   [
+    "orchard"
+   ]
+  ],
+  [
+   "2",
+   "raw-tart",
+   4,
+   "Make pastry, then fill it with apples and cheese.",
+   [
+    "pastry-table"
+   ]
+  ],
+  [
+   "2",
+   "orchard-tart",
+   1,
+   "Bake your first Orchard Tart.",
+   [
+    "brick-oven"
+   ]
+  ],
+  [
+   "2",
+   "orchard-tart",
+   100,
+   "Bake 100 tarts.",
+   [
+    "dairy-barn",
+    "churn",
+    "cheese-press",
+    "orchard",
+    "pastry-table",
+    "brick-oven"
+   ]
+  ],
+  [
+   "2",
+   "tea-leaf",
+   140,
+   "Gather a first load of tea at the eastern leaf.",
+   [
+    "gatherer",
+    "conveyor"
+   ]
+  ],
+  [
+   "2",
+   "green-tea",
+   20,
+   "Steep fresh leaves with water in a samovar.",
+   [
+    "samovar",
+    "spring-pump"
+   ]
+  ],
+  [
+   "2",
+   "rolled-tea",
+   60,
+   "Roll leaves on a pastry table for the next three teas.",
+   [
+    "pastry-table"
+   ]
+  ],
+  [
+   "2",
+   "black-tea",
+   20,
+   "Brew black tea from the rolled leaves.",
+   [
+    "samovar"
+   ]
+  ],
+  [
+   "2",
+   "apple-tea",
+   20,
+   "Steep rolled leaves with apples.",
+   [
+    "orchard",
+    "samovar"
+   ]
+  ],
+  [
+   "2",
+   "milk-tea",
+   20,
+   "Pipe milk to the second inlet for milk tea.",
+   [
+    "dairy-barn",
+    "samovar"
+   ]
+  ],
+  [
+   "3",
+   "sugar-beet",
+   20,
+   "Gather sugar beets at the flag on your map.",
+   [
+    "gatherer"
+   ]
+  ],
+  [
+   "3",
+   "sugar",
+   50,
+   "Boil beets and pipe syrup to a second boiler for sugar.",
+   [
+    "sugar-boiler"
+   ]
+  ],
+  [
+   "3",
+   "caramel",
+   20,
+   "Boil sugar, cream and butter into caramel.",
+   [
+    "sugar-boiler"
+   ]
+  ],
+  [
+   "3",
+   "apple-must",
+   400,
+   "Press apples into must and clear the pomace.",
+   [
+    "fruit-press"
+   ]
+  ],
+  [
+   "3",
+   "young-cider",
+   400,
+   "Ferment apple must with starter into young cider.",
+   [
+    "fermenting-tub"
+   ]
+  ],
+  [
+   "3",
+   "cellar-cider",
+   120,
+   "Age young cider and fill jugs with Cellar Cider.",
+   [
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "3",
+   "salt-glass",
+   40,
+   "Bake salt into glass.",
+   [
+    "kiln"
+   ]
+  ],
+  [
+   "3",
+   "cocoa-pod",
+   20,
+   "Grow cocoa in a glasshouse.",
+   [
+    "glasshouse"
+   ]
+  ],
+  [
+   "3",
+   "hazelnut",
+   20,
+   "Grow hazelnuts in an orchard plot.",
+   [
+    "orchard"
+   ]
+  ],
+  [
+   "3",
+   "roasted-cocoa",
+   40,
+   "Roast the cocoa pods.",
+   [
+    "roaster"
+   ]
+  ],
+  [
+   "3",
+   "roasted-hazelnut",
+   12,
+   "Roast the hazelnuts.",
+   [
+    "roaster"
+   ]
+  ],
+  [
+   "3",
+   "chocolate",
+   500,
+   "Make chocolate with cocoa, sugar and skimmed milk.",
+   [
+    "conche"
+   ]
+  ],
+  [
+   "3",
+   "coffee-cherry",
+   208,
+   "Run a conveyor home from the western coffee field.",
+   [
+    "powered-gatherer",
+    "gatherer",
+    "conveyor"
+   ]
+  ],
+  [
+   "3",
+   "green-coffee",
+   104,
+   "Wash coffee cherries with water in a churn.",
+   [
+    "churn",
+    "spring-pump"
+   ]
+  ],
+  [
+   "3",
+   "roasted-coffee",
+   104,
+   "Roast the washed beans in a drum roaster.",
+   [
+    "roaster"
+   ]
+  ],
+  [
+   "3",
+   "espresso",
+   24,
+   "Pull espresso with beans and spring water.",
+   [
+    "espresso-bar"
+   ]
+  ],
+  [
+   "3",
+   "milk-coffee",
+   24,
+   "Pipe milk into the bar for milk coffee.",
+   [
+    "espresso-bar",
+    "dairy-barn"
+   ]
+  ],
+  [
+   "3",
+   "mocha",
+   28,
+   "Add chocolate and sugar for mocha.",
+   [
+    "espresso-bar",
+    "conche",
+    "sugar-boiler"
+   ]
+  ],
+  [
+   "3",
+   "caramel-coffee",
+   28,
+   "Sweeten coffee with cream and caramel.",
+   [
+    "espresso-bar",
+    "churn",
+    "sugar-boiler"
+   ]
+  ],
+  [
+   "3",
+   "praline",
+   12,
+   "Craft copper moulds and fill them with pralines.",
+   [
+    "tinkers-bench",
+    "chocolatier"
+   ]
+  ],
+  [
+   "3",
+   "praline-box",
+   1,
+   "Craft a gift box and pack it with six pralines.",
+   [
+    "tinkers-bench",
+    "chocolatier"
+   ]
+  ],
+  [
+   "3",
+   "mould-washing",
+   10,
+   "Keep making pralines and wash the sticky moulds.",
+   [
+    "chocolatier",
+    "churn"
+   ]
+  ],
+  [
+   "3",
+   "praline-box",
+   100,
+   "Fill 100 Praline Boxes.",
+   [
+    "glasshouse",
+    "orchard",
+    "roaster",
+    "conche",
+    "sugar-boiler",
+    "chocolatier",
+    "churn"
+   ]
+  ],
+  [
+   "4",
+   "egg",
+   50,
+   "Feed hens wheat and water for eggs.",
+   [
+    "hen-house"
+   ]
+  ],
+  [
+   "4",
+   "beet-wash",
+   800,
+   "Ferment beet syrup with water and starter into wash.",
+   [
+    "sugar-boiler",
+    "fermenting-tub"
+   ]
+  ],
+  [
+   "4",
+   "raw-spirit",
+   300,
+   "Distil the wash, then distil the tails again.",
+   [
+    "pot-still"
+   ]
+  ],
+  [
+   "4",
+   "beet-rum",
+   150,
+   "Bake bottles and age spirit with caramel for Beet Rum.",
+   [
+    "kiln",
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "4",
+   "cake-batter",
+   500,
+   "Mix eggs, flour, sugar, butter and skimmed milk.",
+   [
+    "stand-mixer"
+   ]
+  ],
+  [
+   "4",
+   "sponge",
+   10,
+   "Bake the batter into sponge cake.",
+   [
+    "tunnel-oven"
+   ]
+  ],
+  [
+   "4",
+   "cherry",
+   20,
+   "Grow cherries in an orchard plot.",
+   [
+    "orchard"
+   ]
+  ],
+  [
+   "4",
+   "cherry-jam",
+   10,
+   "Boil cherries and sugar into jam.",
+   [
+    "sugar-boiler"
+   ]
+  ],
+  [
+   "4",
+   "vanilla",
+   10,
+   "Grow vanilla in a glasshouse.",
+   [
+    "glasshouse"
+   ]
+  ],
+  [
+   "4",
+   "vanilla-cream",
+   200,
+   "Mix vanilla and sugar into cream.",
+   [
+    "stand-mixer"
+   ]
+  ],
+  [
+   "4",
+   "fine-china",
+   10,
+   "Craft fine china by hand or at a tinker's bench.",
+   [
+    "tinkers-bench"
+   ]
+  ],
+  [
+   "4",
+   "cherry-liqueur",
+   285,
+   "Age spirit, chocolate and cherries into liqueur.",
+   [
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "4",
+   "banquet-cake",
+   1,
+   "Decorate your first Banquet Cake.",
+   [
+    "decorating-table"
+   ]
+  ],
+  [
+   "4",
+   "grape",
+   60,
+   "Grow grapes in a vineyard.",
+   [
+    "vineyard"
+   ]
+  ],
+  [
+   "4",
+   "base-wine",
+   400,
+   "Press grapes and ferment the must with starter.",
+   [
+    "fruit-press",
+    "fermenting-tub"
+   ]
+  ],
+  [
+   "4",
+   "valley-sparkling",
+   20,
+   "Add spirit, sugar and starter to bottle the wine.",
+   [
+    "riddling-rack"
+   ]
+  ],
+  [
+   "4",
+   "cherry-tea",
+   48,
+   "Steep cherry tea for research and the last round.",
+   [
+    "orchard",
+    "sugar-boiler",
+    "samovar"
+   ]
+  ],
+  [
+   "4",
+   "blossom-tea",
+   48,
+   "Add vanilla, sugar and apples for blossom tea.",
+   [
+    "glasshouse",
+    "orchard",
+    "samovar"
+   ]
+  ],
+  [
+   "4",
+   "vanilla-coffee",
+   48,
+   "Make vanilla cream coffee for the final guests.",
+   [
+    "stand-mixer",
+    "espresso-bar"
+   ]
+  ],
+  [
+   "4",
+   "spirit-coffee",
+   48,
+   "Enrich coffee with spirit, butter and sugar.",
+   [
+    "pot-still",
+    "churn",
+    "espresso-bar"
+   ]
+  ],
+  [
+   "4",
+   "banquet-cake",
+   140,
+   "Decorate 140 cakes for the last research.",
+   [
+    "hen-house",
+    "stand-mixer",
+    "tunnel-oven",
+    "glasshouse",
+    "sugar-boiler",
+    "decorating-table"
+   ]
+  ],
+  [
+   "4",
+   "valley-ale",
+   520,
+   "Brew Valley Ale for the banquet.",
+   [
+    "brew-kettle",
+    "fermenting-tub"
+   ]
+  ],
+  [
+   "4",
+   "cellar-cider",
+   560,
+   "Make Cellar Cider for the banquet.",
+   [
+    "fruit-press",
+    "fermenting-tub",
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "4",
+   "beet-rum",
+   440,
+   "Make Beet Rum for the banquet.",
+   [
+    "sugar-boiler",
+    "fermenting-tub",
+    "pot-still",
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "4",
+   "cherry-liqueur",
+   500,
+   "Make Cherry Chocolate Liqueur for the banquet.",
+   [
+    "pot-still",
+    "orchard",
+    "conche",
+    "barrel-cellar"
+   ]
+  ],
+  [
+   "4",
+   "valley-sparkling",
+   290,
+   "Bottle Valley Sparkling for the banquet.",
+   [
+    "vineyard",
+    "fruit-press",
+    "fermenting-tub",
+    "riddling-rack"
+   ]
+  ],
+  [
+   "4",
+   "grand-banquet",
+   1,
+   "Place the Grand Banquet table.",
+   [
+    "grand-banquet"
+   ]
+  ],
+  [
+   "4",
+   "courses",
+   60,
+   "Serve four sittings of fifteen in any order.",
+   [
+    "grand-banquet"
+   ]
+  ],
+  [
+   "4",
+   "courses",
+   65,
+   "Choose Coffee and tea for five closing rounds.",
+   [
+    "grand-banquet"
+   ]
+  ]
+ ],
+ "rname": {
+  "second-run": "Distil the tails",
+  "wild-levain": "Catch a wild starter",
+  "levain": "Feed the starter",
+  "milk": "Milk from bran",
+  "hay-milk": "Milk from wheat",
+  "pulp-milk": "Milk from beet pulp",
+  "skim-feed": "Milk from skimmed milk and bran",
+  "skimming": "Skim milk",
+  "new-mould": "New praline mould",
+  "mould-washing": "Wash moulds",
+  "draff-milk": "Milk from spent grain"
+ },
+ "texts": {
+  "gatherer": "Collects wheat, salt, stone, copper pots, wood or beets from the patch under it. Burns fuel.",
+  "kiln": "Bakes stone into bricks, pots into copper sheets and salt into glass. Later it fires bricks into jugs and salt glass into bottles. Burns fuel.",
+  "millstone": "Grinds wheat into flour and bran. Take the bran away too, or the mill stops. Burns fuel.",
+  "kneader": "Kneads dough, and feeds the sourdough starter that dough needs. Needs water. Burns fuel.",
+  "brick-oven": "Bakes loaves and tarts and roasts wheat into malt. Burns fuel.",
+  "tasting-table": "Takes finished dishes and drinks for research. More tables research faster.",
+  "spring-pump": "Pumps spring water into pipes. Place it at the edge of water. Needs no fuel or power.",
+  "tinkers-bench": "Crafts parts and buildings for you, including copper moulds, gift boxes and fine china. Burns fuel.",
+  "market-stall": "Sells surplus food, ingredients and leftovers for coins. Try flour or bran. Needs no fuel or power.",
+  "range-engine": "Burns fuel to make line power. Needs no water. Connect it to machines with posts.",
+  "powered-gatherer": "Gathers twice as fast as the first gatherer. Runs on line power, so it needs no fuel.",
+  "dairy-barn": "Makes milk and compost from wheat, bran and water. With bran, cows can also drink spare skimmed milk. Later they eat beet pulp or spent grain. Take both products away.",
+  "churn": "Skims milk, churns butter and washes sticky moulds or coffee cherries with water.",
+  "cheese-press": "Presses skimmed milk and salt into farm cheese.",
+  "orchard": "Grows apples, hazelnuts or cherries from compost and water, and gives some firewood.",
+  "pastry-table": "Rolls pastry and tea leaves, and fills tarts for the oven.",
+  "sugar-boiler": "Boils beets into syrup and pulp, syrup into sugar, and makes caramel and jam.",
+  "glasshouse": "Grows cocoa pods or vanilla from compost and water. Slow, so build several.",
+  "roaster": "Roasts cocoa, hazelnuts and washed coffee beans.",
+  "conche": "Rolls roasted cocoa, sugar and skimmed milk into melted chocolate.",
+  "chocolatier": "Makes pralines from caramel, nuts and melted chocolate, and packs them into boxes.",
+  "import-store": "Buys raw ingredients with coins. Choose a delivery of tea leaves, coffee cherries or other supplies. Each order takes a minute.",
+  "export-store": "Sells finished foods in bulk for a better price than the market stall.",
+  "hen-house": "Turns wheat and water into eggs.",
+  "stand-mixer": "Mixes batter from eggs, flour, sugar, butter and skimmed milk. Also whips vanilla cream. Both come out through a pipe.",
+  "tunnel-oven": "Bakes four times as fast as a brick oven. The only oven that can bake sponge cake.",
+  "decorating-table": "Builds the Banquet Cake from sponge, jam, vanilla cream and melted chocolate.",
+  "grand-banquet": "Serve 15 courses at each of four sittings in any order. Switch to Coffee and tea for five closing rounds. Allow three stove engines for the table alone.",
+  "samovar": "Steeps fresh or rolled tea. Feed water to the first inlet and milk to the second for milk tea.",
+  "espresso-bar": "Grinds roasted beans for each shot. Pipe in water first and use the other inlet for the flavouring.",
+  "conveyor": "Moves items. Each side of the canvas is its own lane.",
+  "cellar-chute": "Takes a conveyor under the floor and up again. Place one end, then the other.",
+  "sorting-gate": "Splits or joins two conveyors. Click it to set a filter or a preferred side.",
+  "marble-conveyor": "Moves items twice as fast as a canvas conveyor.",
+  "marble-chute": "Takes a marble conveyor under the floor, and reaches further than the canvas one.",
+  "marble-gate": "Splits or joins two marble conveyors. Click it to set a filter or a preferred side.",
+  "tongs-arm": "Moves items between conveyors, crates and machines. Needs no fuel or power. Moves about 50 items a minute, so give busy machines two.",
+  "ladle-arm": "Reaches two tiles in each direction. The copper ladle can carry items over a conveyor or another arm. Needs no fuel or power.",
+  "quick-tongs": "Moves items much faster than the tongs arm. Runs on line power.",
+  "produce-crate": "A small crate for storing items.",
+  "pantry-cupboard": "Stores three times as much as a produce crate in the same space.",
+  "copper-pipe": "Carries water, milk, cream, chocolate and other liquids.",
+  "cellar-pipe": "Takes a pipe under the floor, so you can walk and build over it.",
+  "copper-vat": "Stores 25,000 units of one liquid.",
+  "line-post": "Carries line power from the engines to nearby machines and to the next post.",
+  "lantern": "Lights the area around it at night. Runs on line power.",
+  "brew-kettle": "Boils malt and water into wort for ale. The spent grain that is left burns well, and cows eat it.",
+  "fermenting-tub": "Turns sweet liquids into ale, cider, wine or wash with a jar of sourdough starter. Slow, but needs no power.",
+  "fruit-press": "Presses apples or grapes into must. Take the pomace away too, or the press stops.",
+  "barrel-cellar": "Ages cider, rum and liqueur in oak. Send clay jugs for cider and glass bottles for rum or liqueur.",
+  "pot-still": "Splits beet wash into raw spirit and tails. Run the tails through a still again, and take the compost away, or the still stops.",
+  "vineyard": "Grows grapes from compost and water, and gives some firewood.",
+  "riddling-rack": "Turns still wine, raw spirit, sugar and another jar of starter into Valley Sparkling, inside the bottle."
+ },
+ "world": {
+  "name": "Kettlevale",
+  "tiles": {
+   "loam": "Dark tilled earth, a little slower to walk on",
+   "meadow": "Short green grass",
+   "clover": "Meadow with clover and wild flowers",
+   "barley-grass": "Long dry golden grass",
+   "salt-flat": "Pale cracked salt pans",
+   "spring-shallows": "Clear knee-deep water",
+   "spring-deeps": "Deep blue-green water"
+  },
+  "scenery": [
+   "oak tree",
+   "wild apple tree",
+   "birch tree",
+   "pumpkins",
+   "mushrooms",
+   "poppies",
+   "grass tufts",
+   "a broken cart",
+   "an old stone oven"
+  ],
+  "rules": [
+   "No enemies and no pollution. The pressure comes from appetite and waste, not from attacks",
+   "Trees and fallen timber give firewood",
+   "It never gets fully dark"
+  ]
+ },
+ "equiv": {
+  "Iron and copper plate": "Hearth brick and copper sheet",
+  "Gear wheel": "Crank",
+  "Electronic circuit": "Kitchen timer",
+  "Engine unit": "Mixer motor",
+  "Advanced circuit": "Thermostat",
+  "Steel and concrete for the end": "Fine china",
+  "Coal": "Firewood, bran and spent grain",
+  "Belts, undergrounds, splitters": "Canvas conveyor, underfloor conveyor, splitter",
+  "Inserters": "Tongs arm, ladle arm, quick tongs arm",
+  "Assembling machine": "Tinker's bench, then one machine per kitchen craft",
+  "Boiler and steam engine": "Stove engine",
+  "Power poles": "Power posts",
+  "Lab": "Tasting table",
+  "Rocket silo": "The Grand Banquet"
+ },
+ "journey_cost": {
+  "2": {
+   "conveyor": 400,
+   "samovar": 2,
+   "gatherer": 1,
+   "pastry-table": 1
+  },
+  "3": {
+   "conveyor": 520,
+   "espresso-bar": 2,
+   "gatherer": 1,
+   "roaster": 1,
+   "churn": 1
+  }
+ },
+ "prices": {
+  "flour": {
+   "sell": 7,
+   "sell_n": 20
+  },
+  "bran": {
+   "sell": 8,
+   "sell_n": 50
+  },
+  "country-loaf": {
+   "sell": 8,
+   "sell_n": 5,
+   "crate": 108,
+   "crate_n": 50
+  },
+  "butter": {
+   "sell": 9,
+   "sell_n": 20
+  },
+  "cheese": {
+   "sell": 5,
+   "sell_n": 10,
+   "crate": 33,
+   "crate_n": 50
+  },
+  "orchard-tart": {
+   "sell": 11,
+   "sell_n": 5,
+   "crate": 148,
+   "crate_n": 50
+  },
+  "sugar": {
+   "sell": 6,
+   "sell_n": 20
+  },
+  "caramel": {
+   "sell": 9,
+   "sell_n": 20
+  },
+  "hazelnut": {
+   "sell": 7,
+   "sell_n": 50,
+   "buy": 14,
+   "buy_n": 10
+  },
+  "praline": {
+   "sell": 6,
+   "sell_n": 10
+  },
+  "praline-box": {
+   "sell": 8,
+   "sell_n": 2,
+   "crate": 270,
+   "crate_n": 50
+  },
+  "egg": {
+   "sell": 6,
+   "sell_n": 20
+  },
+  "cherry": {
+   "sell": 5,
+   "sell_n": 50
+  },
+  "cherry-jam": {
+   "sell": 6,
+   "sell_n": 10
+  },
+  "banquet-cake": {
+   "sell": 7,
+   "sell_n": 1,
+   "crate": 472,
+   "crate_n": 50
+  },
+  "compost": {
+   "sell": 8,
+   "sell_n": 50
+  },
+  "beet-pulp": {
+   "sell": 6,
+   "sell_n": 50
+  },
+  "valley-ale": {
+   "sell": 6,
+   "sell_n": 5,
+   "crate": 81,
+   "crate_n": 50
+  },
+  "cellar-cider": {
+   "sell": 7,
+   "sell_n": 5,
+   "crate": 94,
+   "crate_n": 50
+  },
+  "beet-rum": {
+   "sell": 6,
+   "sell_n": 2,
+   "crate": 202,
+   "crate_n": 50
+  },
+  "cherry-liqueur": {
+   "sell": 7,
+   "sell_n": 2,
+   "crate": 236,
+   "crate_n": 50
+  },
+  "valley-sparkling": {
+   "sell": 8,
+   "sell_n": 2,
+   "crate": 270,
+   "crate_n": 50
+  },
+  "grape": {
+   "sell": 10,
+   "sell_n": 50
+  },
+  "draff": {
+   "sell": 6,
+   "sell_n": 50
+  },
+  "pomace": {
+   "sell": 6,
+   "sell_n": 50
+  },
+  "green-tea": {
+   "sell": 7,
+   "sell_n": 20,
+   "crate": 23,
+   "crate_n": 50
+  },
+  "black-tea": {
+   "sell": 7,
+   "sell_n": 10,
+   "crate": 47,
+   "crate_n": 50
+  },
+  "apple-tea": {
+   "sell": 8,
+   "sell_n": 10,
+   "crate": 54,
+   "crate_n": 50
+  },
+  "milk-tea": {
+   "sell": 9,
+   "sell_n": 10,
+   "crate": 60,
+   "crate_n": 50
+  },
+  "cherry-tea": {
+   "sell": 10,
+   "sell_n": 10,
+   "crate": 67,
+   "crate_n": 50
+  },
+  "blossom-tea": {
+   "sell": 6,
+   "sell_n": 5,
+   "crate": 81,
+   "crate_n": 50
+  },
+  "espresso": {
+   "sell": 8,
+   "sell_n": 10,
+   "crate": 54,
+   "crate_n": 50
+  },
+  "milk-coffee": {
+   "sell": 9,
+   "sell_n": 10,
+   "crate": 60,
+   "crate_n": 50
+  },
+  "mocha": {
+   "sell": 5,
+   "sell_n": 5,
+   "crate": 67,
+   "crate_n": 50
+  },
+  "caramel-coffee": {
+   "sell": 6,
+   "sell_n": 5,
+   "crate": 81,
+   "crate_n": 50
+  },
+  "vanilla-coffee": {
+   "sell": 6,
+   "sell_n": 5,
+   "crate": 81,
+   "crate_n": 50
+  },
+  "spirit-coffee": {
+   "sell": 10,
+   "sell_n": 5,
+   "crate": 135,
+   "crate_n": 50
+  },
+  "wheat": {
+   "buy": 60,
+   "buy_n": 20
+  },
+  "salt": {
+   "buy": 60,
+   "buy_n": 20
+  },
+  "fieldstone": {
+   "buy": 60,
+   "buy_n": 20
+  },
+  "firewood": {
+   "buy": 60,
+   "buy_n": 20
+  },
+  "apple": {
+   "buy": 16,
+   "buy_n": 10
+  },
+  "sugar-beet": {
+   "buy": 60,
+   "buy_n": 20
+  },
+  "cocoa-pod": {
+   "buy": 18,
+   "buy_n": 8
+  },
+  "tea-leaf": {
+   "buy": 180,
+   "buy_n": 20
+  },
+  "coffee-cherry": {
+   "buy": 360,
+   "buy_n": 20
+  }
+ },
+ "report": {
+  "factory": {
+   "country-loaf": {
+    "machines": {
+     "brick-oven": 6,
+     "kneader": 4,
+     "millstone": 2
+    },
+    "raw": {
+     "salt": 15.0,
+     "spring-water": 450.0,
+     "wheat": 75.0
+    },
+    "waste": {
+     "bran": [
+      18.8,
+      0
+     ]
+    },
+    "mw": 0.0,
+    "firewood": 20
+   },
+   "orchard-tart": {
+    "machines": {
+     "brick-oven": 7,
+     "pastry-table": 3,
+     "orchard": 4,
+     "cheese-press": 2,
+     "millstone": 1,
+     "churn": 2,
+     "dairy-barn": 2
+    },
+    "raw": {
+     "salt": 7.5,
+     "spring-water": 650.0,
+     "wheat": 55.0
+    },
+    "waste": {
+     "firewood": [
+      7.5,
+      0
+     ],
+     "bran": [
+      11.2,
+      20.0
+     ],
+     "skimmed-milk": [
+      300.0,
+      150.0
+     ],
+     "compost": [
+      20.0,
+      7.5
+     ]
+    },
+    "mw": 1.02,
+    "firewood": 32
+   },
+   "praline-box": {
+    "machines": {
+     "chocolatier": 11,
+     "tinkers-bench": 2,
+     "sugar-boiler": 6,
+     "roaster": 5,
+     "conche": 3,
+     "churn": 6,
+     "kiln": 1,
+     "orchard": 5,
+     "dairy-barn": 3,
+     "glasshouse": 3
+    },
+    "raw": {
+     "firewood": 7.5,
+     "old-kitchenware": 15.0,
+     "spring-water": 1840.0,
+     "sugar-beet": 50.0,
+     "wheat": 15.0
+    },
+    "waste": {
+     "used-mould": [
+      45.0,
+      45.0
+     ],
+     "skimmed-milk": [
+      450.0,
+      450.0
+     ],
+     "firewood": [
+      9.0,
+      0
+     ],
+     "beet-pulp": [
+      25.0,
+      0
+     ],
+     "compost": [
+      30.0,
+      12.8
+     ],
+     "bran": [
+      0,
+      30.0
+     ]
+    },
+    "mw": 5.93,
+    "firewood": 94
+   },
+   "banquet-cake": {
+    "machines": {
+     "decorating-table": 10,
+     "tunnel-oven": 4,
+     "sugar-boiler": 7,
+     "stand-mixer": 4,
+     "conche": 2,
+     "orchard": 3,
+     "glasshouse": 4,
+     "roaster": 2,
+     "millstone": 2,
+     "hen-house": 3,
+     "churn": 4,
+     "dairy-barn": 5
+    },
+    "raw": {
+     "spring-water": 1876.7,
+     "wheat": 156.0,
+     "sugar-beet": 83.3
+    },
+    "waste": {
+     "firewood": [
+      5.0,
+      0
+     ],
+     "bran": [
+      22.5,
+      60.0
+     ],
+     "skimmed-milk": [
+      900.0,
+      900.0
+     ],
+     "beet-pulp": [
+      41.7,
+      0
+     ],
+     "compost": [
+      60.0,
+      10.5
+     ]
+    },
+    "mw": 10.26,
+    "firewood": 166
+   },
+   "valley-ale": {
+    "machines": {
+     "fermenting-tub": 2,
+     "brew-kettle": 1,
+     "kneader": 1,
+     "kiln": 2,
+     "brick-oven": 1,
+     "millstone": 1
+    },
+    "raw": {
+     "spring-water": 116.7,
+     "wheat": 8.3,
+     "fieldstone": 10.0
+    },
+    "waste": {
+     "draff": [
+      3.3,
+      0
+     ],
+     "bran": [
+      0.4,
+      0
+     ]
+    },
+    "mw": 0.0,
+    "firewood": 3
+   },
+   "cellar-cider": {
+    "machines": {
+     "barrel-cellar": 2,
+     "fermenting-tub": 2,
+     "kiln": 2,
+     "fruit-press": 1,
+     "kneader": 1,
+     "orchard": 1,
+     "millstone": 1
+    },
+    "raw": {
+     "spring-water": 106.2,
+     "fieldstone": 10.0,
+     "wheat": 1.2
+    },
+    "waste": {
+     "pomace": [
+      2.5,
+      0
+     ],
+     "firewood": [
+      1.6,
+      0
+     ],
+     "bran": [
+      0.3,
+      0
+     ],
+     "compost": [
+      0,
+      1.6
+     ]
+    },
+    "mw": 0.2,
+    "firewood": 4
+   },
+   "beet-rum": {
+    "machines": {
+     "barrel-cellar": 4,
+     "pot-still": 2,
+     "sugar-boiler": 3,
+     "kiln": 2,
+     "fermenting-tub": 4,
+     "churn": 2,
+     "kneader": 1,
+     "dairy-barn": 1,
+     "millstone": 1
+    },
+    "raw": {
+     "spring-water": 239.6,
+     "salt": 10.0,
+     "sugar-beet": 13.8,
+     "wheat": 3.5
+    },
+    "waste": {
+     "tails": [
+      50.0,
+      0
+     ],
+     "compost": [
+      3.8,
+      0
+     ],
+     "skimmed-milk": [
+      6.2,
+      0
+     ],
+     "beet-pulp": [
+      6.9,
+      0
+     ],
+     "bran": [
+      0.8,
+      0.4
+     ]
+    },
+    "mw": 1.46,
+    "firewood": 25
+   },
+   "cherry-liqueur": {
+    "machines": {
+     "barrel-cellar": 5,
+     "pot-still": 2,
+     "conche": 1,
+     "orchard": 1,
+     "kiln": 2,
+     "fermenting-tub": 4,
+     "roaster": 1,
+     "sugar-boiler": 2,
+     "kneader": 1,
+     "glasshouse": 1,
+     "millstone": 1
+    },
+    "raw": {
+     "spring-water": 305.6,
+     "salt": 10.0,
+     "sugar-beet": 14.4,
+     "wheat": 3.3
+    },
+    "waste": {
+     "tails": [
+      50.0,
+      0
+     ],
+     "compost": [
+      3.3,
+      1.0
+     ],
+     "firewood": [
+      0.8,
+      0
+     ],
+     "beet-pulp": [
+      7.2,
+      0
+     ],
+     "bran": [
+      0.8,
+      0
+     ],
+     "skimmed-milk": [
+      0,
+      25.0
+     ]
+    },
+    "mw": 1.67,
+    "firewood": 28
+   },
+   "valley-sparkling": {
+    "machines": {
+     "riddling-rack": 7,
+     "fermenting-tub": 5,
+     "pot-still": 1,
+     "sugar-boiler": 2,
+     "kiln": 2,
+     "fruit-press": 1,
+     "kneader": 1,
+     "vineyard": 2,
+     "millstone": 1
+    },
+    "raw": {
+     "spring-water": 355.6,
+     "sugar-beet": 12.2,
+     "salt": 10.0,
+     "wheat": 5.6
+    },
+    "waste": {
+     "tails": [
+      33.3,
+      0
+     ],
+     "compost": [
+      2.2,
+      2.5
+     ],
+     "pomace": [
+      3.3,
+      0
+     ],
+     "beet-pulp": [
+      6.1,
+      0
+     ],
+     "firewood": [
+      2.5,
+      0
+     ],
+     "bran": [
+      1.4,
+      0
+     ]
+    },
+    "mw": 1.64,
+    "firewood": 28
+   },
+   "green-tea": {
+    "machines": {
+     "samovar": 1
+    },
+    "raw": {
+     "tea-leaf": 10.0,
+     "spring-water": 100.0
+    },
+    "waste": {},
+    "mw": 0.09,
+    "firewood": 2
+   },
+   "black-tea": {
+    "machines": {
+     "samovar": 1,
+     "pastry-table": 1
+    },
+    "raw": {
+     "spring-water": 100.0,
+     "tea-leaf": 20.0
+    },
+    "waste": {},
+    "mw": 0.18,
+    "firewood": 4
+   },
+   "apple-tea": {
+    "machines": {
+     "samovar": 1,
+     "pastry-table": 1,
+     "orchard": 1
+    },
+    "raw": {
+     "spring-water": 137.5,
+     "tea-leaf": 20.0
+    },
+    "waste": {
+     "firewood": [
+      0.6,
+      0
+     ],
+     "compost": [
+      0,
+      0.6
+     ]
+    },
+    "mw": 0.23,
+    "firewood": 4
+   },
+   "milk-tea": {
+    "machines": {
+     "samovar": 1,
+     "pastry-table": 1,
+     "dairy-barn": 1
+    },
+    "raw": {
+     "spring-water": 116.7,
+     "tea-leaf": 20.0,
+     "wheat": 0.8
+    },
+    "waste": {
+     "compost": [
+      1.7,
+      0
+     ],
+     "bran": [
+      0,
+      1.7
+     ]
+    },
+    "mw": 0.28,
+    "firewood": 5
+   },
+   "cherry-tea": {
+    "machines": {
+     "samovar": 1,
+     "pastry-table": 1,
+     "orchard": 1,
+     "sugar-boiler": 2
+    },
+    "raw": {
+     "tea-leaf": 20.0,
+     "spring-water": 158.3,
+     "sugar-beet": 1.7
+    },
+    "waste": {
+     "firewood": [
+      0.8,
+      0
+     ],
+     "beet-pulp": [
+      0.8,
+      0
+     ],
+     "compost": [
+      0,
+      0.8
+     ]
+    },
+    "mw": 0.58,
+    "firewood": 10
+   },
+   "blossom-tea": {
+    "machines": {
+     "samovar": 1,
+     "pastry-table": 1,
+     "glasshouse": 1,
+     "sugar-boiler": 2,
+     "orchard": 1
+    },
+    "raw": {
+     "tea-leaf": 20.0,
+     "spring-water": 194.2,
+     "sugar-beet": 3.3
+    },
+    "waste": {
+     "firewood": [
+      0.6,
+      0
+     ],
+     "beet-pulp": [
+      1.7,
+      0
+     ],
+     "compost": [
+      0,
+      1.1
+     ]
+    },
+    "mw": 0.79,
+    "firewood": 13
+   },
+   "espresso": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 1,
+     "churn": 1
+    },
+    "raw": {
+     "spring-water": 130.0,
+     "coffee-cherry": 20.0
+    },
+    "waste": {},
+    "mw": 0.42,
+    "firewood": 7
+   },
+   "milk-coffee": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 1,
+     "dairy-barn": 1,
+     "churn": 1
+    },
+    "raw": {
+     "spring-water": 150.0,
+     "wheat": 1.0,
+     "coffee-cherry": 20.0
+    },
+    "waste": {
+     "compost": [
+      2.0,
+      0
+     ],
+     "bran": [
+      0,
+      2.0
+     ]
+    },
+    "mw": 0.53,
+    "firewood": 9
+   },
+   "mocha": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 2,
+     "conche": 1,
+     "sugar-boiler": 2,
+     "churn": 1,
+     "glasshouse": 1
+    },
+    "raw": {
+     "coffee-cherry": 20.0,
+     "spring-water": 160.6,
+     "sugar-beet": 2.8
+    },
+    "waste": {
+     "beet-pulp": [
+      1.4,
+      0
+     ],
+     "skimmed-milk": [
+      0,
+      25.0
+     ],
+     "compost": [
+      0,
+      0.2
+     ]
+    },
+    "mw": 1.39,
+    "firewood": 22
+   },
+   "caramel-coffee": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 1,
+     "sugar-boiler": 3,
+     "churn": 3,
+     "dairy-barn": 1
+    },
+    "raw": {
+     "coffee-cherry": 20.0,
+     "spring-water": 175.0,
+     "sugar-beet": 1.7,
+     "wheat": 1.8
+    },
+    "waste": {
+     "skimmed-milk": [
+      55.0,
+      0
+     ],
+     "beet-pulp": [
+      0.8,
+      0
+     ],
+     "compost": [
+      3.7,
+      0
+     ],
+     "bran": [
+      0,
+      3.7
+     ]
+    },
+    "mw": 1.25,
+    "firewood": 20
+   },
+   "vanilla-coffee": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 1,
+     "stand-mixer": 1,
+     "sugar-boiler": 2,
+     "churn": 2,
+     "glasshouse": 1,
+     "dairy-barn": 1
+    },
+    "raw": {
+     "coffee-cherry": 20.0,
+     "spring-water": 195.8,
+     "sugar-beet": 2.5,
+     "wheat": 1.7
+    },
+    "waste": {
+     "skimmed-milk": [
+      50.0,
+      0
+     ],
+     "beet-pulp": [
+      1.2,
+      0
+     ],
+     "compost": [
+      3.3,
+      0.2
+     ],
+     "bran": [
+      0,
+      3.3
+     ]
+    },
+    "mw": 1.52,
+    "firewood": 24
+   },
+   "spirit-coffee": {
+    "machines": {
+     "espresso-bar": 1,
+     "roaster": 1,
+     "pot-still": 1,
+     "churn": 3,
+     "sugar-boiler": 2,
+     "fermenting-tub": 2,
+     "kneader": 1,
+     "dairy-barn": 1,
+     "millstone": 1
+    },
+    "raw": {
+     "coffee-cherry": 20.0,
+     "spring-water": 280.0,
+     "sugar-beet": 10.0,
+     "wheat": 2.5
+    },
+    "waste": {
+     "tails": [
+      25.0,
+      0
+     ],
+     "compost": [
+      3.3,
+      0
+     ],
+     "skimmed-milk": [
+      25.0,
+      0
+     ],
+     "beet-pulp": [
+      5.0,
+      0
+     ],
+     "bran": [
+      0.4,
+      1.7
+     ]
+    },
+    "mw": 1.32,
+    "firewood": 22
+   }
+  },
+  "order": [
+   "first-copper",
+   "first-flour",
+   "first-dough",
+   "first-loaf",
+   "tinkering",
+   "sorting",
+   "long-reach",
+   "strong-hands",
+   "market-day",
+   "line-shafts",
+   "brewing",
+   "powered-gathering",
+   "storage",
+   "imports",
+   "dairy",
+   "good-company",
+   "deep-pockets",
+   "cheesemaking",
+   "orchards",
+   "spent-grain",
+   "pastry-making",
+   "keen-palate",
+   "glazing",
+   "sugar-boiling",
+   "cider-making",
+   "tea-house",
+   "caramel",
+   "quick-carrying",
+   "glasshouses",
+   "merry-hands",
+   "tea-break",
+   "sure-grip",
+   "roasting",
+   "distilling",
+   "tea-basket",
+   "conching",
+   "coffee-house",
+   "chocolate-work",
+   "barista",
+   "refined-palate",
+   "exports",
+   "full-trays",
+   "cherry-trees",
+   "fine-china",
+   "grand-mixing",
+   "toast-the-cooks",
+   "coffee-break",
+   "vanilla-vines",
+   "tunnel-baking",
+   "cherry-liqueur",
+   "cake-decorating",
+   "wine-growing",
+   "evening-tea",
+   "evening-coffee",
+   "grand-toast",
+   "generous-harvest",
+   "after-dinner",
+   "the-grand-banquet"
+  ],
+  "effort": {
+   "bran": 0.5,
+   "compost": 0.5,
+   "skimmed-milk": 0.03,
+   "beet-pulp": 0.4,
+   "used-mould": 0.0,
+   "draff": 0.4,
+   "pomace": 0.4,
+   "tails": 0.02,
+   "wheat": 1,
+   "salt": 1,
+   "fieldstone": 1,
+   "old-kitchenware": 1,
+   "firewood": 1,
+   "sugar-beet": 1,
+   "plank": 0.53,
+   "hearth-brick": 2.38,
+   "copper-sheet": 1.38,
+   "crank": 2.83,
+   "kitchen-timer": 4.86,
+   "mixer-motor": 13.89,
+   "salt-glass": 2.77,
+   "thermostat": 15.98,
+   "fine-china": 4.94,
+   "spring-water": 0.01,
+   "praline-mould": 0.53,
+   "gift-box": 1.02,
+   "flour": 1.12,
+   "levain": 1.89,
+   "dough": 2.05,
+   "country-loaf": 5.54,
+   "milk": 0.06,
+   "cream": 0.13,
+   "butter": 1.58,
+   "cheese": 1.76,
+   "apple": 0.55,
+   "pastry": 3.5,
+   "raw-tart": 5.96,
+   "orchard-tart": 7.64,
+   "beet-syrup": 0.11,
+   "sugar": 0.92,
+   "caramel": 1.43,
+   "hazelnut": 0.44,
+   "roasted-hazelnut": 0.68,
+   "cocoa-pod": 0.71,
+   "roasted-cocoa": 0.6,
+   "chocolate": 0.11,
+   "praline": 1.96,
+   "praline-box": 13.95,
+   "egg": 0.97,
+   "cherry": 0.37,
+   "vanilla": 1.14,
+   "cherry-jam": 2.14,
+   "cake-batter": 0.25,
+   "sponge": 6.82,
+   "vanilla-cream": 0.2,
+   "banquet-cake": 24.37,
+   "malt": 1.24,
+   "clay-jug": 1.38,
+   "wort": 0.13,
+   "valley-ale": 4.18,
+   "apple-must": 0.1,
+   "young-cider": 0.22,
+   "cellar-cider": 4.92,
+   "glass-bottle": 1.58,
+   "beet-wash": 0.17,
+   "raw-spirit": 1.08,
+   "beet-rum": 9.88,
+   "grape": 0.7,
+   "cherry-liqueur": 11.49,
+   "grape-must": 0.14,
+   "base-wine": 0.25,
+   "valley-sparkling": 14.16,
+   "tea-leaf": 1,
+   "rolled-tea": 2.18,
+   "coffee-cherry": 1,
+   "green-coffee": 2.21,
+   "roasted-coffee": 2.45,
+   "green-tea": 1.23,
+   "black-tea": 2.47,
+   "apple-tea": 2.81,
+   "milk-tea": 2.87,
+   "cherry-tea": 3.25,
+   "blossom-tea": 3.73,
+   "espresso": 2.67,
+   "milk-coffee": 3.06,
+   "mocha": 3.54,
+   "caramel-coffee": 3.96,
+   "vanilla-coffee": 4.15,
+   "spirit-coffee": 6.53
+  },
+  "food_needed": {
+   "country-loaf": 4928,
+   "orchard-tart": 3654,
+   "praline-box": 2490,
+   "banquet-cake": 800,
+   "valley-ale": 595,
+   "cellar-cider": 685,
+   "beet-rum": 685,
+   "cherry-liqueur": 560,
+   "valley-sparkling": 350,
+   "green-tea": 20,
+   "black-tea": 20,
+   "apple-tea": 36,
+   "milk-tea": 36,
+   "cherry-tea": 48,
+   "blossom-tea": 48,
+   "espresso": 24,
+   "milk-coffee": 24,
+   "mocha": 44,
+   "caramel-coffee": 44,
+   "vanilla-coffee": 48,
+   "spirit-coffee": 48
+  },
+  "one_table_hours": 23.2,
+  "coins_back_from_100": 92.1,
+  "tasting": {
+   "required": [
+    "after-dinner",
+    "barista",
+    "brewing",
+    "cake-decorating",
+    "caramel",
+    "cheesemaking",
+    "cherry-liqueur",
+    "cherry-trees",
+    "chocolate-work",
+    "cider-making",
+    "coffee-break",
+    "coffee-house",
+    "conching",
+    "dairy",
+    "distilling",
+    "evening-coffee",
+    "evening-tea",
+    "fine-china",
+    "first-copper",
+    "first-dough",
+    "first-flour",
+    "first-loaf",
+    "glasshouses",
+    "glazing",
+    "grand-mixing",
+    "line-shafts",
+    "orchards",
+    "pastry-making",
+    "roasting",
+    "sugar-boiling",
+    "tea-basket",
+    "tea-break",
+    "tea-house",
+    "the-grand-banquet",
+    "tinkering",
+    "tunnel-baking",
+    "vanilla-vines",
+    "wine-growing"
+   ],
+   "packs": {
+    "country-loaf": 2583,
+    "orchard-tart": 2249,
+    "praline-box": 1335,
+    "cherry-liqueur": 425,
+    "banquet-cake": 140,
+    "valley-ale": 220,
+    "cellar-cider": 260,
+    "beet-rum": 290,
+    "valley-sparkling": 140,
+    "green-tea": 20,
+    "black-tea": 20,
+    "apple-tea": 36,
+    "milk-tea": 36,
+    "espresso": 24,
+    "milk-coffee": 24,
+    "mocha": 44,
+    "caramel-coffee": 44,
+    "vanilla-coffee": 28,
+    "spirit-coffee": 28,
+    "cherry-tea": 28,
+    "blossom-tea": 28
+   },
+   "extra": {
+    "country-loaf": 1145,
+    "valley-ale": 75,
+    "orchard-tart": 880,
+    "cellar-cider": 125,
+    "praline-box": 555,
+    "beet-rum": 245,
+    "banquet-cake": 60,
+    "cherry-liqueur": 60,
+    "valley-sparkling": 60
+   },
+   "service": {
+    "country-loaf": 1200,
+    "cheese": 600,
+    "butter": 300,
+    "valley-ale": 300,
+    "fine-china": 600,
+    "orchard-tart": 525,
+    "cellar-cider": 300,
+    "praline-box": 600,
+    "beet-rum": 150,
+    "banquet-cake": 600,
+    "valley-sparkling": 150,
+    "cherry-liqueur": 75,
+    "vanilla-coffee": 20,
+    "spirit-coffee": 20,
+    "cherry-tea": 20,
+    "blossom-tea": 20
+   },
+   "preview": {
+    "first-copper": [],
+    "first-flour": [],
+    "first-dough": [],
+    "first-loaf": [],
+    "tinkering": [],
+    "sorting": [],
+    "long-reach": [],
+    "strong-hands": [],
+    "market-day": [],
+    "line-shafts": [],
+    "powered-gathering": [],
+    "storage": [],
+    "deep-pockets": [],
+    "imports": [],
+    "dairy": [],
+    "cheesemaking": [],
+    "orchards": [],
+    "pastry-making": [],
+    "keen-palate": [],
+    "glazing": [],
+    "sugar-boiling": [],
+    "caramel": [],
+    "quick-carrying": [],
+    "sure-grip": [],
+    "glasshouses": [],
+    "roasting": [],
+    "conching": [],
+    "chocolate-work": [],
+    "refined-palate": [],
+    "exports": [],
+    "full-trays": [],
+    "cherry-trees": [],
+    "fine-china": [],
+    "grand-mixing": [],
+    "vanilla-vines": [],
+    "tunnel-baking": [],
+    "cake-decorating": [],
+    "the-grand-banquet": [
+     "banquet-cake",
+     "beet-rum",
+     "blossom-tea",
+     "cellar-cider",
+     "cherry-liqueur",
+     "cherry-tea",
+     "country-loaf",
+     "orchard-tart",
+     "praline-box",
+     "spirit-coffee",
+     "valley-ale",
+     "valley-sparkling",
+     "vanilla-coffee"
+    ],
+    "brewing": [],
+    "good-company": [],
+    "spent-grain": [],
+    "cider-making": [],
+    "merry-hands": [],
+    "distilling": [],
+    "toast-the-cooks": [],
+    "cherry-liqueur": [],
+    "wine-growing": [],
+    "grand-toast": [],
+    "generous-harvest": [],
+    "tea-house": [],
+    "tea-break": [],
+    "tea-basket": [],
+    "coffee-house": [],
+    "barista": [],
+    "coffee-break": [],
+    "evening-tea": [],
+    "evening-coffee": [],
+    "after-dinner": []
+   }
+  }
+ }
+}

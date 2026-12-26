@@ -1,0 +1,1792 @@
+Kettlevale 0.4.0 | Recordings and original scores
+
+All source recordings listed below are CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Edits include cuts, layering, dynamics, filtering, recorded room convolution and Vorbis encoding.
+Original compositions and arrangements for Kettlevale are part of this MIT project.
+
+VSCO 2 Community Edition | Versilian Studios, Sam Gossner and Simon Dalzell (Ivy Audio). Sample cutting by Elan Hickler.
+https://versilian-studios.com/vsco-community/
+https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE
+Lossless WAV instrument samples. The exact source names, hashes and uses follow the field credits.
+
+Flour at First Light (dew) | Morning · first loaves | D major, 3/4, 72 | Harp, Flute, Pizzicato cellos | 30 s × 6
+Under the Pear Trees (orchard) | Dairy and orchard | G major, 6/8, 80 | Upright piano, Fiddle, Bowed cellos | 27 s × 6
+Threads of Honey (sugar) | Confectionery | B♭ major, 2/4, 96 | Harp, Clarinet, Pizzicato cellos | 20 s × 6
+Long Table, Open Door (feast) | Grand Banquet | F major, 4/4, 90 | Upright piano, Fiddle, Pizzicato cellos with spoon pickups | 32 s × 6
+Lights Across the Water (dusk) | Evening and night | A minor, 5/4, 60 | Harp, Clarinet, Bowed cellos | 40 s × 6
+The Last Place Set (toast) | Ending | C major, 3/4, 90 | Upright piano, Flute, Bowed cellos | 8 s × 3
+
+Freesound | CC0 1.0 | Public HQ previews
+
+Coffeemaker-steam-hiss.aif | nmscher | CC0 1.0 | bubble, coffee and tea
+https://freesound.org/people/nmscher/sounds/87983/
+https://cdn.freesound.org/previews/87/87983_1188748-hq.mp3
+SHA-256 b284d6608c95f1d6e10c3964917f8e22cf7f068e00ff179e045ea0149d2ce41a
+
+Lemon,Juicy,Squeeze,Fruit.wav | Filipe Chagas | CC0 1.0 | timber, whisk
+https://freesound.org/people/Filipe%20Chagas/sounds/91915/
+https://cdn.freesound.org/previews/91/91915_1512131-hq.mp3
+SHA-256 413e94d3def6ba083a90033873197234fe9593660a7f3c89bd816d3e46d5c1f4
+
+Water bubbling | chrisbeckstrom | CC0 1.0 | boil, bubble
+https://freesound.org/people/chrisbeckstrom/sounds/138227/
+https://cdn.freesound.org/previews/138/138227_89051-hq.mp3
+SHA-256 608e3618f997c07761fea0ef11996f05d24325fdc2580f9ecbac3a76e1b1f8a9
+
+ding 3.wav | organicmanpl | CC0 1.0 | step
+https://freesound.org/people/organicmanpl/sounds/149268/
+https://cdn.freesound.org/previews/149/149268_1083532-hq.mp3
+SHA-256 62708e0d0ca9c5f9caa58b518dcbbf49beeca4cc83f9102e9ed65e81bc33d406
+
+Small Stream In Wood.wav | lolamadeus | CC0 1.0 | water
+https://freesound.org/people/lolamadeus/sounds/179364/
+https://cdn.freesound.org/previews/179/179364_544580-hq.mp3
+SHA-256 fae2a4392fcf75fb7c2e4e7d3de6a1e499a38ab3e5e1108ed594051eb0ff5c37
+
+Small Metal Pots Rattling.wav | CapsLok | CC0 1.0 | boil, copper, motor, coffee and tea
+https://freesound.org/people/CapsLok/sounds/181261/
+https://cdn.freesound.org/previews/181/181261_850742-hq.mp3
+SHA-256 7aba3e47c9934662f830a483fe7f9b692575444647f0e3137d6490236ad20bc6
+
+water dripping in faucet 1.wav | bushi3593 | CC0 1.0 | bubble, water
+https://freesound.org/people/bushi3593/sounds/219373/
+https://cdn.freesound.org/previews/219/219373_4037654-hq.mp3
+SHA-256 6dd711a70fc5b4e5245afdf4dc4b54c09eea132a4902c205e0da586dd2f911b0
+
+crickets.WAV | DisasterServices | CC0 1.0 | night
+https://freesound.org/people/DisasterServices/sounds/252787/
+https://cdn.freesound.org/previews/252/252787_3873802-hq.mp3
+SHA-256 57e00f715de5cc9d79db5778edc95754c3dc1801244ab2b73e4a94e7a9a46f88
+
+20141025 Kijjaz - IR New Office 01.aiff | kijjaz | CC0 1.0 | Reflections on all effects and music, Room reflections on all nine
+https://freesound.org/people/kijjaz/sounds/252847/
+https://cdn.freesound.org/previews/252/252847_26950-hq.mp3
+SHA-256 7fb9bb0d94251819fd1caf60e6a424a74986c550fe3d3cb2b8f4ebbb4e9fa362
+
+fire_crackling.wav | ceich93 | CC0 1.0 | hearth
+https://freesound.org/people/ceich93/sounds/263864/
+https://cdn.freesound.org/previews/263/263864_4457609-hq.mp3
+SHA-256 c9cec454ebee43c20fd185948e42ea8fbde9479af8661043635fe219e1217242
+
+Stone rolling on stone_pestle & mortar.wav | Alex_hears_things | CC0 1.0 | stone, timber, whisk
+https://freesound.org/people/Alex_hears_things/sounds/316688/
+https://cdn.freesound.org/previews/316/316688_2309965-hq.mp3
+SHA-256 44a1abd73f059f7b6b91f4ad4e945ea9213850f63ca622ca754fb0dc58e586b5
+
+brass_bell_01_take7 | nicola_ariutti | CC0 1.0 | step
+https://freesound.org/people/nicola_ariutti/sounds/331676/
+https://cdn.freesound.org/previews/331/331676_1433145-hq.mp3
+SHA-256 5ceb8656b94031a8a12a028b1aa3e666dfd60fbc73804c2e6c5eb6bc8cd09d2b
+
+Copper Tea Kettle, water, boil, whistle_1.wav | scotthopkins | CC0 1.0 | boil, copper, coffee and tea
+https://freesound.org/people/scotthopkins/sounds/351599/
+https://cdn.freesound.org/previews/351/351599_5542629-hq.mp3
+SHA-256 df6f07e873fdc7f52b047790a389098a71afe5390a351e64c1db021dfe78dbde
+
+Fire Crackle with Roaring Chimney | TheWoodlandNomad | CC0 1.0 | hearth
+https://freesound.org/people/TheWoodlandNomad/sounds/363091/
+https://cdn.freesound.org/previews/363/363091_6612464-hq.mp3
+SHA-256 def0f0468d0394265d50343ee414a0af562002ee6c59af847259c3264ae370cf
+
+Making Yorkshire puddings.wav | BeeProductive | CC0 1.0 | motor, whisk
+https://freesound.org/people/BeeProductive/sounds/389403/
+https://cdn.freesound.org/previews/389/389403_4298084-hq.mp3
+SHA-256 65aec442a0d7414d5cd8459310a76ac79f1e6e2649d28ba767f97d929bf14f26
+
+Reception Bell | FlashTrauma | CC0 1.0 | step
+https://freesound.org/people/FlashTrauma/sounds/398281/
+https://cdn.freesound.org/previews/398/398281_2351866-hq.mp3
+SHA-256 35cdee99bd406d217b1ae3bd6f01d7572039d84640882e30ceb09d0e87e7c97e
+
+cows_mooing_mono_4824.wav | Mystikuum | CC0 1.0 | cow
+https://freesound.org/people/Mystikuum/sounds/401636/
+https://cdn.freesound.org/previews/401/401636_1643758-hq.mp3
+SHA-256 e1a4753ee925f9668a6c71e62d64322ff4a772919a83bedd86e5c16934827e28
+
+Rice's Noise.wav | Amandha | CC0 1.0 | hen, stone
+https://freesound.org/people/Amandha/sounds/407001/
+https://cdn.freesound.org/previews/407/407001_7934882-hq.mp3
+SHA-256 dc2a12f71e176c01c6f0775691ee9cb2a27c6e10bb5cc1fec8502e2734deb239
+
+Fire_Wood_Crackle_Dry.WAV | 29chaza | CC0 1.0 | hearth
+https://freesound.org/people/29chaza/sounds/418274/
+https://cdn.freesound.org/previews/418/418274_6182465-hq.mp3
+SHA-256 bb701252a38d83c93e6ce4c3a8e527ebc79fe77244e1c9b0ee548fc36bbbac65
+
+Sound of crickets at night | joanaseabra | CC0 1.0 | night
+https://freesound.org/people/joanaseabra/sounds/424871/
+https://cdn.freesound.org/previews/424/424871_8521755-hq.mp3
+SHA-256 e3f99ae9f33ab30fa1b185761dc04652d91ac5e316ae4808075649672f901a72
+
+33cm ceramic bowl - tone - wooden spoon.wav | Anthousai | CC0 1.0 | china, phase, step
+https://freesound.org/people/Anthousai/sounds/448073/
+https://cdn.freesound.org/previews/448/448073_5923045-hq.mp3
+SHA-256 0645ea1fe66d2b4e397b0ce1730c80ca4a795222b514759e6c9ed6d2319fae15
+
+Chicken clucking | Breviceps | CC0 1.0 | hen
+https://freesound.org/people/Breviceps/sounds/456803/
+https://cdn.freesound.org/previews/456/456803_9159316-hq.mp3
+SHA-256 4d4bbffa4297df2c4a61afc9acb348567e59a3b32ac819a1494a3897097cfff0
+
+forest-birds3a.WAV | pborel | CC0 1.0 | birds, wind
+https://freesound.org/people/pborel/sounds/474342/
+https://cdn.freesound.org/previews/474/474342_9461190-hq.mp3
+SHA-256 357da3be5d6cabad3d34d81545bb18c0b46256a20beab00f2c47afe25b40721f
+
+Cow moo #8 | spurioustransients | CC0 1.0 | cow
+https://freesound.org/people/spurioustransients/sounds/513565/
+https://cdn.freesound.org/previews/513/513565_2898771-hq.mp3
+SHA-256 8172880d85714d56de54c65e097f8e473cf2666b3f060bc4c37acdac1726691b
+
+wood creak rocking chair squeak.wav | rsellick | CC0 1.0 | cow, stone, timber
+https://freesound.org/people/rsellick/sounds/545551/
+https://cdn.freesound.org/previews/545/545551_6233742-hq.mp3
+SHA-256 b5ed7be5dddd8ba2fc29f2f6f787e3f5a2b7680c6891d4137fab238ab7481d60
+
+Cow Moo 2 | invertedturtle | CC0 1.0 | cow
+https://freesound.org/people/invertedturtle/sounds/546479/
+https://cdn.freesound.org/previews/546/546479_11588763-hq.mp3
+SHA-256 525956b3487db4dd17ea225810f921c28759507eaf654d797e16d3d0ad6e35ad
+
+Cow Moo | invertedturtle | CC0 1.0 | cow
+https://freesound.org/people/invertedturtle/sounds/546481/
+https://cdn.freesound.org/previews/546/546481_11588763-hq.mp3
+SHA-256 286f307804383a5b1c7965a79717c1d3d4c7bc2ebb79a6fa96e2505e279b2042
+
+water boiling in pot hollow1.flac | kyles | CC0 1.0 | boil, bubble, motor
+https://freesound.org/people/kyles/sounds/637935/
+https://cdn.freesound.org/previews/637/637935_612689-hq.mp3
+SHA-256 b6fdb1ff354a6dce3d8792ff386ee3ae12882ef29228fbf4ccb72932768e41ad
+
+KitchenAid Mixer. | Tom_Kaszuba | CC0 1.0 | motor
+https://freesound.org/people/Tom_Kaszuba/sounds/658328/
+https://cdn.freesound.org/previews/658/658328_11673893-hq.mp3
+SHA-256 5aabf1bb10f6e782f314c81bf4acc3f2e8546568bbe87048c87a6e038e9a78ca
+
+temple_bell_002.wav | tec_studio | CC0 1.0 | phase
+https://freesound.org/people/tec_studio/sounds/668647/
+https://cdn.freesound.org/previews/668/668647_1431924-hq.mp3
+SHA-256 0e392073380356e730443539fa562a78793a5ff361c3b7467cd542321572c57d
+
+130914 Wind in pine trees, slow light, forest, pink noise Sarah's cottage ON | TRP | CC0 1.0 | birds, cow, hen, night, wind
+https://freesound.org/people/TRP/sounds/715696/
+https://cdn.freesound.org/previews/715/715696_97550-hq.mp3
+SHA-256 b78811fefd62bddb6ec25f4c61ca8a2e4968c8759541e186b66a5ee772b63344
+
+Chickens_waiting_to_be_fed_farm_light_wind_bird_song | nickmaysoundmusic | CC0 1.0 | hen
+https://freesound.org/people/nickmaysoundmusic/sounds/724216/
+https://cdn.freesound.org/previews/724/724216_1287465-hq.mp3
+SHA-256 efe4f8954a7f8b701b400d473c807f16ae9030c8a9c3ecd2474312fa048c4c2c
+
+River - Light stream, daytime | Vrymaa | CC0 1.0 | birds, water
+https://freesound.org/people/Vrymaa/sounds/734931/
+https://cdn.freesound.org/previews/734/734931_13973196-hq.mp3
+SHA-256 d6433b1f905788db879372be7e21e0ffdd284db8343fd8c8582b7bea00916c07
+
+Wind Blowing Through Trees | BRAINWAVEOfficial | CC0 1.0 | wind
+https://freesound.org/people/BRAINWAVEOfficial/sounds/745441/
+https://cdn.freesound.org/previews/745/745441_16013862-hq.mp3
+SHA-256 499bd6871255b16a8f8b17df2bf77d04315641c7d9945efcb18228429ae79ca3
+
+Tableware - Handle plates | Vrymaa | CC0 1.0 | china
+https://freesound.org/people/Vrymaa/sounds/797581/
+https://cdn.freesound.org/previews/797/797581_13973196-hq.mp3
+SHA-256 408ef2e88aba0472e3640ca9a289fee033792feac0f495fa9e8c531ffdc3089b
+
+MusicalSpoon_Small_Single_Strike_x8 | loganzsound | CC0 1.0 | Long Table, Open Door, china, copper, phase, step, coffee and tea
+https://freesound.org/people/loganzsound/sounds/800378/
+https://cdn.freesound.org/previews/800/800378_16682330-hq.mp3
+SHA-256 e51882c135eed7d250e70548c6e8e171f257542707d881f40d70bcd6e108bc00
+
+Rice grains poured into a cup recorded with contact microphone | bassimat | CC0 1.0 | stone
+https://freesound.org/people/bassimat/sounds/823855/
+https://cdn.freesound.org/previews/823/823855_15636277-hq.mp3
+SHA-256 55b59c91d34f867524be5fdfb632bdde4a04614abe85612c7a901050c1451290
+
+single_rin_hit_long_and_fade | JRVisuals | CC0 1.0 | phase
+https://freesound.org/people/JRVisuals/sounds/885478/
+https://cdn.freesound.org/previews/885/885478_21253-hq.mp3
+SHA-256 2e181cbee26d87b06a97e309075ff48c39d5ebf7b6a13109b1127db3734062b5
+
+VSCO 2 CE | Versilian Studios | CC0 1.0
+Take names use piece-part/variation, e.g. dew-23 means flute, third take.
+
+Strings/Cello Section/susvib/susvib_G1_v3_1.wav | CC0 1.0 | dusk-31, dusk-33, orchard-31, orchard-32, orchard-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v3_1.wav
+SHA-256 e4c61d4ab855ec20ddb69ff608a1c066ff8a779ddd08d1dfe1d534d3a4563ad0
+
+Strings/Cello Section/susvib/susvib_G1_v1_1.wav | CC0 1.0 | dusk-31, dusk-32, dusk-33, orchard-31, orchard-32, orchard-33, toast-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav
+SHA-256 9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba
+
+Strings/Cello Section/susvib/susvib_B1_v3_1.wav | CC0 1.0 | dusk-31, orchard-31, orchard-32, orchard-33, toast-31, toast-32, toast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v3_1.wav
+SHA-256 8331a0e13f41243efab111f9b5e9185524c27ee48631269acecafc954ab7eaa8
+
+Strings/Cello Section/susvib/susvib_E1_v3_1.wav | CC0 1.0 | dusk-31, dusk-32, dusk-33, orchard-31, orchard-32, orchard-33, toast-32, toast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v3_1.wav
+SHA-256 ee190b95be4f2416b9f41d248d255a4d7067b722f9b21482b30bc9872a9bb0d1
+
+Strings/Cello Section/susvib/susvib_D2_v1_1.wav | CC0 1.0 | orchard-31, orchard-32, orchard-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav
+SHA-256 e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8
+
+Strings/Cello Section/susvib/susvib_B1_v1_1.wav | CC0 1.0 | dusk-32, dusk-33, orchard-31, orchard-33, toast-31, toast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav
+SHA-256 4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee
+
+Strings/Cello Section/susvib/susvib_E1_v1_1.wav | CC0 1.0 | dusk-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav
+SHA-256 de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde
+
+Strings/Cello Section/susvib/susvib_D2_v3_1.wav | CC0 1.0 | dusk-31, dusk-32, dusk-33, orchard-33, toast-31, toast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v3_1.wav
+SHA-256 fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav | CC0 1.0 | feast-21, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E5_f.wav
+SHA-256 5c278e263fd59650190fc58294945cd291906eb1abd8293f728a96a878d1d478
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_f.wav
+SHA-256 19e5374658351508a9e2c929e871a43caff41e62d5e3363ead6f88428a9ab863
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav | CC0 1.0 | orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E5_p.wav
+SHA-256 c60c3bcfc64ea00ebf8d97b16f2876c892393839a017a945c5e557359b6369a4
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_f.wav
+SHA-256 418512905f3294a23cf999f0587bf8e04d60192fe317ea8c80c150a85670eda2
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav | CC0 1.0 | feast-21, feast-22, feast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_p.wav
+SHA-256 8daa4ca0eba8a834814435047e36b47826e730a7796c325966323f53debc9e46
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_p.wav
+SHA-256 77a2133b5f97e1ec0edb759c0c552fc3efa7caf4ce1e0a4aa22625cf4c9da130
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_p.wav
+SHA-256 ad1ba8442a6b40919093c9c831a8171c7030f7e651fbe075ab87764665deef88
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav | CC0 1.0 | feast-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_f.wav
+SHA-256 76934f3a85e4ba3b6518132c2fe6effa340c33fbb02f94e88c60b00073dc722f
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_f.wav
+SHA-256 4169605b51a72454f11bc2c34efc66c1d9993fd2b7d5f097a025ef9d3a2dbdfa
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_f.wav
+SHA-256 af72f852ef2892233699851dacf5f8d97d446822d8eb4ce9e0ec27d5a721b118
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_p.wav
+SHA-256 57c5aec0678a5d582d87ab33cd2f8954fea26ffd04c932eb6753d6a78e08736b
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_p.wav
+SHA-256 592ebf4404ccafc7164c13cc543911ba9a2fe5f5e70dbb200807e2ae37b25035
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav | CC0 1.0 | feast-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G3_f.wav
+SHA-256 80bae3776b0ccd3d4774f47429e829c7764f5fe6061ff844a8affc6ac68b7899
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_p.wav
+SHA-256 0d05607b46b78690893006d5aa7923ac304c7fb497df1e96536dc88ac5ac487f
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav | CC0 1.0 | feast-21, feast-22, feast-23, orchard-21, orchard-22, orchard-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_f.wav
+SHA-256 14e3ea3d5172722d4d2686bae5da3d603800a7a474fa295d98275a9410913822
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C3_v3_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v3_1.wav
+SHA-256 8e0549fb44827c7379b74bba4d8402671c863e483cc1ea85a73407ce27ca3bd6
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav | CC0 1.0 | dew-21, dew-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav
+SHA-256 b609d37fb577e2a0f64f20800fba4bed067151375349bf713c0d4e803f862580
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav
+SHA-256 3226ecd95142e09f1c1b6db0834265da845ea0ce48ea2570131c558eb8ad8f66
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav | CC0 1.0 | dew-21, dew-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav
+SHA-256 670c72afcd4d437236f0a9f33a532c46fd56145615aad775eb7aab1c5ab6c24d
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav
+SHA-256 8a24758e25e1b6036fc8ca55cdff129d18d70b0719cdb63f6eb6dc756b41cfc7
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav
+SHA-256 87c667c2af888ed86dff87f2452248de3e3d958fc93848a4426b7c16f85f09da
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav
+SHA-256 9e09ce606f8fe31c8dd071c717de54d40c38029e3c2e947500defac474e8cd7d
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav | CC0 1.0 | dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav
+SHA-256 4f221909317e257e4d0bc49f10479643c80cb213a0486455c1bdc1d6ed13a450
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-22, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav
+SHA-256 6fc8d707afddfaaf3003551b95a83b52f514adbe488bfea1c8c5250080a07278
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav | CC0 1.0 | dew-21, dew-22, dew-23, toast-21, toast-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav
+SHA-256 105a6dbced98de7ae04a317bdd3ba1a5c6b90dc94034439b68cce6635e2781df
+
+Strings/Harp/KSHarp_F2_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_F2_mf.wav
+SHA-256 d5c0fb42c176af334fd6f6d1b97858556619c51e177efb5b0c6c23bc19ce6dad
+
+Strings/Harp/KSHarp_C3_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C3_mf.wav
+SHA-256 e5d232771704e140959819de8cf2a3e0ba49d021ca77354c42664ce4fce6d9f3
+
+Strings/Harp/KSHarp_A2_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A2_mf.wav
+SHA-256 1df9f4d138ca3931fcb458bcdf01304cadf2e5f4eef67bbc17b0e42c0e60fce6
+
+Strings/Harp/KSHarp_D4_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D4_mf.wav
+SHA-256 ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7
+
+Strings/Harp/KSHarp_E3_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E3_mf.wav
+SHA-256 aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5
+
+Strings/Harp/KSHarp_C5_mf.wav | CC0 1.0 | dew-11, dew-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C5_mf.wav
+SHA-256 7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517
+
+Strings/Harp/KSHarp_B3_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_B3_mf.wav
+SHA-256 f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4
+
+Strings/Harp/KSHarp_F4_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_F4_mf.wav
+SHA-256 db27ebbb37334c10e06f2ae63f4d9ff555e4d11704fcc6f0bcf503863867e577
+
+Strings/Harp/KSHarp_G3_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-11, dusk-12, dusk-13, sugar-11, sugar-12, sugar-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav
+SHA-256 62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772
+
+Strings/Harp/KSHarp_A4_mf.wav | CC0 1.0 | dew-11, dew-12, dew-13, dusk-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A4_mf.wav
+SHA-256 3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23
+
+Keys/Upright Nr1/UR1_G3_mf_RR2.wav | CC0 1.0 | feast-11, feast-12, orchard-11, orchard-12, orchard-13, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_mf_RR2.wav
+SHA-256 e7434fb9f253718658bcf153bf9cc2463c671b512e294902a240ad0debd92eca
+
+Keys/Upright Nr1/UR1_C3_mf_RR2.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_mf_RR2.wav
+SHA-256 4a72f2f5a1f0d59a1927edc54f1b587175df53db7a774aecb54654a1598deb64
+
+Keys/Upright Nr1/UR1_G3_pp_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12, orchard-13, toast-11, toast-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_pp_RR1.wav
+SHA-256 328f35968d8c52f854baae364529e41d4b1eeffc3c42de6fefe506617ddb4e88
+
+Keys/Upright Nr1/UR1_C3_pp_RR2.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12, orchard-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_pp_RR2.wav
+SHA-256 d5622ea06320325520ad254907a8076fa6c9b2b21343da49279086a96e359297
+
+Keys/Upright Nr1/UR1_G4_mf_RR2.wav | CC0 1.0 | orchard-11
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_mf_RR2.wav
+SHA-256 6046f4b8edadec9104725f7a042dcb154c10b48b1d5a1fc21f002df87468298c
+
+Keys/Upright Nr1/UR1_C4_mf_RR2.wav | CC0 1.0 | orchard-11, orchard-12, orchard-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_mf_RR2.wav
+SHA-256 ed31433a1b5639cfb8c4381f46c3dd41463f791fd743c5f40ed665750976cce5
+
+Keys/Upright Nr1/UR1_C3_mf_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_mf_RR1.wav
+SHA-256 4b14e4babc7acab16fb8cafe6c286e347a99437c217bed5e125fc56c316b1579
+
+Keys/Upright Nr1/UR1_G2_mf_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G2_mf_RR1.wav
+SHA-256 28828bbeaf891b1814ef738b7460e4eb37b8ef6038348d796deaaeef8d57b5c6
+
+Keys/Upright Nr1/UR1_C4_pp_RR2.wav | CC0 1.0 | feast-12, feast-13, orchard-11, orchard-12, orchard-13, toast-11, toast-12, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_pp_RR2.wav
+SHA-256 4e9081f0a212f6bd0183b18e0136e191adadc616577c596075a0d0050d5b2b7f
+
+Keys/Upright Nr1/UR1_G2_mf_RR2.wav | CC0 1.0 | feast-11, feast-12, feast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G2_mf_RR2.wav
+SHA-256 3cba3f80f74bb62d48f46ee452dc7978aea836e5434151e4d5c087e14d520311
+
+Keys/Upright Nr1/UR1_G3_mf_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12, orchard-13, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_mf_RR1.wav
+SHA-256 f5285e48d4a4c6083216e0efdbb47d5d87304206fd0dedac062136cf0f20a166
+
+Keys/Upright Nr1/UR1_C4_mf_RR1.wav | CC0 1.0 | orchard-11, orchard-12, orchard-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_mf_RR1.wav
+SHA-256 9f3a820c2ccbfb60209ff21ab8e80082d6bb7f09f7ff29027380d6cc43c69997
+
+Keys/Upright Nr1/UR1_C4_pp_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12, orchard-13, toast-11, toast-12, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_pp_RR1.wav
+SHA-256 0354bf405b644eb16b0d1223e304de93b4abef4e2191c552665563784d40f1ea
+
+Keys/Upright Nr1/UR1_G4_pp_RR2.wav | CC0 1.0 | orchard-11, orchard-12, orchard-13, toast-11, toast-12, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_pp_RR2.wav
+SHA-256 cadcc18b12d3199a4362a7ada635402c3d67359538ca39640433c32c02f67886
+
+Keys/Upright Nr1/UR1_G4_mf_RR1.wav | CC0 1.0 | orchard-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_mf_RR1.wav
+SHA-256 dcd0789e9d06c26d405e327e032d446481295f4251c21d6049796095bd91d50c
+
+Keys/Upright Nr1/UR1_C3_pp_RR1.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_pp_RR1.wav
+SHA-256 2fbe80d44b96c24980762eb805594cff6b84a5b4ed06ddfed70a8f8c692b856f
+
+Keys/Upright Nr1/UR1_G4_pp_RR1.wav | CC0 1.0 | orchard-11, orchard-12, orchard-13, toast-11, toast-12, toast-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_pp_RR1.wav
+SHA-256 23c25a7d2757a0aaca9292b6e9a9197223fd34a946dc4fa19883fda1f7bed9a2
+
+Keys/Upright Nr1/UR1_G3_pp_RR2.wav | CC0 1.0 | feast-11, feast-12, feast-13, orchard-11, orchard-12, orchard-13, toast-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_pp_RR2.wav
+SHA-256 b17c2dd26a3dcb393c5d34939eee0d78058e231f7d795271fc1719e257e7bd11
+
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav | CC0 1.0 | feast-31, feast-32, feast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v2_RR2.wav
+SHA-256 8ae271ce5c337de9996193e66de415dc8ae322eb86bcafdcc78bbe4ec4acf4db
+
+Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav | CC0 1.0 | dew-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C3_v1_RR1.wav
+SHA-256 63353870ad00cebe9882b96abcceae12480d37b78b62ded6228fb638871e8a81
+
+Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav | CC0 1.0 | dew-32, dew-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C3_v2_RR2.wav
+SHA-256 7287080f6071252812a8b88bf21c32e0985b0a584eccc4487fb282ec1211195c
+
+Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav | CC0 1.0 | dew-31, dew-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G3_v1_RR2.wav
+SHA-256 bf3df3868e78d086238c9cbee6721a9c92c3d311d789db863daf9540077c713a
+
+Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav | CC0 1.0 | dew-31, dew-33, feast-32, sugar-31, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v2_RR2.wav
+SHA-256 2b25fcdf1958fabbd54f1f64b620df12af5436d074da6b5030c5f0b2dad4a250
+
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav | CC0 1.0 | dew-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v1_RR2.wav
+SHA-256 5adede63f128d450b1f63a5cc306a5fc8405b6cedee0de90b589df8a9830dfc6
+
+Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav | CC0 1.0 | dew-32, dew-33, feast-31, feast-33, sugar-31, sugar-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_F2_v2_RR1.wav
+SHA-256 eb5b95b1f7b22370ad00713db544f2eb3cae6b70a29fcaf673c54d485e73c8a3
+
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav | CC0 1.0 | dew-33, feast-31, feast-32, feast-33, sugar-31, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v1_RR2.wav
+SHA-256 197600ab555da6f29b368b898a089f7b8d79f9a6b7388ff3fe86560ad9ca6186
+
+Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav | CC0 1.0 | feast-31, feast-32, feast-33, sugar-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_A2_v1_RR2.wav
+SHA-256 819d73e9b58d28c3d3888ed566fa9802b3cb6bf5cdd314931ddeafa529ba1408
+
+Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav | CC0 1.0 | dew-31, dew-33, feast-31, feast-32, feast-33, sugar-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_A2_v1_RR1.wav
+SHA-256 3ef328e9c07e58797bb65831edef89b1fc946013a736826b6e380776c91b1f83
+
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav | CC0 1.0 | dew-31, dew-32, feast-31, feast-32, feast-33, sugar-31, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v2_RR1.wav
+SHA-256 d5898f41739b4929530aa7d4a3f1660ee2bb6096b375c1f034eb6d26cbb10623
+
+Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav | CC0 1.0 | dew-31, feast-31, feast-32, feast-33, sugar-31, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v2_RR1.wav
+SHA-256 5f80f5fd2f8f3f2cc33b8e7cdba1c5984b5a8158d6d34cd03fe48ae46b335461
+
+Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav | CC0 1.0 | dew-32, dew-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C3_v1_RR2.wav
+SHA-256 87abaf14ffe66902002c378a504147861102b67af5f562bb5594835c3d647c33
+
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav | CC0 1.0 | dew-32, feast-32, feast-33, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v1_RR1.wav
+SHA-256 434925e6b7d154cfa7c17e89ccc8e4a126e01a970cabee22fe09a9fb0e462bb6
+
+Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav | CC0 1.0 | feast-31, feast-32, feast-33, sugar-31, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_F2_v1_RR1.wav
+SHA-256 ff44e135372083b7c7989fc741c2ebc97bf91f11c5ba7d3c99bcf2c967f6c4e8
+
+Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav | CC0 1.0 | dew-33, feast-31, feast-32, feast-33, sugar-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_F2_v1_RR2.wav
+SHA-256 f8a1804d48d1b0dfc48ec63e8f8de07834ed1efc83fa9a25584bc295235cc196
+
+Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav | CC0 1.0 | dew-31, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_A2_v2_RR1.wav
+SHA-256 187df4d1d5621877d32cbfb3d174dcacb85aa59caf3359d9ce398bec4f7ccf56
+
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav | CC0 1.0 | dew-32, dew-33, feast-31, feast-32, feast-33, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v2_RR2.wav
+SHA-256 675a55fce6f23a97281704024ed01e69cc8699fd3458fe76f22ba19b91c20348
+
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav | CC0 1.0 | dew-31, feast-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v1_RR1.wav
+SHA-256 4bfeddd80e7dd07d71f627d16b7458231c6b14118b8b8b3fe039ba8b73d88236
+
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav | CC0 1.0 | feast-31, feast-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v2_RR1.wav
+SHA-256 e5dc2a92063c0d2262336239a227e686c4977b6f8aaf65a2dda13c71ffe982df
+
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav | CC0 1.0 | dew-31, feast-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v1_RR2.wav
+SHA-256 f23062710e77ca46c33fe453874f8730e80b1f7f7a769bcafdf7bcd0b6254460
+
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav | CC0 1.0 | dew-31, dew-33, sugar-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v2_RR1.wav
+SHA-256 a12366cff3dd68c4a1622bd504161caa9ed18d23f9d03ed413936a0829188cf1
+
+Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav | CC0 1.0 | dew-31, dew-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C3_v2_RR1.wav
+SHA-256 fbc86686ef092e92e473dce4d1ff5f1e351dcc76ed2d94b0d336c1346f314e59
+
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav | CC0 1.0 | feast-31, feast-32, feast-33, sugar-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v1_RR1.wav
+SHA-256 33bbfc9664e8536e8931fba5c53ab4e06abeb6f75fc3b6186bcdb159d6000604
+
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav | CC0 1.0 | dew-31, dew-32, feast-32, sugar-31, sugar-32, sugar-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v2_RR2.wav
+SHA-256 0d56d33e6665fd25f7d2aa7e97cc918fe26ab81a956cfefcadd6e17a4f116193
+
+Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav | CC0 1.0 | dew-32, dew-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E3_v1_RR1.wav
+SHA-256 f0ef78c07d2468a5f762aae1bb23806e0439f5372d872b68fa8967943808f1da
+
+Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav | CC0 1.0 | sugar-31, sugar-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_A2_v2_RR2.wav
+SHA-256 b297e7396e6b5a327a069c8eaa378a2a1c7ce4dd3da7ba3fbc5f3c66c07e16d1
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav | CC0 1.0 | sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav
+SHA-256 e7b54b1ac626a6c54db3fa320a38acd3f099c33c936fca0d82259f9f9641e4f3
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav
+SHA-256 3c9a237651cd049cacdf4052ef85ff406da1d9e5d4f59439c20f45a7578ff431
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav
+SHA-256 0677787afa8d1fdc99e267a1518a49dacf3f1899dc27239c1fbe93568fda2222
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%232_v2_rr1_sum.wav
+SHA-256 82be872b7915c833e06910846e3398b55591f69bfe6474c39dd4051742db2700
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav
+SHA-256 74ba0ec6cb0698f314b07cee2f63cd309d5fd30db262d10d1f69e6aec9cd5896
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav
+SHA-256 9988142d8fd2856af4217e3983316a42ef1d91b6381afd9fa138072d91122c2e
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav
+SHA-256 4bdc53f3ef917cc9146e10cec5eb33744524e8b510c4a39c080dc5c774b3c956
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v1_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%232_v1_rr1_sum.wav
+SHA-256 f4e51e4addda4e87e84b0a57b1de21cb447adff0a2c1aa5c71b5d3ef5618a93e
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav
+SHA-256 61ff877d4b500c2e1b6b51f693cd1ea8df05c7473c2ea458a207b1450495e430
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v2_rr1_sum.wav
+SHA-256 779e2cad84f6f5103272f17cb4637a94d8e9c533a5811233595960cad61b391f
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav
+SHA-256 30e686ffc58caa48bbfae309a06f1c27c75b192fb653729ffdf8586cbd9b8405
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v1_rr1_sum.wav
+SHA-256 c314aa26ec148ffa30afe988d7f4f178941a38ca401f487ea2633ce635e78d3f
+
+Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr1_sum.wav
+SHA-256 eb4305356c58c5c14e3bcbe24aa888ee361024412016ac02acdda15668387c40
+
+Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr1_sum.wav
+SHA-256 d691b4b3c557a1fe2c3ed674f0264457e801b653ef007ac26cbafbd2b36cbd99
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%233_v1_rr1_sum.wav
+SHA-256 502b786af28107bde66d78a000edc14705f512dc1aa07bc03de4ff1bccf1d729
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%233_v1_rr2_sum.wav
+SHA-256 e166dc75df4447d8f07aa5915175ab38c9195929377b5e94a34245febf0383f8
+
+Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr1_sum.wav | CC0 1.0 | sugar-21
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr1_sum.wav
+SHA-256 ffd6122784c9acb0e49890955be3130d9634c25b99fed501d03eed4e6d882d98
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#3_v2_rr1_sum.wav | CC0 1.0 | sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%233_v2_rr1_sum.wav
+SHA-256 1461ca3338c041c893957498a11480d7b9caa6112e9c991bc4667a22ff8a61df
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav | CC0 1.0 | dusk-22, sugar-21, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav
+SHA-256 07bed093b00a621f95f3237fa9e6d66b7b644b20efae0824ad54e419c127aadf
+
+Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr2_sum.wav | CC0 1.0 | sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr2_sum.wav
+SHA-256 3764f6639bdf0f54dc7abe1216764ecd3a3605595f01d0c56084c439aaa45dae
+
+Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr2_sum.wav | CC0 1.0 | dusk-21, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr2_sum.wav
+SHA-256 b58f04fe4eb46ed124c843d355e6dcdfcc39ca6314de10062055ef4bd21eb275
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr1_sum.wav | CC0 1.0 | dusk-21, dusk-22, sugar-21, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%232_v1_rr1_sum.wav
+SHA-256 7b189aa8a3a8f5fd1d08152d7377c7d2fdc8f490b97360b8194b4f3e606c3743
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%232_v1_rr2_sum.wav
+SHA-256 a6e292260a175ab95b121402e429f53f0b4c2cbea6ca43e1cb07f29ff90b8674
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav
+SHA-256 d705180718a8bd1216d6a85d2e6375a4c160c1898b8650f3752493d455415b06
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr2_sum.wav
+SHA-256 e3e64224a05dc9bba490c84635cf5cd0f319c762ab2590e25095c25ae45a3e9e
+
+Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav | CC0 1.0 | dusk-23, sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav
+SHA-256 86f8fcb56a1b89a5e467bb846912c6a001b07b3b3e5cdeacc0e745f7a9feae28
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav
+SHA-256 8df1cd6255c8d23e821236e3de39865e4f09016e34fb9725d20ed494741e6044
+
+Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr2_sum.wav
+SHA-256 7fc6d52f8064332fcb94204d89a04906c2f29be5ae771d9177529cf677b4347d
+
+Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav | CC0 1.0 | sugar-21, sugar-22, sugar-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav
+SHA-256 2afe370c01385d1b5a611017a71bc697af4e4dbcc0f8d3433c34cc25be61baa7
+
+Apple bite | Five takes, three cuts each. The room is the kijjaz recording above.
+
+apple - bite 02.wav | Anthousai | CC0 1.0 | Flesh on take 1
+https://freesound.org/people/Anthousai/sounds/398755/
+https://cdn.freesound.org/previews/398/398755_5923045-hq.mp3
+SHA-256 47ccc4207dddd25fb6cf0246303a5e2ee9d2ac99bf859dac3070bf1274472977
+
+apple - bite 01.wav | Anthousai | CC0 1.0 | Flesh on take 2
+https://freesound.org/people/Anthousai/sounds/398756/
+https://cdn.freesound.org/previews/398/398756_5923045-hq.mp3
+SHA-256 95a330ee74e126ed2578488fdc97869362620fbff17e3c04ab8b440ffffe975c
+
+Bite Apple.wav | 190129_Tristan_Woolmington | CC0 1.0 | Flesh on takes 4 and 5 and chew on take 5
+https://freesound.org/people/190129_Tristan_Woolmington/sounds/492453/
+https://cdn.freesound.org/previews/492/492453_9610541-hq.mp3
+SHA-256 f3f35343acfffb12f5b9a04e7479f6d89c11a7423e8ad24be214c90e824f25eb
+
+Eating an Apple 1 | R1nkata | CC0 1.0 | Flesh on take 3 and chews on takes 1 to 4
+https://freesound.org/people/R1nkata/sounds/723603/
+https://cdn.freesound.org/previews/723/723603_15636637-hq.mp3
+SHA-256 1297a7098ca96ce84b7fbb445b41210b78327ebd2d4843099c24c1c34b0a80df
+
+Biting Food | AardsReal | CC0 1.0 | Five distinct bite attacks
+https://freesound.org/people/AardsReal/sounds/867611/
+https://cdn.freesound.org/previews/867/867611_13307919-hq.mp3
+SHA-256 ce88c459029b389e1c708bfac9a6187582286db240d0ef839ee3df71ddb0b6d2
+
+HAND SOUNDS 0.3.2
+CC0 1.0 HQ previews. The falling brick mix credits adamgryu (336023), alancat (389303) and spookymodem (202098).
+
+Salt pour.wav | xenognosis | CC0 1.0 | finish-salt, mine-salt, move-salt, move-sugar, pick-salt, pick-sugar
+https://freesound.org/people/xenognosis/sounds/137259/
+https://cdn.freesound.org/previews/137/137259_2515465-hq.mp3
+SHA-256 8e03f27d1b8db04ac95e9a0c1e0b778fcbd5fe2a60f74961a5fbd583220019bc
+
+ApplesDroppingThudinaForest.wav | kvgarlic | CC0 1.0 | finish-wild-apple-tree, move-apple, move-beet, move-berry, pick-apple, place-plant, coffee and tea
+https://freesound.org/people/kvgarlic/sounds/149418/
+https://cdn.freesound.org/previews/149/149418_1050391-hq.mp3
+SHA-256 cadff97e47f2aaf103aa6b3ebc9bda6c20bb8bf1d16aab6e69099723872a5e3a
+
+Small Metal Pots Rattling.wav | CapsLok | CC0 1.0 | boil, copper, finish-bakehouse, finish-old-kitchenware, lift-kettle, lift-ladle, lift-motor, lift-splitter, mine-old-kitchenware, motor, move-mould, pick-copper, place-ladle, place-splitter, place-vat, turn-kettle, turn-pipe, turn-vat
+https://freesound.org/people/CapsLok/sounds/181261/
+https://cdn.freesound.org/previews/181/181261_850742-hq.mp3
+SHA-256 7aba3e47c9934662f830a483fe7f9b692575444647f0e3137d6490236ad20bc6
+
+mowing with a scythe | blukotek | CC0 1.0 | mine-wheat
+https://freesound.org/people/blukotek/sounds/251660/
+https://cdn.freesound.org/previews/251/251660_4451798-hq.mp3
+SHA-256 db92dddebe1346b011c764b40659aaa53e8dd7b447f21adb5d77029012c52c23
+
+Beer bottles clinking inside a box | jmayoff | CC0 1.0 | lift-cupboard, lift-rack, move-bottle, move-glass, move-rack, pick-rack, place-cupboard, place-rack, turn-cupboard, turn-rack
+https://freesound.org/people/jmayoff/sounds/253338/
+https://cdn.freesound.org/previews/253/253338_233371-hq.mp3
+SHA-256 82557e1a13ba8ab9798c0e13522232a949d4d61affe7a8585512a41bea883ae3
+
+Ceramic clank and sliding over wooden table.wav | kessir | CC0 1.0 | move-cake, move-china, move-clay, move-tart, turn-table, coffee and tea
+https://freesound.org/people/kessir/sounds/264757/
+https://cdn.freesound.org/previews/264/264757_4521595-hq.mp3
+SHA-256 1bf4f01d9f8402e631a5780136b8c776bf3501d6d2ee80482414f83af88db5ec
+
+Stone rolling on stone_pestle & mortar.wav | Alex_hears_things | CC0 1.0 | finish-ruined-oven, lift-junction, lift-kettle, lift-marble, lift-oven, lift-path, lift-runner, lift-store, lift-stove, mine-bakehouse, mine-fieldstone, mine-ruined-oven, move-earth, place-path, place-runner, stone, timber, turn-kettle, turn-pottery, turn-runner, turn-stove, turn-tunnel, whisk
+https://freesound.org/people/Alex_hears_things/sounds/316688/
+https://cdn.freesound.org/previews/316/316688_2309965-hq.mp3
+SHA-256 44a1abd73f059f7b6b91f4ad4e945ea9213850f63ca622ca754fb0dc58e586b5
+
+Dry Grass Crunch.wav | worthahep88 | CC0 1.0 | finish-wheat, pick-earth, pick-husks, coffee and tea
+https://freesound.org/people/worthahep88/sounds/319206/
+https://cdn.freesound.org/previews/319/319206_3443504-hq.mp3
+SHA-256 a4e53596dda459e9b8414355e3e1de13a12176557ff3c241e589e4e6230031c4
+
+wooden gate.wav | reg7783 | CC0 1.0 | lift-barn, place-barn, turn-barn
+https://freesound.org/people/reg7783/sounds/322192/
+https://cdn.freesound.org/previews/322/322192_2394357-hq.mp3
+SHA-256 2896bfcb54592aeb832b1259b6a90c412a60fbaed11f5260a46a88352b15ed89
+
+Wrapping Paper Rustle | GrayJoy | CC0 1.0 | move-box, move-flour, pick-box, pick-cloth, pick-flour
+https://freesound.org/people/GrayJoy/sounds/344433/
+https://cdn.freesound.org/previews/344/344433_3278936-hq.mp3
+SHA-256 4f55f8acddbb072dfade544727a8f670a61fb4516debd97450874d36479a6592
+
+wooden box with hinge shake.aif | frosthardr | CC0 1.0 | lift-chute, lift-crate, lift-cupboard, lift-glasshouse, lift-stall, lift-store, place-cupboard, place-store, place-tunnel, turn-barn, turn-bench, turn-glasshouse, turn-stall
+https://freesound.org/people/frosthardr/sounds/346637/
+https://cdn.freesound.org/previews/346/346637_2196245-hq.mp3
+SHA-256 b45c275d709fac5aa54ef61ce5e38f15c0f536cf5a7570a35168e89c45b681be
+
+Clank from clay pots mix.wav | Ironlink15 | CC0 1.0 | move-clay, pick-mug, place-pottery, turn-pottery
+https://freesound.org/people/Ironlink15/sounds/353794/
+https://cdn.freesound.org/previews/353/353794_3015261-hq.mp3
+SHA-256 37029f11966306eccdfcd4f5b72578f4c9b7f483285839ad513247487664b82f
+
+hit-tap-strike-cardboard-box-13-times.wav | newagesoup | CC0 1.0 | move-box, move-loaf, move-paper
+https://freesound.org/people/newagesoup/sounds/364932/
+https://cdn.freesound.org/previews/364/364932_4067257-hq.mp3
+SHA-256 8120964dcaef3baa2f2f01db348cd0f0ae3e71809f7d6dfc293879a8a22bec53
+
+Saltgrinder.wav | sniperous | CC0 1.0 | mine-salt, move-salt, coffee and tea
+https://freesound.org/people/sniperous/sounds/365072/
+https://cdn.freesound.org/previews/365/365072_6639672-hq.mp3
+SHA-256 d27aa12bb742b5129e8b8148d785dcaa42089a45ff5de4be50c42154559860ed
+
+Falling and rolling stones.wav | Tumbleweed3288 | CC0 1.0 | finish-fieldstone, finish-ruined-oven, mine-fieldstone
+https://freesound.org/people/Tumbleweed3288/sounds/381547/
+https://cdn.freesound.org/previews/381/381547_5736945-hq.mp3
+SHA-256 33e9469b61e76430b32a9634b71e2496a3196b8d15c60a8c8e7ec46c8ab3fca6
+
+Pull Plant | Jofae | CC0 1.0 | finish-sugar-beet, lift-plant
+https://freesound.org/people/Jofae/sounds/387083/
+https://cdn.freesound.org/previews/387/387083_6512973-hq.mp3
+SHA-256 88c3b26b4d3bbfd90c0fd346246752866486e5bd15a2c0ce24a4cbdbcb598dd0
+
+Wood panel board cracking snapping long | LampEight | CC0 1.0 | finish-birch, finish-broken-cart, finish-oak, mine-bakehouse, mine-broken-cart, mine-fallen-timber, mine-oak
+https://freesound.org/people/LampEight/sounds/400645/
+https://cdn.freesound.org/previews/400/400645_706234-hq.mp3
+SHA-256 dfd30c5b5513e24fe2c2a059cabcef525695d5ca26f37174802a0b9320f76900
+
+Rice's Noise.wav | Amandha | CC0 1.0 | hen, move-beans, pick-grain, pick-sugar, stone
+https://freesound.org/people/Amandha/sounds/407001/
+https://cdn.freesound.org/previews/407/407001_7934882-hq.mp3
+SHA-256 dc2a12f71e176c01c6f0775691ee9cb2a27c6e10bb5cc1fec8502e2734deb239
+
+Hitting Copper Pipe (High Pitched) | Smukey9 | CC0 1.0 | lift-pipe, move-pipe, pick-pipe, place-junction, place-lantern, place-pipe, turn-junction, turn-pipe, turn-vat, coffee and tea
+https://freesound.org/people/Smukey9/sounds/415149/
+https://cdn.freesound.org/previews/415/415149_6988192-hq.mp3
+SHA-256 be32e836f293663d4726d4df60185d3ca51334e3bc62e8754a8fc6029afa4cf1
+
+egg.wav | 14FPanskaKremenakova_Marie | CC0 1.0 | move-eggs
+https://freesound.org/people/14FPanskaKremenakova_Marie/sounds/418514/
+https://cdn.freesound.org/previews/418/418514_8333246-hq.mp3
+SHA-256 5bfd70e444048da29c3f1dad3be41b9c1f63d12465581ca36356fa758cf988a3
+
+sound wax paper unroll tear wrap put down - homemade.wav | buzzatsea | CC0 1.0 | move-paper, move-pastry, move-wrapped, pick-paper, pick-tart, pick-wrapped
+https://freesound.org/people/buzzatsea/sounds/431216/
+https://cdn.freesound.org/previews/431/431216_3298379-hq.mp3
+SHA-256 a8d3341d9f8b91a1b1c86e340ad6a655423aa3b789d9688cf49ddb1f07a12e54
+
+rock knock | mateozugi19 | CC0 1.0 | mine-fieldstone
+https://freesound.org/people/mateozugi19/sounds/446846/
+https://cdn.freesound.org/previews/446/446846_8663032-hq.mp3
+SHA-256 71487f57cde65e68d9f554abeee06a541e2f56ab20f74f05255be5078cdae65e
+
+cookie jar large ceramic clay pot open close lid.flac | kyles | CC0 1.0 | lift-pottery, move-mug, move-potted, pick-clay
+https://freesound.org/people/kyles/sounds/453846/
+https://cdn.freesound.org/previews/453/453846_612689-hq.mp3
+SHA-256 9268c6bc41d207074605c67a2fe46fcebb8c64bb9b647a6e62b8df75b3cb2adf
+
+Wooden Gear LQ 9 Clacking.wav | hisoul | CC0 1.0 | finish-broken-cart, gather, lift-arm, lift-canvas, lift-junction, lift-ladle, lift-motor, lift-reel, lift-splitter, mine-broken-cart, place-arm, place-bench, place-canvas, place-junction, place-ladle, place-marble, place-motor, place-reel, place-splitter, turn-arm, turn-barrel, turn-bench, turn-chute, turn-junction, turn-ladle, turn-marble, turn-motor, turn-pump, turn-reel, turn-runner, turn-splitter, coffee and tea
+https://freesound.org/people/hisoul/sounds/461167/
+https://cdn.freesound.org/previews/461/461167_1929421-hq.mp3
+SHA-256 dbbbf48c9c19c28b19a914242c55b20c137a3ce377638a5471d90ac51a83debf
+
+ams_windowGlassSounds_0002.wav | dmsomeone | CC0 1.0 | move-panes, place-glasshouse, turn-glasshouse
+https://freesound.org/people/dmsomeone/sounds/464236/
+https://cdn.freesound.org/previews/464/464236_5408957-hq.mp3
+SHA-256 6abc1479802fb118f535889ed596f7b1889a22000f3ccfff969c22f426041d44
+
+Back gate latch | jmayoff | CC0 1.0 | lift-arm, lift-barn, lift-lantern, lift-pipe, lift-pump, lift-stove, lift-tunnel, pick-pipe, place-arm, place-barn, place-chute, place-lantern, place-motor, place-pipe, place-post, place-stall, place-tunnel, turn-lantern, turn-motor, turn-splitter, turn-store, turn-stove, turn-tunnel, coffee and tea
+https://freesound.org/people/jmayoff/sounds/475983/
+https://cdn.freesound.org/previews/475/475983_233371-hq.mp3
+SHA-256 67246b6159dd9abad2bcd8bed899699690351e4533a84d39ad8127054b514c29
+
+Knocking on glass pane | Robson220pl | CC0 1.0 | lift-glasshouse, move-panes, pick-panes, place-glasshouse, place-lantern, place-vat, turn-lantern, coffee and tea
+https://freesound.org/people/Robson220pl/sounds/483499/
+https://cdn.freesound.org/previews/483/483499_4444010-hq.mp3
+SHA-256 b48838eee2aa8dba5e3a3ad73a2e187ce4578d0c1ebee66cb3de6d6e8caec639
+
+EggCracking.wav | bauksquad | CC0 1.0 | move-eggs, pick-eggs
+https://freesound.org/people/bauksquad/sounds/515904/
+https://cdn.freesound.org/previews/515/515904_1839387-hq.mp3
+SHA-256 1a6124d8e315ea7fcd24a44589071eb80afee1abaebc02f240588dd6479f1f5d
+
+Fabric Rustle and Shuffle - Foley - Various sounds | khenshom | CC0 1.0 | lift-canvas, lift-chute, lift-crate, lift-feast, lift-stall, lift-table, move-apple, move-box, move-cloth, move-flour, move-loaf, pick-box, pick-china, pick-clay, pick-cloth, pick-dough, pick-eggs, pick-flour, pick-glass, pick-jar, pick-loaf, pick-mould, pick-panes, pick-paper, pick-pastry, place-canvas, place-chute, place-crate, place-feast, place-splitter, place-stall, place-table, turn-canvas, turn-feast, turn-stall, turn-table
+https://freesound.org/people/khenshom/sounds/527698/
+https://cdn.freesound.org/previews/527/527698_6652872-hq.mp3
+SHA-256 dad3362ab571a170ae7e81989f76bb93f9504a4bcd1a1c91b06c4587ff3fca5f
+
+Pine tree branches movment 1.wav | AGFX | CC0 1.0 | finish-oak, gather, lift-grove, mine-fallen-timber, mine-oak, mine-wild-apple-tree, place-sapling, turn-sapling, coffee and tea
+https://freesound.org/people/AGFX/sounds/538889/
+https://cdn.freesound.org/previews/538/538889_50975-hq.mp3
+SHA-256 b920abb6a844f74985c92cc75f37375964d1480acbd1fcbbf645c9df2e778c51
+
+wood creak rocking chair squeak.wav | rsellick | CC0 1.0 | cow, lift-barn, lift-barrel, lift-bench, lift-rack, mine-broken-cart, pick-cask, stone, timber, turn-post, turn-reel
+https://freesound.org/people/rsellick/sounds/545551/
+https://cdn.freesound.org/previews/545/545551_6233742-hq.mp3
+SHA-256 b5ed7be5dddd8ba2fc29f2f6f787e3f5a2b7680c6891d4137fab238ab7481d60
+
+Salt grinder crushing salt | jay_mar | CC0 1.0 | finish-salt, mine-salt, pick-salt
+https://freesound.org/people/jay_mar/sounds/559689/
+https://cdn.freesound.org/previews/559/559689_12505132-hq.mp3
+SHA-256 b33034fb2190568c4265d8d304b655a6838c42ce54637e13195b3775e0c9a391
+
+stone on stone.wav | Fenodyrie | CC0 1.0 | lift-marble, lift-oven, lift-path, lift-stove, place-junction, place-kettle, place-marble, place-oven, place-path, place-store, place-stove, place-tunnel, turn-marble, turn-oven
+https://freesound.org/people/Fenodyrie/sounds/565914/
+https://cdn.freesound.org/previews/565/565914_6371307-hq.mp3
+SHA-256 a024b6031e9d067c4b5ecc111ae411c7bd96a85d0f06fadee1315ffa841ce133
+
+Bricks/Stones/Rocks/Gravel Falling | iwanPlays | CC0 1.0 | finish-bakehouse, finish-fieldstone, finish-ruined-oven, mine-ruined-oven, place-oven, place-stove
+https://freesound.org/people/iwanPlays/sounds/567249/
+https://cdn.freesound.org/previews/567/567249_7108319-hq.mp3
+SHA-256 6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4
+
+Coffee_Shaking Beans.WAV | connorgrail | CC0 1.0 | move-beans, move-nuts, pick-beans, pick-nuts, coffee and tea
+https://freesound.org/people/connorgrail/sounds/578414/
+https://cdn.freesound.org/previews/578/578414_13047739-hq.mp3
+SHA-256 87171e29f81db12bf88268587ea1de377c6620a09cde19f80ba35b0e9840f6b9
+
+FX SaSc Barrel 07 Half Filled Liquid Plastic Rolling Down Aluminium Trailer Ramp Rattle Stone Ground.wav | Profispiesser | CC0 1.0 | lift-barrel, move-cask, place-barrel, turn-barrel
+https://freesound.org/people/Profispiesser/sounds/583006/
+https://cdn.freesound.org/previews/583/583006_6667441-hq.mp3
+SHA-256 fb88c99137f2c093e100c46aac54ffbc64308c6cee3892093440b2e850e6dff7
+
+Wooden Planks Dropping on Concrete, Breaking Wood | TheLittleCrow | CC0 1.0 | finish-bakehouse, finish-birch, finish-broken-cart, finish-fallen-timber, finish-oak, lift-store, place-barn, place-barrel, place-bench, place-crate, place-cupboard, place-feast, place-reel, place-store
+https://freesound.org/people/TheLittleCrow/sounds/589866/
+https://cdn.freesound.org/previews/589/589866_5672786-hq.mp3
+SHA-256 deb488ad82e5da81a1d5ccf3580f43a1da3434d1cc69654e48c0ae6cf63c932e
+
+Pulling roots.wav | Elandre01 | CC0 1.0 | lift-sapling, mine-sugar-beet, pick-beet
+https://freesound.org/people/Elandre01/sounds/594401/
+https://cdn.freesound.org/previews/594/594401_13391684-hq.mp3
+SHA-256 817e9a75ceea117227f75421660b70eb422f40d99d9d3c3051b136b4df7d78bf
+
+Kneading dough in metal pot | jb_stems | CC0 1.0 | move-cake, move-dough, move-pastry, move-pulp, move-wrapped, pick-dough
+https://freesound.org/people/jb_stems/sounds/612769/
+https://cdn.freesound.org/previews/612/612769_1056843-hq.mp3
+SHA-256 98e7f5e4222ddfa770c3a7b546ba940977a71863216d42219a9b549c36332dd6
+
+metallic hit - wooden spoon on pot bottom muted.wav | chonkdonk | CC0 1.0 | finish-old-kitchenware, lift-vat, move-copper, move-mould, move-pipe, place-kettle, place-motor, place-pipe, place-pump, place-stove, place-vat, turn-ladle, turn-pump
+https://freesound.org/people/chonkdonk/sounds/618292/
+https://cdn.freesound.org/previews/618/618292_13093778-hq.mp3
+SHA-256 5bae40e9cf013af0082fe0314d626e4ee72c0ff3fd6ab5d7053a9f29dd67b4b7
+
+Bread Crackling Cooling Fresh from Oven | Erbsland-Music | CC0 1.0 | move-cake, move-loaf, move-tart, pick-cake, pick-loaf, pick-tart
+https://freesound.org/people/Erbsland-Music/sounds/623368/
+https://cdn.freesound.org/previews/623/623368_522747-hq.mp3
+SHA-256 dc47d636237c88b4eeeda3a92dcb73fca71a18924c1726ebee075660197313ae
+
+Twig and Branch Snaps.wav | Alex_hears_things | CC0 1.0 | finish-wild-apple-tree, mine-birch, mine-fallen-timber, coffee and tea
+https://freesound.org/people/Alex_hears_things/sounds/636855/
+https://cdn.freesound.org/previews/636/636855_2309965-hq.mp3
+SHA-256 c0ba4fb686fda1edbea2dec42a68758167278b59c449f472d893bf75fec4f3ed
+
+Digging in wet course sand (raw file) | f3bbbo | CC0 1.0 | finish-sugar-beet, lift-grove, lift-plant, lift-post, lift-pottery, mine-sugar-beet, move-beet, move-earth, move-potted, pick-earth, pick-potted, place-grove, place-path, place-plant, place-post, place-pottery, place-sapling, turn-plant, turn-sapling
+https://freesound.org/people/f3bbbo/sounds/651294/
+https://cdn.freesound.org/previews/651/651294_13486200-hq.mp3
+SHA-256 ac6e9f9cb600d7fc389034fe5bbe0c6c3b02ef2c30b1d6e9e37eba5162aec387
+
+Water in Glass Bottle | khenshom | CC0 1.0 | lift-pump, move-bottle, move-jar, move-mug, pick-bottle, pick-jar, pick-mug, place-pump
+https://freesound.org/people/khenshom/sounds/679393/
+https://cdn.freesound.org/previews/679/679393_6652872-hq.mp3
+SHA-256 b4bbaf3a6c018f509d893770b2a7753d6a76ec15b40b47bb530b0259b3556650
+
+Knocking on Wood | ominouswhoosh | CC0 1.0 | lift-feast, move-cask, move-cloth, move-rack, place-arm, place-bench, place-glasshouse, place-grove, place-ladle, place-post, place-pump, place-rack, place-runner, place-table, turn-grove, turn-post, coffee and tea
+https://freesound.org/people/ominouswhoosh/sounds/679772/
+https://cdn.freesound.org/previews/679/679772_12029773-hq.mp3
+SHA-256 992aaf0392547be2feb9c64a5c86481c0932442c8f07883c3aac5a791e7a2312
+
+Snapping Plants | RICHERlandTV | CC0 1.0 | mine-sugar-beet, mine-wheat, move-apple, move-beet, pick-berry, pick-sheaf, coffee and tea
+https://freesound.org/people/RICHERlandTV/sounds/697264/
+https://cdn.freesound.org/previews/697/697264_3450800-hq.mp3
+SHA-256 cbe143a8a3dd50cdece5f61130a068579bdfd4fa14865f96a8058b2b7febc709
+
+Cooking pot lid | Aurelon | CC0 1.0 | lift-kettle, lift-vat, mine-old-kitchenware, move-copper, pick-mould, place-kettle, coffee and tea
+https://freesound.org/people/Aurelon/sounds/698197/
+https://cdn.freesound.org/previews/698/698197_8455865-hq.mp3
+SHA-256 308b7a05ecb140a003bc95df1851a65d409a129caeea5beebd7de189180fc47b
+
+stone_slab3.wav | NistuGgner | CC0 1.0 | lift-tunnel, place-marble, place-oven, place-runner, turn-oven
+https://freesound.org/people/NistuGgner/sounds/700537/
+https://cdn.freesound.org/previews/700/700537_13373037-hq.mp3
+SHA-256 cd41032125a59cc0ddab31ae8302b9bdf38471c14ed4665aac51744b90fdb4d6
+
+Raking Leaves and Sticks: Rake scraping leaves and sticks, leaves brushing on the ground, scraping the ground. Recorded with ZoomH6, with rifle microphone, EQ used to reduce background noise. | RileyB711 | CC0 1.0 | gather, lift-reel, place-reel
+https://freesound.org/people/RileyB711/sounds/708194/
+https://cdn.freesound.org/previews/708/708194_15366380-hq.mp3
+SHA-256 aab5aacac9b0a013545e01b0d55c32e0c456463a5ed5b94a265ddc95d8562911
+
+CookieDough(Scooped) | Haydonus | CC0 1.0 | move-berry, move-dough, move-jar, move-tart, pick-cake, pick-pastry, pick-pulp, pick-wrapped, banquet-cake
+https://freesound.org/people/Haydonus/sounds/732392/
+https://cdn.freesound.org/previews/732/732392_15885835-hq.mp3
+SHA-256 a409f49b8b4db236b63d8201e1c52ed2550921beaa1c3878344bd6b15daba213
+
+Dried branches | Vrymaa | CC0 1.0 | finish-birch, finish-fallen-timber, finish-sugar-beet, finish-wild-apple-tree, lift-glasshouse, lift-plant, lift-sapling, mine-birch, mine-wild-apple-tree, move-berry, pick-apple, pick-beet, pick-berry, pick-potted, pick-pulp, place-grove, place-plant, place-pottery, place-sapling, turn-grove, turn-plant
+https://freesound.org/people/Vrymaa/sounds/734627/
+https://cdn.freesound.org/previews/734/734627_13973196-hq.mp3
+SHA-256 04535ca2634f877dc74252e541ce86f4b8a8d0bdf88c5e831527612780d9b95c
+
+WOODImpt_Hatchet Chopping Small Log_HvD_OwSFX | Hano_van_Dalen | CC0 1.0 | mine-birch, mine-wild-apple-tree
+https://freesound.org/people/Hano_van_Dalen/sounds/767325/
+https://cdn.freesound.org/previews/767/767325_15758192-hq.mp3
+SHA-256 a830be6aaea76290950e6da55128121273d6a80025ecabbd36ce97c1843824f9
+
+WOODImpt_Large Axe Chopping Small Log_HvD_OwSFX | Hano_van_Dalen | CC0 1.0 | mine-oak
+https://freesound.org/people/Hano_van_Dalen/sounds/767326/
+https://cdn.freesound.org/previews/767/767326_15758192-hq.mp3
+SHA-256 bc98fcd8b1c8d83d7775c8c004da4881f4a14ec2651915287f19591aea304a1a
+
+SFX-Dry Grass,Hay,Movement | soundandmelodies | CC0 1.0 | finish-wheat, mine-wheat, move-eggs, move-husks, move-potted, move-sheaf, pick-sheaf, coffee and tea
+https://freesound.org/people/soundandmelodies/sounds/776155/
+https://cdn.freesound.org/previews/776/776155_10924423-hq.mp3
+SHA-256 2c8e3405fba830ac616c64a48ac7fa70ee36be5b7eb0479799a367b53e746a42
+
+Tableware - Handle plates | Vrymaa | CC0 1.0 | china, lift-feast, lift-table, move-china, pick-china, place-feast, place-table, turn-feast
+https://freesound.org/people/Vrymaa/sounds/797581/
+https://cdn.freesound.org/previews/797/797581_13973196-hq.mp3
+SHA-256 408ef2e88aba0472e3640ca9a289fee033792feac0f495fa9e8c531ffdc3089b
+
+MusicalSpoon_Small_Single_Strike_x8 | loganzsound | CC0 1.0 | china, copper, feast-31, feast-32, feast-33, lift-post, move-grain, phase, pick-copper, pick-nuts, place-canvas, step, turn-arm, turn-canvas, turn-crate
+https://freesound.org/people/loganzsound/sounds/800378/
+https://cdn.freesound.org/previews/800/800378_16682330-hq.mp3
+SHA-256 e51882c135eed7d250e70548c6e8e171f257542707d881f40d70bcd6e108bc00
+
+Rice grains poured into a cup recorded with contact microphone | bassimat | CC0 1.0 | move-flour, move-grain, move-husks, move-pulp, move-sheaf, move-sugar, pick-beans, pick-grain, pick-husks, stone
+https://freesound.org/people/bassimat/sounds/823855/
+https://cdn.freesound.org/previews/823/823855_15636277-hq.mp3
+SHA-256 55b59c91d34f867524be5fdfb632bdde4a04614abe85612c7a901050c1451290
+
+Metal pot and Spoon Long | 3D_Blanco | CC0 1.0 | mine-old-kitchenware, coffee and tea
+https://freesound.org/people/3D_Blanco/sounds/848446/
+https://cdn.freesound.org/previews/848/848446_14590970-hq.mp3
+SHA-256 88a85ce1f9297fde907ada7dc318bdaa8131ae5b7befb9e1a33606844cd99448
+
+Wooden Box Handling Opening Closing | onewileybear | CC0 1.0 | lift-barrel, lift-bench, lift-runner, move-cask, move-nuts, pick-cask, pick-rack, place-barrel, place-chute, place-crate, place-stall, turn-chute, turn-crate, turn-cupboard, turn-rack, turn-store, praline-box, coffee and tea
+https://freesound.org/people/onewileybear/sounds/852176/
+https://cdn.freesound.org/previews/852/852176_13668215-hq.mp3
+SHA-256 35d50f2e2e4d0c88267fbffd8bbc356c308d6a4847006994194eb5f7e590a311
+
+Full Glass Wine Bottles Tapping Against Each Other | AttaKat | CC0 1.0 | lift-lantern, move-bottle, move-glass, move-jar, pick-bottle, pick-glass, pick-jar, place-rack
+https://freesound.org/people/AttaKat/sounds/852571/
+https://cdn.freesound.org/previews/852/852571_16849510-hq.mp3
+SHA-256 5f7b9edf7fa5508d49a9e475fbb449986bc1ca0709ac40617751c0c793536a2c
+
+Machine ambience | Public Freesound HQ previews | CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Uses below include every numbered take of an arm.
+
+Ext-amb_Leaves-Rustle-in-tree.aif | nmscher | CC0 1.0 | orchard, glasshouse
+https://freesound.org/people/nmscher/sounds/85570/
+https://cdn.freesound.org/previews/85/85570_1188748-hq.mp3
+SHA-256 a3c15be6b5cee4d1cc730a12f6fa1fd31d27a191c70fbf81c35e86c9596615c7
+
+Lemon,Juicy,Squeeze,Fruit.wav | Filipe Chagas | CC0 1.0 | decorating-table
+https://freesound.org/people/Filipe%20Chagas/sounds/91915/
+https://cdn.freesound.org/previews/91/91915_1512131-hq.mp3
+SHA-256 413e94d3def6ba083a90033873197234fe9593660a7f3c89bd816d3e46d5c1f4
+
+Salt pour.wav | xenognosis | CC0 1.0 | pastry-table
+https://freesound.org/people/xenognosis/sounds/137259/
+https://cdn.freesound.org/previews/137/137259_2515465-hq.mp3
+SHA-256 8e03f27d1b8db04ac95e9a0c1e0b778fcbd5fe2a60f74961a5fbd583220019bc
+
+ApplesDroppingThudinaForest.wav | kvgarlic | CC0 1.0 | market-stall
+https://freesound.org/people/kvgarlic/sounds/149418/
+https://cdn.freesound.org/previews/149/149418_1050391-hq.mp3
+SHA-256 cadff97e47f2aaf103aa6b3ebc9bda6c20bb8bf1d16aab6e69099723872a5e3a
+
+Small Stream In Wood.wav | lolamadeus | CC0 1.0 | copper-pipe, spring-pump
+https://freesound.org/people/lolamadeus/sounds/179364/
+https://cdn.freesound.org/previews/179/179364_544580-hq.mp3
+SHA-256 fae2a4392fcf75fb7c2e4e7d3de6a1e499a38ab3e5e1108ed594051eb0ff5c37
+
+Small Metal Pots Rattling.wav | CapsLok | CC0 1.0 | marble-chute, tunnel-oven
+https://freesound.org/people/CapsLok/sounds/181261/
+https://cdn.freesound.org/previews/181/181261_850742-hq.mp3
+SHA-256 7aba3e47c9934662f830a483fe7f9b692575444647f0e3137d6490236ad20bc6
+
+Beer bottles clinking inside a box | jmayoff | CC0 1.0 | import-store
+https://freesound.org/people/jmayoff/sounds/253338/
+https://cdn.freesound.org/previews/253/253338_233371-hq.mp3
+SHA-256 82557e1a13ba8ab9798c0e13522232a949d4d61affe7a8585512a41bea883ae3
+
+Ceramic clank and sliding over wooden table.wav | kessir | CC0 1.0 | tasting-table
+https://freesound.org/people/kessir/sounds/264757/
+https://cdn.freesound.org/previews/264/264757_4521595-hq.mp3
+SHA-256 1bf4f01d9f8402e631a5780136b8c776bf3501d6d2ee80482414f83af88db5ec
+
+ball bearing lng.wav | beskhu | CC0 1.0 | marble-chute
+https://freesound.org/people/beskhu/sounds/273906/
+https://cdn.freesound.org/previews/273/273906_1031833-hq.mp3
+SHA-256 71e8a7e4b4abea8e0a700457f332371d2b4fef69e8450a0031caf04f6b0d7bb5
+
+ball bearing on ground.wav | beskhu | CC0 1.0 | marble-conveyor, marble-gate
+https://freesound.org/people/beskhu/sounds/273916/
+https://cdn.freesound.org/previews/273/273916_1031833-hq.mp3
+SHA-256 87f410fca3f8376cde9d20a3b05acd8375e8ed369ca79229cab485703e6ca3cc
+
+Stone rolling on stone_pestle & mortar.wav | Alex_hears_things | CC0 1.0 | marble-conveyor, marble-chute, marble-gate, decorating-table
+https://freesound.org/people/Alex_hears_things/sounds/316688/
+https://cdn.freesound.org/previews/316/316688_2309965-hq.mp3
+SHA-256 44a1abd73f059f7b6b91f4ad4e945ea9213850f63ca622ca754fb0dc58e586b5
+
+Fabric rubbed on a couch.wav | Chubbers1995 | CC0 1.0 | conveyor
+https://freesound.org/people/Chubbers1995/sounds/344627/
+https://cdn.freesound.org/previews/344/344627_6073969-hq.mp3
+SHA-256 1e3539b052568accd2c6f47844cb1a6783c0dd3edc9870042e1f4803fa9d1769
+
+Copper Tea Kettle, water, boil, whistle_1.wav | scotthopkins | CC0 1.0 | copper-pipe, cellar-pipe, copper-vat
+https://freesound.org/people/scotthopkins/sounds/351599/
+https://cdn.freesound.org/previews/351/351599_5542629-hq.mp3
+SHA-256 df6f07e873fdc7f52b047790a389098a71afe5390a351e64c1db021dfe78dbde
+
+Fire Crackle with Roaring Chimney | TheWoodlandNomad | CC0 1.0 | tunnel-oven
+https://freesound.org/people/TheWoodlandNomad/sounds/363091/
+https://cdn.freesound.org/previews/363/363091_6612464-hq.mp3
+SHA-256 def0f0468d0394265d50343ee414a0af562002ee6c59af847259c3264ae370cf
+
+hit-tap-strike-cardboard-box-13-times.wav | newagesoup | CC0 1.0 | export-store
+https://freesound.org/people/newagesoup/sounds/364932/
+https://cdn.freesound.org/previews/364/364932_4067257-hq.mp3
+SHA-256 8120964dcaef3baa2f2f01db348cd0f0ae3e71809f7d6dfc293879a8a22bec53
+
+water_drops.wav | Mystikuum | CC0 1.0 | copper-vat
+https://freesound.org/people/Mystikuum/sounds/377329/
+https://cdn.freesound.org/previews/377/377329_1643758-hq.mp3
+SHA-256 f9e3ded9972308a33cbf589cded6127fb5a68aadd99605a51f0063c267379f82
+
+Making Yorkshire puddings.wav | BeeProductive | CC0 1.0 | decorating-table
+https://freesound.org/people/BeeProductive/sounds/389403/
+https://cdn.freesound.org/previews/389/389403_4298084-hq.mp3
+SHA-256 65aec442a0d7414d5cd8459310a76ac79f1e6e2649d28ba767f97d929bf14f26
+
+Coins_Table_Long.wav | LamaMakesMusic | CC0 1.0 | market-stall
+https://freesound.org/people/LamaMakesMusic/sounds/403574/
+https://cdn.freesound.org/previews/403/403574_3012788-hq.mp3
+SHA-256 3d39dd159be3971b28cdb47b26fb49490ca732a0a63737b3d04c0fa2ee9bab6d
+
+Fire_Wood_Crackle_Dry.WAV | 29chaza | CC0 1.0 | roaster
+https://freesound.org/people/29chaza/sounds/418274/
+https://cdn.freesound.org/previews/418/418274_6182465-hq.mp3
+SHA-256 bb701252a38d83c93e6ce4c3a8e527ebc79fe77244e1c9b0ee548fc36bbbac65
+
+sound wax paper unroll tear wrap put down - homemade.wav | buzzatsea | CC0 1.0 | chocolatier, export-store
+https://freesound.org/people/buzzatsea/sounds/431216/
+https://cdn.freesound.org/previews/431/431216_3298379-hq.mp3
+SHA-256 a8d3341d9f8b91a1b1c86e340ad6a655423aa3b789d9688cf49ddb1f07a12e54
+
+water run through water pipe basement clean hiss and gurgle2 long.flac | kyles | CC0 1.0 | copper-pipe, cellar-pipe
+https://freesound.org/people/kyles/sounds/454291/
+https://cdn.freesound.org/previews/454/454291_612689-hq.mp3
+SHA-256 341839a5052aec7ef6536d208101839c197e5d9fe0b3b3bb4099ce3067d7b91f
+
+Rain Water Dripping Softly | florianreichelt | CC0 1.0 | copper-vat, barrel-cellar, glasshouse
+https://freesound.org/people/florianreichelt/sounds/459983/
+https://cdn.freesound.org/previews/459/459983_6253486-hq.mp3
+SHA-256 9892abcd4d2c7252225c85c200fac0295e13841f580e4103f514c06e7cd786e5
+
+Wooden Gear LQ 9 Clacking.wav | hisoul | CC0 1.0 | sorting-gate, tongs-arm, ladle-arm, quick-tongs
+https://freesound.org/people/hisoul/sounds/461167/
+https://cdn.freesound.org/previews/461/461167_1929421-hq.mp3
+SHA-256 dbbbf48c9c19c28b19a914242c55b20c137a3ce377638a5471d90ac51a83debf
+
+Wooden Rolling Pin on Marble to Roll Roti.m4a | jangojango123 | CC0 1.0 | pastry-table
+https://freesound.org/people/jangojango123/sounds/466277/
+https://cdn.freesound.org/previews/466/466277_9858996-hq.mp3
+SHA-256 e54e59b86f9079a091b60c8c374b091a662c3503bd6b2dd4012a88fedd9f3ef0
+
+R18-33-Drag Wood Box on Wood Floor.wav | craigsmith | CC0 1.0 | import-store
+https://freesound.org/people/craigsmith/sounds/481861/
+https://cdn.freesound.org/previews/481/481861_2524442-hq.mp3
+SHA-256 b6a8bbccc0188029a0840290e1424d661648ab75e6967d2bf4bd8455cfd2a341
+
+Dropping ladle.wav | jmdh | CC0 1.0 | ladle-arm
+https://freesound.org/people/jmdh/sounds/515327/
+https://cdn.freesound.org/previews/515/515327_2417094-hq.mp3
+SHA-256 de4c9937c3eb553919f83a8a54b1d8bd814613626d3c65abbf638d90cccf993e
+
+Fabric Rustle and Shuffle - Foley - Various sounds | khenshom | CC0 1.0 | cellar-chute, tasting-table
+https://freesound.org/people/khenshom/sounds/527698/
+https://cdn.freesound.org/previews/527/527698_6652872-hq.mp3
+SHA-256 dad3362ab571a170ae7e81989f76bb93f9504a4bcd1a1c91b06c4587ff3fca5f
+
+Watering with a Watering Can.mp3 | Bricklover | CC0 1.0 | spring-pump, vineyard
+https://freesound.org/people/Bricklover/sounds/532890/
+https://cdn.freesound.org/previews/532/532890_8919922-hq.mp3
+SHA-256 88ede3b912064c97266915cfa2c2a0074826c62990e6386a22bd893a8fb48b9d
+
+Pine tree branches movment 1.wav | AGFX | CC0 1.0 | vineyard
+https://freesound.org/people/AGFX/sounds/538889/
+https://cdn.freesound.org/previews/538/538889_50975-hq.mp3
+SHA-256 b920abb6a844f74985c92cc75f37375964d1480acbd1fcbbf645c9df2e778c51
+
+Batir_Chocolate_Lento.wav | eldiariosonoro_ | CC0 1.0 | chocolatier
+https://freesound.org/people/eldiariosonoro_/sounds/540342/
+https://cdn.freesound.org/previews/540/540342_11961848-hq.mp3
+SHA-256 8640682f4af5ccf97d206df878e07b9e53b88cb217bddb42381cc36d9a752e4a
+
+wood creak rocking chair squeak.wav | rsellick | CC0 1.0 | cellar-chute, barrel-cellar
+https://freesound.org/people/rsellick/sounds/545551/
+https://cdn.freesound.org/previews/545/545551_6233742-hq.mp3
+SHA-256 b5ed7be5dddd8ba2fc29f2f6f787e3f5a2b7680c6891d4137fab238ab7481d60
+
+FXSaSc Water Inside Pipe Tube Rushing Dripping Greece 12 | Profispiesser | CC0 1.0 | cellar-pipe
+https://freesound.org/people/Profispiesser/sounds/550919/
+https://cdn.freesound.org/previews/550/550919_6667441-hq.mp3
+SHA-256 98432a9de5c2124e2dae429ed1e1d2bc7103b0f87c950a4a628afdec8e13379f
+
+Coffee_Shaking Beans.WAV | connorgrail | CC0 1.0 | roaster
+https://freesound.org/people/connorgrail/sounds/578414/
+https://cdn.freesound.org/previews/578/578414_13047739-hq.mp3
+SHA-256 87171e29f81db12bf88268587ea1de377c6620a09cde19f80ba35b0e9840f6b9
+
+Kneading dough in metal pot | jb_stems | CC0 1.0 | pastry-table
+https://freesound.org/people/jb_stems/sounds/612769/
+https://cdn.freesound.org/previews/612/612769_1056843-hq.mp3
+SHA-256 98e7f5e4222ddfa770c3a7b546ba940977a71863216d42219a9b549c36332dd6
+
+Rustle of rough fabric | dynamique | CC0 1.0 | conveyor, sorting-gate, market-stall, grand-banquet
+https://freesound.org/people/dynamique/sounds/617019/
+https://cdn.freesound.org/previews/617/617019_456862-hq.mp3
+SHA-256 137826338138837cec06477399e18729355a0e7cb1328cdfdf1ea282dba94977
+
+metallic hit - wooden spoon on pot bottom muted.wav | chonkdonk | CC0 1.0 | tinkers-bench
+https://freesound.org/people/chonkdonk/sounds/618292/
+https://cdn.freesound.org/previews/618/618292_13093778-hq.mp3
+SHA-256 5bae40e9cf013af0082fe0314d626e4ee72c0ff3fd6ab5d7053a9f29dd67b4b7
+
+Bread Crackling Cooling Fresh from Oven | Erbsland-Music | CC0 1.0 | export-store, tunnel-oven
+https://freesound.org/people/Erbsland-Music/sounds/623368/
+https://cdn.freesound.org/previews/623/623368_522747-hq.mp3
+SHA-256 dc47d636237c88b4eeeda3a92dcb73fca71a18924c1726ebee075660197313ae
+
+clicking kitchen tongs.wav | itinerantmonk108 | CC0 1.0 | tongs-arm, quick-tongs
+https://freesound.org/people/itinerantmonk108/sounds/640672/
+https://cdn.freesound.org/previews/640/640672_2397507-hq.mp3
+SHA-256 bb5114a317a668af8a1dc2f761cf5787e6031768269be02986609c2a4fc30ddb
+
+Window light rain | Cinetony | CC0 1.0 | barrel-cellar
+https://freesound.org/people/Cinetony/sounds/672695/
+https://cdn.freesound.org/previews/672/672695_5985747-hq.mp3
+SHA-256 9610ae8d85c3e85345f7ce61847d2761f9d03c911feac3615544c92d2725f5af
+
+Water in Glass Bottle | khenshom | CC0 1.0 | riddling-rack
+https://freesound.org/people/khenshom/sounds/679393/
+https://cdn.freesound.org/previews/679/679393_6652872-hq.mp3
+SHA-256 b4bbaf3a6c018f509d893770b2a7753d6a76ec15b40b47bb530b0259b3556650
+
+Cooking pot lid | Aurelon | CC0 1.0 | tasting-table
+https://freesound.org/people/Aurelon/sounds/698197/
+https://cdn.freesound.org/previews/698/698197_8455865-hq.mp3
+SHA-256 308b7a05ecb140a003bc95df1851a65d409a129caeea5beebd7de189180fc47b
+
+MECHRolr_Turning A Wooden Wheel 01_KVV_FREE | KVV_Audio | CC0 1.0 | conveyor, cellar-chute, sorting-gate, marble-conveyor, tongs-arm, ladle-arm, quick-tongs, tinkers-bench, chocolatier, riddling-rack, roaster
+https://freesound.org/people/KVV_Audio/sounds/715478/
+https://cdn.freesound.org/previews/715/715478_12846320-hq.mp3
+SHA-256 ac08d4bf7bd95197f82b978805584a6be3681a620890127d144b4cc8704d9d5e
+
+130914 Wind in pine trees, slow light, forest, pink noise Sarah's cottage ON | TRP | CC0 1.0 | orchard, vineyard
+https://freesound.org/people/TRP/sounds/715696/
+https://cdn.freesound.org/previews/715/715696_97550-hq.mp3
+SHA-256 b78811fefd62bddb6ec25f4c61ca8a2e4968c8759541e186b66a5ee772b63344
+
+Ratchet Wrench | Groovy_Studio | CC0 1.0 | marble-gate, tinkers-bench
+https://freesound.org/people/Groovy_Studio/sounds/717429/
+https://cdn.freesound.org/previews/717/717429_15554165-hq.mp3
+SHA-256 8d202abc369ca6dfb896020ded1bd463051d301d6c864648238f3d15bbd7a371
+
+River - Light stream, daytime | Vrymaa | CC0 1.0 | orchard
+https://freesound.org/people/Vrymaa/sounds/734931/
+https://cdn.freesound.org/previews/734/734931_13973196-hq.mp3
+SHA-256 d6433b1f905788db879372be7e21e0ffdd284db8343fd8c8582b7bea00916c07
+
+Tableware - Handle plates | Vrymaa | CC0 1.0 | grand-banquet
+https://freesound.org/people/Vrymaa/sounds/797581/
+https://cdn.freesound.org/previews/797/797581_13973196-hq.mp3
+SHA-256 408ef2e88aba0472e3640ca9a289fee033792feac0f495fa9e8c531ffdc3089b
+
+Old hand pump 2 | AudioPapkin | CC0 1.0 | spring-pump
+https://freesound.org/people/AudioPapkin/sounds/815125/
+https://cdn.freesound.org/previews/815/815125_8698658-hq.mp3
+SHA-256 d624f6cf55e2102c07f8e1b1e7192aa10eaee57cfee8180d6d3bbab7a25f5259
+
+Rice grains poured into a cup recorded with contact microphone | bassimat | CC0 1.0 | import-store
+https://freesound.org/people/bassimat/sounds/823855/
+https://cdn.freesound.org/previews/823/823855_15636277-hq.mp3
+SHA-256 55b59c91d34f867524be5fdfb632bdde4a04614abe85612c7a901050c1451290
+
+gusts on roof window | bruno.auzet | CC0 1.0 | glasshouse
+https://freesound.org/people/bruno.auzet/sounds/836283/
+https://cdn.freesound.org/previews/836/836283_11519060-hq.mp3
+SHA-256 a549ea6184709aa150aec8ea5152ce1457e29c4a1a340cad3e70d13fa2b6489e
+
+Full Glass Wine Bottles Tapping Against Each Other | AttaKat | CC0 1.0 | riddling-rack, grand-banquet
+https://freesound.org/people/AttaKat/sounds/852571/
+https://cdn.freesound.org/previews/852/852571_16849510-hq.mp3
+SHA-256 5f7b9edf7fa5508d49a9e475fbb449986bc1ca0709ac40617751c0c793536a2c
+
+Eating and drinking | Freesound | CC0 1.0 | Public HQ previews
+https://creativecommons.org/publicdomain/zero/1.0/
+
+pouring_wine.aif | Heigh-hoo | CC0 1.0 | beet-rum
+https://freesound.org/people/Heigh-hoo/sounds/44775/
+https://cdn.freesound.org/previews/44/44775_21830-hq.mp3
+SHA-256 94e340dc71cb2aa6e96542be0cf25f00193f0c5abe99e58abe714b2666f1a207
+
+beerpour.wav | j1987 | CC0 1.0 | valley-ale
+https://freesound.org/people/j1987/sounds/123003/
+https://cdn.freesound.org/previews/123/123003_367313-hq.mp3
+SHA-256 2d42c61be64ae4e06b9cc55307ee761a30f5baea68cb2bcebc7e7fe82967e019
+
+SwallowingLiquid.aif | timgormly | CC0 1.0 | cherry-liqueur, coffee and tea
+https://freesound.org/people/timgormly/sounds/145387/
+https://cdn.freesound.org/previews/145/145387_2578041-hq.mp3
+SHA-256 165afad7f387babbe512be9d7c84d866460a95adc1f4d2172b4e674410f28a0e
+
+Pouring a drink | ahjteam | CC0 1.0 | cellar-cider
+https://freesound.org/people/ahjteam/sounds/202925/
+https://cdn.freesound.org/previews/202/202925_1593332-hq.mp3
+SHA-256 ffbd646fb8096f60636aaec3cd0644d8226a9f28d6af4ece9c2f6f448118b40d
+
+swallow water.wav | anagar | CC0 1.0 | beet-rum, coffee and tea
+https://freesound.org/people/anagar/sounds/267932/
+https://cdn.freesound.org/previews/267/267932_2198771-hq.mp3
+SHA-256 f0e60e9306a57f99fa391a7b033534fece7ea018138f522be7fbffa567432c84
+
+nut crunch chomp | spanrucker | CC0 1.0 | praline-box
+https://freesound.org/people/spanrucker/sounds/272239/
+https://cdn.freesound.org/previews/272/272239_220835-hq.mp3
+SHA-256 a3eaccfc52452062863abbe7dbdcdc0a15569dbb925550a3cf48179aead843c8
+
+Shot glass sounds.wav | DrDufus | CC0 1.0 | beet-rum
+https://freesound.org/people/DrDufus/sounds/385942/
+https://cdn.freesound.org/previews/385/385942_4474247-hq.mp3
+SHA-256 13f787874ce455750bdfdd77fae166b38cc0713413a8568e5fbc4760623d185d
+
+crunch crispy breadbun | Slowmote | CC0 1.0 | country-loaf
+https://freesound.org/people/Slowmote/sounds/406336/
+https://cdn.freesound.org/previews/406/406336_3848616-hq.mp3
+SHA-256 9faac43675fcea765272497930820a9e1ebd81ef7dac9e1caa6337dc329b1876
+
+bite in crunchy bread.wav | hoelme | CC0 1.0 | country-loaf
+https://freesound.org/people/hoelme/sounds/453389/
+https://cdn.freesound.org/previews/453/453389_8820958-hq.mp3
+SHA-256 a503d14b5be28bde960351f6fb0ac627461270c1fb9d896ccf350d0fdbfc70b0
+
+fork stabbing food eating clinking plate.wav | buzzatsea | CC0 1.0 | orchard-tart
+https://freesound.org/people/buzzatsea/sounds/463902/
+https://cdn.freesound.org/previews/463/463902_3298379-hq.mp3
+SHA-256 eba10ff2cd3f24925186ebf586d57358c61fcbb2575d04d63cbe0c5c80b8661c
+
+swing top_beer_bottle_open_close_playing around.wav | EricsSoundschmiede | CC0 1.0 | cellar-cider
+https://freesound.org/people/EricsSoundschmiede/sounds/514075/
+https://cdn.freesound.org/previews/514/514075_1106446-hq.mp3
+SHA-256 9f83cb11fdd1fbb00cca24c20e65e3e8db673d234b3d870811f7dc7c4d2b9cf4
+
+Glug Glug | Zott820 | CC0 1.0 | cherry-liqueur
+https://freesound.org/people/Zott820/sounds/568471/
+https://cdn.freesound.org/previews/568/568471_2558531-hq.mp3
+SHA-256 070a70cae16fe584f0f1cf382303e45a5f65d3a09cf7209297adc8e6a5cdf9c9
+
+champagne fizz.WAV | jonsept | CC0 1.0 | valley-sparkling
+https://freesound.org/people/jonsept/sounds/579105/
+https://cdn.freesound.org/previews/579/579105_4185768-hq.mp3
+SHA-256 675ed69fd1d6b531f5344786ddc5b7af3234aa90276824077d2cb2a3ba0c8edf
+
+eating_toasted_bread_crunch_chewing.wav | Maestro_Himself | CC0 1.0 | country-loaf
+https://freesound.org/people/Maestro_Himself/sounds/581231/
+https://cdn.freesound.org/previews/581/581231_1013575-hq.mp3
+SHA-256 071b1cc8e300df55f74932ce51e9bddedef9af0dab753d863cf83e7b23625e37
+
+Drinking water in gulps | augustclaire2211 | CC0 1.0 | valley-ale, cellar-cider, valley-sparkling, coffee and tea
+https://freesound.org/people/augustclaire2211/sounds/624775/
+https://cdn.freesound.org/previews/624/624775_12041996-hq.mp3
+SHA-256 3a8bc203f3031fd0378c9a32f2423856f4275c5bf7214d170dbf4bd7d48ee8e6
+
+Eating - Munching Nuts | Lukey1028 | CC0 1.0 | praline-box
+https://freesound.org/people/Lukey1028/sounds/639967/
+https://cdn.freesound.org/previews/639/639967_13416215-hq.mp3
+SHA-256 1644ef365350f43a36c82aee838f2504b4398d4e754007a0e125f590295fd94e
+
+Popping the cork off a champagne bottle | Kate_is_yellow | CC0 1.0 | valley-sparkling
+https://freesound.org/people/Kate_is_yellow/sounds/708201/
+https://cdn.freesound.org/previews/708/708201_14710317-hq.mp3
+SHA-256 9c4a914999ba4fd588289da4a411a38d047c3a8bb35cde8f7ba9042bdc1bfa0b
+
+Eating A Biscuit or Cookie | black_trillium | CC0 1.0 | orchard-tart, banquet-cake
+https://freesound.org/people/black_trillium/sounds/752128/
+https://cdn.freesound.org/previews/752/752128_4889106-hq.mp3
+SHA-256 f56bf21ae53685f80b925bc680650d0021e18238f85068f24fe5ea31c22d129d
+
+Food - Slicing a fruit | Vrymaa | CC0 1.0 | orchard-tart
+https://freesound.org/people/Vrymaa/sounds/807394/
+https://cdn.freesound.org/previews/807/807394_13973196-hq.mp3
+SHA-256 c45fe191e6b079df185327fa35635b068f5dbc53d49ae9d66ad2b77041d4f359
+
+wine-glasses-clinking | BogumilaMerc | CC0 1.0 | cherry-liqueur
+https://freesound.org/people/BogumilaMerc/sounds/835833/
+https://cdn.freesound.org/previews/835/835833_18186550-hq.mp3
+SHA-256 3beed626b386428673b521013684633cd695e1f3cd151c1989177bad51e446f3
+
+Mug On Table: Setting Down and Picking Up | haus.the.child | CC0 1.0 | valley-ale, coffee and tea
+https://freesound.org/people/haus.the.child/sounds/839346/
+https://cdn.freesound.org/previews/839/839346_16563371-hq.mp3
+SHA-256 79b146a10c1138860b31850456fd0e12cc2b608c5e6c8f3d7fa79fd1d04f35b7
+
+spoon and fork clanking on plate | Disarmenemyships | CC0 1.0 | banquet-cake, coffee and tea
+https://freesound.org/people/Disarmenemyships/sounds/847653/
+https://cdn.freesound.org/previews/847/847653_11121005-hq.mp3
+SHA-256 33d5b5383a2f0e0e02dc4368faa6922ca3a1ab583dd0e1e04592dc41e1bf3914
+
+choc_unwrap_break | pbeare70 | CC0 1.0 | praline-box
+https://freesound.org/people/pbeare70/sounds/851574/
+https://cdn.freesound.org/previews/851/851574_6762129-hq.mp3
+SHA-256 f5074a64c5237502fd863ff79f43b3e7601dd6e406f9abf0e68f434848ca56df
+
+Two more original Kettlevale scores
+
+Turn of the Mill | B Dorian, 9/8 at 90 quarter notes per minute | Harp, Flute, Plucked cellos, Fiddle | 6 × 24 seconds
+Two Cups by the Window | E♭ major, 4/4 at 75 quarter notes per minute | Upright piano, Clarinet, Bowed cellos, Harp | 6 × 32 seconds
+
+Four parts per song, three variations per part. The final two digits denote part and take.
+Room impulse on every part by kijjaz, CC0 1.0. Freesound 252847.
+https://freesound.org/people/kijjaz/sounds/252847/
+SHA-256 7fb9bb0d94251819fd1caf60e6a424a74986c550fe3d3cb2b8f4ebbb4e9fa362
+
+VSCO 2 Community Edition | Versilian Studios, Sam Gossner, Simon Dalzell (Ivy Audio) and Elan Hickler | CC0 1.0
+https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE
+
+Strings/Cello Section/susvib/susvib_G1_v3_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v3_1.wav
+SHA-256 e4c61d4ab855ec20ddb69ff608a1c066ff8a779ddd08d1dfe1d534d3a4563ad0
+
+Strings/Cello Section/susvib/susvib_G1_v1_1.wav | window-31, window-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav
+SHA-256 9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba
+
+Strings/Cello Section/susvib/susvib_B1_v3_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v3_1.wav
+SHA-256 8331a0e13f41243efab111f9b5e9185524c27ee48631269acecafc954ab7eaa8
+
+Strings/Cello Section/susvib/susvib_E1_v3_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v3_1.wav
+SHA-256 ee190b95be4f2416b9f41d248d255a4d7067b722f9b21482b30bc9872a9bb0d1
+
+Strings/Cello Section/susvib/susvib_D2_v1_1.wav | window-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav
+SHA-256 e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8
+
+Strings/Cello Section/susvib/susvib_C1_v3_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v3_1.wav
+SHA-256 19195ab85ab71626bd11e7100febdaeeba1c237ff5887b934fd0ffd8dfad82cb
+
+Strings/Cello Section/susvib/susvib_E1_v1_2.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_2.wav
+SHA-256 3f8c250028d5364fc9c5584ad204d7a1d4c8c02ae41e90ad482e7b0d7d1bc674
+
+Strings/Cello Section/susvib/susvib_B1_v1_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav
+SHA-256 4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee
+
+Strings/Cello Section/susvib/susvib_E1_v1_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav
+SHA-256 de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde
+
+Strings/Cello Section/susvib/susvib_C1_v1_1.wav | window-31, window-32, window-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav
+SHA-256 abdcea431f384e135c469b0f3e4ac2a437f282f521dc5bcbe22abc221536e8de
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_f.wav
+SHA-256 19e5374658351508a9e2c929e871a43caff41e62d5e3363ead6f88428a9ab863
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_f.wav
+SHA-256 418512905f3294a23cf999f0587bf8e04d60192fe317ea8c80c150a85670eda2
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav | mill-42
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_p.wav
+SHA-256 8daa4ca0eba8a834814435047e36b47826e730a7796c325966323f53debc9e46
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav | mill-42
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_p.wav
+SHA-256 77a2133b5f97e1ec0edb759c0c552fc3efa7caf4ce1e0a4aa22625cf4c9da130
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_p.wav
+SHA-256 ad1ba8442a6b40919093c9c831a8171c7030f7e651fbe075ab87764665deef88
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_f.wav
+SHA-256 4169605b51a72454f11bc2c34efc66c1d9993fd2b7d5f097a025ef9d3a2dbdfa
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_p.wav
+SHA-256 57c5aec0678a5d582d87ab33cd2f8954fea26ffd04c932eb6753d6a78e08736b
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_p.wav
+SHA-256 592ebf4404ccafc7164c13cc543911ba9a2fe5f5e70dbb200807e2ae37b25035
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav | mill-41, mill-42
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_p.wav
+SHA-256 0d05607b46b78690893006d5aa7923ac304c7fb497df1e96536dc88ac5ac487f
+
+Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav | mill-41, mill-42, mill-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_f.wav
+SHA-256 14e3ea3d5172722d4d2686bae5da3d603800a7a474fa295d98275a9410913822
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav | mill-21, mill-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav
+SHA-256 c8fd15bb561dbdac6d35ffd9c5e49413131d96f8948d5bdf03d4a03fa344c5c0
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav
+SHA-256 b609d37fb577e2a0f64f20800fba4bed067151375349bf713c0d4e803f862580
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav | mill-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav
+SHA-256 3226ecd95142e09f1c1b6db0834265da845ea0ce48ea2570131c558eb8ad8f66
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav
+SHA-256 670c72afcd4d437236f0a9f33a532c46fd56145615aad775eb7aab1c5ab6c24d
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav
+SHA-256 8a24758e25e1b6036fc8ca55cdff129d18d70b0719cdb63f6eb6dc756b41cfc7
+
+Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav | mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav
+SHA-256 87c667c2af888ed86dff87f2452248de3e3d958fc93848a4426b7c16f85f09da
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav
+SHA-256 9e09ce606f8fe31c8dd071c717de54d40c38029e3c2e947500defac474e8cd7d
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav
+SHA-256 6fc8d707afddfaaf3003551b95a83b52f514adbe488bfea1c8c5250080a07278
+
+Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav | mill-21, mill-22, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav
+SHA-256 105a6dbced98de7ae04a317bdd3ba1a5c6b90dc94034439b68cce6635e2781df
+
+Woodwinds/Flute/susNV/LDFlute_susNV_A4_v3_1.wav | mill-21, mill-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v3_1.wav
+SHA-256 9958014f58a16b5b28b8a8b3afe2e28a9f5af5b68c9bc9057ea2cbdfcadbf4df
+
+Strings/Harp/KSHarp_E5_mf.wav | window-41, window-42, window-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E5_mf.wav
+SHA-256 95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec
+
+Strings/Harp/KSHarp_C3_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C3_mf.wav
+SHA-256 e5d232771704e140959819de8cf2a3e0ba49d021ca77354c42664ce4fce6d9f3
+
+Strings/Harp/KSHarp_A2_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A2_mf.wav
+SHA-256 1df9f4d138ca3931fcb458bcdf01304cadf2e5f4eef67bbc17b0e42c0e60fce6
+
+Strings/Harp/KSHarp_B5_mf.wav | window-41, window-42, window-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_B5_mf.wav
+SHA-256 f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7
+
+Strings/Harp/KSHarp_D4_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D4_mf.wav
+SHA-256 ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7
+
+Strings/Harp/KSHarp_E3_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E3_mf.wav
+SHA-256 aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5
+
+Strings/Harp/KSHarp_C5_mf.wav | mill-11, mill-12, mill-13, window-41, window-42, window-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C5_mf.wav
+SHA-256 7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517
+
+Strings/Harp/KSHarp_B3_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_B3_mf.wav
+SHA-256 f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4
+
+Strings/Harp/KSHarp_G5_mf.wav | window-41, window-42, window-43
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G5_mf.wav
+SHA-256 f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540
+
+Strings/Harp/KSHarp_F4_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_F4_mf.wav
+SHA-256 db27ebbb37334c10e06f2ae63f4d9ff555e4d11704fcc6f0bcf503863867e577
+
+Strings/Harp/KSHarp_G3_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav
+SHA-256 62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772
+
+Strings/Harp/KSHarp_A4_mf.wav | mill-11, mill-12, mill-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A4_mf.wav
+SHA-256 3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23
+
+Keys/Upright Nr1/UR1_G3_mf_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_mf_RR2.wav
+SHA-256 e7434fb9f253718658bcf153bf9cc2463c671b512e294902a240ad0debd92eca
+
+Keys/Upright Nr1/UR1_C3_mf_RR2.wav | window-11, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_mf_RR2.wav
+SHA-256 4a72f2f5a1f0d59a1927edc54f1b587175df53db7a774aecb54654a1598deb64
+
+Keys/Upright Nr1/UR1_G3_pp_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_pp_RR1.wav
+SHA-256 328f35968d8c52f854baae364529e41d4b1eeffc3c42de6fefe506617ddb4e88
+
+Keys/Upright Nr1/UR1_C3_pp_RR2.wav | window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_pp_RR2.wav
+SHA-256 d5622ea06320325520ad254907a8076fa6c9b2b21343da49279086a96e359297
+
+Keys/Upright Nr1/UR1_C5_pp_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C5_pp_RR2.wav
+SHA-256 c5bcafbc6b285eebb604f91e279796b1e105ebc989319f973d40a76c9c726da1
+
+Keys/Upright Nr1/UR1_C4_mf_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_mf_RR2.wav
+SHA-256 ed31433a1b5639cfb8c4381f46c3dd41463f791fd743c5f40ed665750976cce5
+
+Keys/Upright Nr1/UR1_C3_mf_RR1.wav | window-11, window-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_mf_RR1.wav
+SHA-256 4b14e4babc7acab16fb8cafe6c286e347a99437c217bed5e125fc56c316b1579
+
+Keys/Upright Nr1/UR1_C5_mf_RR2.wav | window-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C5_mf_RR2.wav
+SHA-256 e2d78b204d7fdf52f88c6972a18ff620bf2ec3a5686f2d73a9af337cd46bdeae
+
+Keys/Upright Nr1/UR1_C4_pp_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_pp_RR2.wav
+SHA-256 4e9081f0a212f6bd0183b18e0136e191adadc616577c596075a0d0050d5b2b7f
+
+Keys/Upright Nr1/UR1_G3_mf_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_mf_RR1.wav
+SHA-256 f5285e48d4a4c6083216e0efdbb47d5d87304206fd0dedac062136cf0f20a166
+
+Keys/Upright Nr1/UR1_C4_mf_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_mf_RR1.wav
+SHA-256 9f3a820c2ccbfb60209ff21ab8e80082d6bb7f09f7ff29027380d6cc43c69997
+
+Keys/Upright Nr1/UR1_C4_pp_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C4_pp_RR1.wav
+SHA-256 0354bf405b644eb16b0d1223e304de93b4abef4e2191c552665563784d40f1ea
+
+Keys/Upright Nr1/UR1_G4_pp_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_pp_RR2.wav
+SHA-256 cadcc18b12d3199a4362a7ada635402c3d67359538ca39640433c32c02f67886
+
+Keys/Upright Nr1/UR1_C5_mf_RR1.wav | window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C5_mf_RR1.wav
+SHA-256 dacba2dd26c3fd581c093d8131321d2b46fb0f52d5031aad6f173aa7e357b0fb
+
+Keys/Upright Nr1/UR1_C5_pp_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C5_pp_RR1.wav
+SHA-256 e0d5353f67afe55e4d6d49253651f2a8aa0c456603f538175e103769e1e1e73c
+
+Keys/Upright Nr1/UR1_C3_pp_RR1.wav | window-12
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_C3_pp_RR1.wav
+SHA-256 2fbe80d44b96c24980762eb805594cff6b84a5b4ed06ddfed70a8f8c692b856f
+
+Keys/Upright Nr1/UR1_G4_pp_RR1.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G4_pp_RR1.wav
+SHA-256 23c25a7d2757a0aaca9292b6e9a9197223fd34a946dc4fa19883fda1f7bed9a2
+
+Keys/Upright Nr1/UR1_G3_pp_RR2.wav | window-11, window-12, window-13
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Nr1/UR1_G3_pp_RR2.wav
+SHA-256 b17c2dd26a3dcb393c5d34939eee0d78058e231f7d795271fc1719e257e7bd11
+
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav | mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v2_RR2.wav
+SHA-256 8ae271ce5c337de9996193e66de415dc8ae322eb86bcafdcc78bbe4ec4acf4db
+
+Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav | mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v2_RR2.wav
+SHA-256 2b25fcdf1958fabbd54f1f64b620df12af5436d074da6b5030c5f0b2dad4a250
+
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav | mill-31, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v1_RR2.wav
+SHA-256 197600ab555da6f29b368b898a089f7b8d79f9a6b7388ff3fe86560ad9ca6186
+
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav | mill-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v2_RR1.wav
+SHA-256 d5898f41739b4929530aa7d4a3f1660ee2bb6096b375c1f034eb6d26cbb10623
+
+Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav | mill-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v2_RR2.wav
+SHA-256 675a55fce6f23a97281704024ed01e69cc8699fd3458fe76f22ba19b91c20348
+
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav | mill-31
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v1_RR1.wav
+SHA-256 4bfeddd80e7dd07d71f627d16b7458231c6b14118b8b8b3fe039ba8b73d88236
+
+Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav | mill-31, mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v2_RR1.wav
+SHA-256 e5dc2a92063c0d2262336239a227e686c4977b6f8aaf65a2dda13c71ffe982df
+
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav | mill-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_D2_v1_RR2.wav
+SHA-256 f23062710e77ca46c33fe453874f8730e80b1f7f7a769bcafdf7bcd0b6254460
+
+Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav | mill-31, mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v1_RR1.wav
+SHA-256 9fed783345f57619ccc7ac1eff282c4e5ec6ff30b7b935ee96da204efb6b6c59
+
+Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav | mill-31, mill-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_E1_v1_RR2.wav
+SHA-256 49103857fc6279932a03af6b09a2432be3b7f120de7a66307ad1cbd3266fa72d
+
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav | mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v2_RR1.wav
+SHA-256 a12366cff3dd68c4a1622bd504161caa9ed18d23f9d03ed413936a0829188cf1
+
+Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav | mill-31, mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C1_v2_RR2.wav
+SHA-256 c2485a37f8e62af3ef7b530a6e6e9892a5887b36c675072a3b201db39793da73
+
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav | mill-31, mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_B1_v1_RR1.wav
+SHA-256 33bbfc9664e8536e8931fba5c53ab4e06abeb6f75fc3b6186bcdb159d6000604
+
+Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav | mill-31, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C1_v1_RR2.wav
+SHA-256 894bd93d7dded6eb60788b8ebf2fc45e9b542c579995d00b518d67727c2d82e5
+
+Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav | mill-31, mill-32
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_C1_v1_RR1.wav
+SHA-256 9032689650e38cb7a967616d15f3434bd52865637200e785bf89c3a1a88b29ce
+
+Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav | mill-32, mill-33
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/pizzT/pizzT_G1_v2_RR2.wav
+SHA-256 0d56d33e6665fd25f7d2aa7e97cc918fe26ab81a956cfefcadd6e17a4f116193
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav | window-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav
+SHA-256 e7b54b1ac626a6c54db3fa320a38acd3f099c33c936fca0d82259f9f9641e4f3
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav
+SHA-256 3c9a237651cd049cacdf4052ef85ff406da1d9e5d4f59439c20f45a7578ff431
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav
+SHA-256 0677787afa8d1fdc99e267a1518a49dacf3f1899dc27239c1fbe93568fda2222
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav
+SHA-256 74ba0ec6cb0698f314b07cee2f63cd309d5fd30db262d10d1f69e6aec9cd5896
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav | window-21
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav
+SHA-256 9988142d8fd2856af4217e3983316a42ef1d91b6381afd9fa138072d91122c2e
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav
+SHA-256 4bdc53f3ef917cc9146e10cec5eb33744524e8b510c4a39c080dc5c774b3c956
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav
+SHA-256 61ff877d4b500c2e1b6b51f693cd1ea8df05c7473c2ea458a207b1450495e430
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v2_rr1_sum.wav
+SHA-256 779e2cad84f6f5103272f17cb4637a94d8e9c533a5811233595960cad61b391f
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav
+SHA-256 30e686ffc58caa48bbfae309a06f1c27c75b192fb653729ffdf8586cbd9b8405
+
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav | window-21, window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/susLong/DCClar_susLong_A%233_v1_rr1_sum.wav
+SHA-256 c314aa26ec148ffa30afe988d7f4f178941a38ca401f487ea2633ce635e78d3f
+
+Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr1_sum.wav | window-22, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_A%233_v1_rr1_sum.wav
+SHA-256 502b786af28107bde66d78a000edc14705f512dc1aa07bc03de4ff1bccf1d729
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav | window-21
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav
+SHA-256 07bed093b00a621f95f3237fa9e6d66b7b644b20efae0824ad54e419c127aadf
+
+Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr2_sum.wav | window-21
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr2_sum.wav
+SHA-256 fad7878627c2abf5e0586df61434e1492968d09f91c655ae697fcc0c17641b7e
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav | window-21, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav
+SHA-256 d705180718a8bd1216d6a85d2e6375a4c160c1898b8650f3752493d455415b06
+
+Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav | window-22
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav
+SHA-256 86f8fcb56a1b89a5e467bb846912c6a001b07b3b3e5cdeacc0e745f7a9feae28
+
+Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav | window-21
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav
+SHA-256 8df1cd6255c8d23e821236e3de39865e4f09016e34fb9725d20ed494741e6044
+
+Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav | window-21, window-23
+https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav
+SHA-256 2afe370c01385d1b5a611017a71bc697af4e4dbcc0f8d3433c34cc25be61baa7
+
+Market sales and coin handling
+The five pickups, five moves and five market sales use CC0 recordings of real coins in the hand and purse.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+18 coins sm57_10 ok-AIFF 48:24.aiff | Josh Herman | CC0 1.0 | pick-coin
+https://freesound.org/people/Josh%20Herman/sounds/81118/
+https://cdn.freesound.org/previews/81/81118_46029-hq.mp3
+SHA-256 e55636184955181a6ecb2e649a7091c086c775ea0e75a4255eb5c8dd198c5115
+
+coin jangle_in hand_slow.wav | ekfink | CC0 1.0 | move-coin
+https://freesound.org/people/ekfink/sounds/235486/
+https://cdn.freesound.org/previews/235/235486_4255182-hq.mp3
+SHA-256 4a1eb994eec9e4ee615e124ec0fc64c314ca257450e686c9b123416c42a32857
+
+Coins | brunoboselli | CC0 1.0 | pick-coin, move-coin, market-coin
+https://freesound.org/people/brunoboselli/sounds/341513/
+https://cdn.freesound.org/previews/341/341513_300738-hq.mp3
+SHA-256 d87747b268f5e74beb1080dc26beab400891f1aac7cd4a65149705ff1856abb0
+
+coin drop into coins | kinglseyzissou | CC0 1.0 | market-coin
+https://freesound.org/people/kinglseyzissou/sounds/435780/
+https://cdn.freesound.org/previews/435/435780_4379588-hq.mp3
+SHA-256 634ecba8d297a8be75af0ac8d123cc276ca783674f20deae3d4a9ef84f9f6de1

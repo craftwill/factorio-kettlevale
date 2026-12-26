@@ -1,0 +1,53 @@
+gatherer: Collects wheat, salt, stone, copper pots, wood or beets from the patch under it. Burns fuel.
+kiln: Bakes stone into bricks, pots into copper sheets and salt into glass. Later it fires bricks into jugs and salt glass into bottles. Burns fuel.
+millstone: Grinds wheat into flour and bran. Take the bran away too, or the mill stops. Burns fuel.
+kneader: Kneads dough, and feeds the sourdough starter that dough needs. Needs water. Burns fuel.
+brick-oven: Bakes loaves and tarts and roasts wheat into malt. Burns fuel.
+tasting-table: Takes finished dishes and drinks for research. More tables research faster.
+spring-pump: Pumps spring water into pipes. Place it at the edge of water. Needs no fuel or power.
+tinkers-bench: Crafts parts and buildings for you, including copper moulds, gift boxes and fine china. Burns fuel.
+market-stall: Sells surplus food, ingredients and leftovers for coins. Try flour or bran. Needs no fuel or power.
+range-engine: Burns fuel to make line power. Needs no water. Connect it to machines with posts.
+powered-gatherer: Gathers twice as fast as the first gatherer. Runs on line power, so it needs no fuel.
+dairy-barn: Makes milk and compost from wheat, bran and water. With bran, cows can also drink spare skimmed milk. Later they eat beet pulp or spent grain. Take both products away.
+churn: Skims milk, churns butter and washes sticky moulds or coffee cherries with water.
+cheese-press: Presses skimmed milk and salt into farm cheese.
+orchard: Grows apples, hazelnuts or cherries from compost and water, and gives some firewood.
+pastry-table: Rolls pastry and tea leaves, and fills tarts for the oven.
+sugar-boiler: Boils beets into syrup and pulp, syrup into sugar, and makes caramel and jam.
+glasshouse: Grows cocoa pods or vanilla from compost and water. Slow, so build several.
+roaster: Roasts cocoa, hazelnuts and washed coffee beans.
+conche: Rolls roasted cocoa, sugar and skimmed milk into melted chocolate.
+chocolatier: Makes pralines from caramel, nuts and melted chocolate, and packs them into boxes.
+import-store: Buys raw ingredients with coins. Choose a delivery of tea leaves, coffee cherries or other supplies. Each order takes a minute.
+export-store: Sells finished foods in bulk for a better price than the market stall.
+hen-house: Turns wheat and water into eggs.
+stand-mixer: Mixes batter from eggs, flour, sugar, butter and skimmed milk. Also whips vanilla cream. Both come out through a pipe.
+tunnel-oven: Bakes four times as fast as a brick oven. The only oven that can bake sponge cake.
+decorating-table: Builds the Banquet Cake from sponge, jam, vanilla cream and melted chocolate.
+grand-banquet: Serve 15 courses at each of four sittings in any order. Switch to Coffee and tea for five closing rounds. Allow three stove engines for the table alone.
+samovar: Steeps fresh or rolled tea. Feed water to the first inlet and milk to the second for milk tea.
+espresso-bar: Grinds roasted beans for each shot. Pipe in water first and use the other inlet for the flavouring.
+conveyor: Moves items. Each side of the canvas is its own lane.
+cellar-chute: Takes a conveyor under the floor and up again. Place one end, then the other.
+sorting-gate: Splits or joins two conveyors. Click it to set a filter or a preferred side.
+marble-conveyor: Moves items twice as fast as a canvas conveyor.
+marble-chute: Takes a marble conveyor under the floor, and reaches further than the canvas one.
+marble-gate: Splits or joins two marble conveyors. Click it to set a filter or a preferred side.
+tongs-arm: Moves items between conveyors, crates and machines. Needs no fuel or power. Moves about 50 items a minute, so give busy machines two.
+ladle-arm: Reaches two tiles in each direction. The copper ladle can carry items over a conveyor or another arm. Needs no fuel or power.
+quick-tongs: Moves items much faster than the tongs arm. Runs on line power.
+produce-crate: A small crate for storing items.
+pantry-cupboard: Stores three times as much as a produce crate in the same space.
+copper-pipe: Carries water, milk, cream, chocolate and other liquids.
+cellar-pipe: Takes a pipe under the floor, so you can walk and build over it.
+copper-vat: Stores 25,000 units of one liquid.
+line-post: Carries line power from the engines to nearby machines and to the next post.
+lantern: Lights the area around it at night. Runs on line power.
+brew-kettle: Boils malt and water into wort for ale. The spent grain that is left burns well, and cows eat it.
+fermenting-tub: Turns sweet liquids into ale, cider, wine or wash with a jar of sourdough starter. Slow, but needs no power.
+fruit-press: Presses apples or grapes into must. Take the pomace away too, or the press stops.
+barrel-cellar: Ages cider, rum and liqueur in oak. Send clay jugs for cider and glass bottles for rum or liqueur.
+pot-still: Splits beet wash into raw spirit and tails. Run the tails through a still again, and take the compost away, or the still stops.
+vineyard: Grows grapes from compost and water, and gives some firewood.
+riddling-rack: Turns still wine, raw spirit, sugar and another jar of starter into Valley Sparkling, inside the bottle.

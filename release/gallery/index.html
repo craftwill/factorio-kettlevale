@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Three animated scenes from Kettlevale, a food and farming overhaul for Factorio.">
+<title>Kettlevale · In the valley</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f1e2;color:#273f34;font:16px/1.5 Georgia,serif}
+main{width:min(90%,920px);margin:clamp(28px,6vh,80px) auto}
+header,nav,footer{display:flex;align-items:center;gap:16px}
+header{justify-content:space-between;padding-bottom:16px;border-bottom:1px solid #a9aa91}
+strong{display:flex;align-items:center;font-size:27px;letter-spacing:-1px;gap:10px}
+svg{width:31px;height:36px;color:#af562b}
+.portal,nav,footer{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+a.portal{padding:11px 15px;background:#294936;color:#fffaf0;border-radius:5px;text-decoration:none;text-align:center;letter-spacing:.05em}
+a.portal:hover,a.portal:focus-visible{background:#924222}
+nav{justify-content:center;margin:26px 0 20px;gap:clamp(16px,5vw,56px)}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a[aria-current],a:hover{color:#a54323;border-color:currentColor}
+figure{margin:0}
+.scene{position:relative;overflow:hidden;aspect-ratio:2;border-radius:6px;background:#435331;box-shadow:0 2px 6px #31290e24}
+img,canvas{width:100%;height:100%;display:block}
+canvas{position:absolute;inset:0}
+[hidden]{display:none}
+figcaption{text-align:center;margin:22px 0 29px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.1;letter-spacing:-.045em;font-weight:normal;margin:0 0 10px}
+p{margin:0 auto;max-width:48ch;color:#554d40;font-size:clamp(17px,2vw,20px);text-wrap:balance}
+footer{border-top:1px solid #a9aa91;padding-top:18px;justify-content:space-between}
+button{color:inherit;background:none;border:0;font:inherit;text-transform:inherit;letter-spacing:inherit;padding:8px 0;cursor:pointer}
+button:hover{color:#a54323}
+@media(max-width:520px){a.portal{font-size:10px;padding:10px}header{gap:6px}nav,footer{font-size:11px;letter-spacing:.04em}nav{justify-content:space-between}strong{font-size:23px;gap:5px}svg{width:25px}}
+@media(max-width:365px){a.portal{padding:11px 7px;letter-spacing:.01em;font-size:9px;white-space:nowrap}strong{font-size:21px}}
+</style>
+<main>
+  <header>
+    <strong><svg viewBox="0 0 32 36" fill="currentColor" aria-hidden="true">
+      <path d="M16 16Q8 9 16 0Q24 9 16 16M14 23Q2 22 2 10Q13 10 14 23M18 23Q19 10 30 10Q30 22 18 23M14 33Q2 32 2 21Q13 21 14 33M18 33Q19 21 30 21Q30 32 18 33M15 16h2v20h-2z"/>
+    </svg>Kettlevale</strong>
+    <a class="portal" href="https://mods.factorio.com/mod/kettlevale" aria-label="View Kettlevale on the Factorio Mod Portal">Factorio Mod Portal <span aria-hidden="true">&#8599;</span></a>
+  </header>
+  <nav aria-label="Scenes">
+    <a href="#bakery" aria-current="page">The bakery</a>
+    <a href="#cake">Cake table</a>
+    <a href="#cider">The cellar</a>
+  </nav>
+  <figure>
+    <div class="scene"><img src="bakery.gif?v=0.4.9" width="720" height="360" alt="Millstone, trough and brick oven beside a conveyor of fresh bread."><canvas hidden width="720" height="360" aria-hidden="true"></canvas></div>
+    <figcaption aria-live="polite"><h1>Country Loaf</h1><p>Grind the wheat, feed the starter and fire the brick oven with the bran left over from milling.</p></figcaption>
+  </figure>
+  <footer><button type="button">Ⅱ &nbsp; Pause</button><a href="bakery.gif">Open GIF ↗</a></footer>
+</main>
+<script>
+const scenes={
+  bakery:['Country Loaf','Grind the wheat, feed the starter and fire the brick oven with the bran left over from milling.','Millstone, trough and brick oven beside a conveyor of fresh bread.'],
+  cake:['Banquet Cake','Pipe chocolate across the grass and bring sponge, cherry jam and vanilla cream to the decorating table.','Copper pipes connect the chocolate conche, grand mixer and cake table.'],
+  cider:['Cellar Cider','Press the apples, ferment the juice and leave a few barrels to rest in the cool of the cellar.','Apple press, fermenting tub and stone cellar beside a belt carrying cider jugs.']
+}
+const get=s=>document.querySelector(s)
+const img=get('img'), still=get('canvas'), button=get('button'), reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let paused=reduce.matches
+function playback(){
+  if(paused && img.naturalWidth)still.getContext('2d').drawImage(img,0,0)
+  still.hidden=!paused
+  img.style.opacity=paused?0:1
+  button.textContent=paused?'▶  Play':'Ⅱ  Pause'
+}
+function select(){
+  const key=Object.hasOwn(scenes,location.hash.slice(1))?location.hash.slice(1):'bakery'
+  const [title,note,alt]=scenes[key]
+  get('h1').textContent=title
+  get('p').textContent=note
+  img.alt=alt
+  const src=key+'.gif?v=0.4.9'
+  get('footer a').href=src
+  for(const link of document.querySelectorAll('nav a')){
+    if(link.hash==='#'+key)link.setAttribute('aria-current','page')
+    else link.removeAttribute('aria-current')
+  }
+  if(img.getAttribute('src')!==src)img.src=src
+  playback()
+}
+button.onclick=()=>{paused=!paused;playback()}
+reduce.onchange=()=>{paused=reduce.matches;playback()}
+img.onload=playback
+window.onhashchange=select
+select()
+</script>
+</html>

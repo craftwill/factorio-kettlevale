@@ -1,0 +1,17 @@
+ft = { G = "__kettlevale__/graphics/", design = require("prototypes.design"), art = require("prototypes.art") }
+ft.hide = require("prototypes.hide")
+ft.hide.snapshot() -- before anything of ours exists
+require("prototypes.lib")
+require("prototypes.items")
+require("prototypes.machines")
+require("prototypes.carry")
+require("prototypes.recipes")
+require("prototypes.decor")
+require("prototypes.techs")
+require("prototypes.ground")
+require("prototypes.world")
+require("prototypes.tips")
+require("prototypes.vale")
+require("prototypes.pip")
+require("prototypes.acoustics")
+require("prototypes.valley_music")

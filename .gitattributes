@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# The playable folder is also the exact input to the release ZIP.
+mod/kettlevale/** -text
+*.png binary
+*.jpg binary
+*.gif binary
+*.ogg binary

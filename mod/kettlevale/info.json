@@ -1,0 +1,12 @@
+{
+  "name": "kettlevale",
+  "version": "0.4.9",
+  "title": "Kettlevale",
+  "author": "craftwill",
+  "homepage": "https://github.com/craftwill/factorio-kettlevale",
+  "factorio_version": "2.1",
+  "description": "A whole new game about food. Bake bread, keep cows, melt chocolate and serve the Grand Banquet. Replaces every item, machine, technology and the world.",
+  "migrates_from": ["farmtorio"],
+  "dependencies": ["base >= 2.1.12", "! space-age", "! quality", "! recycler", "! elevated-rails", "! farmtorio"]
+}
+

@@ -1,0 +1,165 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.4.9
+Date: 2026-12-26
+  Bugfixes:
+    - The millstone now supports the grain hopper from the sides, leaving the wheat clear of the timber frame.
+    - The cellar tap now drips straight into the bowl. Each drop sinks and leaves a ripple before the next one forms.
+    - Improved the transfer of research and queued technologies when opening farms from the private build.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.8
+Date: 2026-12-26
+  Bugfixes:
+    - Restored normal brightness across the ten animated main menu scenes.
+    - Pip can collect marked machines during a craft, with fuel burning or with fluid inside. The usual mining rules apply to their contents.
+    - Pip can reach a marked building from a corner or over a neighbour and keeps working near your character while you use map view.
+    - Large cuts no longer lose turns to the same blocked orders.
+  Changes:
+    - The mod now uses the name kettlevale. Back up your old farm and switch from the previous build to Kettlevale in a single load.
+    - The Tea break description now separates the two new recipes from the gathering bonus.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.7
+Date: 2026-12-26
+  Features:
+    - Ten working Kettlevale factories now play behind the main menu with slow camera moves. The still picture remains available with menu simulations disabled.
+    - Import store research now lets you order 20 tea leaves for 180 coins or 20 coffee cherries for 360 coins. Each shipment takes one minute.
+  Graphics:
+    - Drops form at the cheese press and cellar taps, fall quickly and disappear into the liquid. Updated the fruit press and vineyard drippers too.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.6
+Date: 2026-12-26
+  Balancing:
+    - The market no longer buys firewood, wheat or raw apples. Mill wheat into flour and bran or use apples in cider and tarts.
+    - Kept all other stall payouts, export rewards and import prices unchanged.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.5
+Date: 2026-12-26
+  Changes:
+    - Pip collects up to ten matching pieces of equipment or garden path tiles on a removal trip. Stored items come home as well.
+  Graphics:
+    - The Pip button now rests in dark grey whether Pip is on or off.
+    - Added working poses to 26 machines for a minimum of 15 frames per second. Every cycle keeps its original duration.
+    - Warm grit and smaller patches of lichen soften the joins between garden flagstones.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.4
+Date: 2026-12-26
+  Features:
+    - Click Pip beside the top-left goal to send the mouse home or call it back. Right-click to switch between helping and following.
+    - Pip collects marked equipment, crates and paths, returning stored items and leaving scenery alone.
+  Changes:
+    - Pip waits nearby until you move eight tiles away. Work runs are 40 percent slower and cross open ground in a straight line.
+  Bugfixes:
+    - Pip can escape from between buildings and return with the carried stack.
+    - Rotating a ghost no longer loses its order. A few flowers or pebbles no longer block a row of belts.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.3
+Date: 2026-12-26
+  Features:
+    - Pip the bakehouse mouse follows you and delivers up to ten matching items to nearby ghosts.
+    - Use the deconstruction planner on empty machines and garden paths. Pip leaves trees and decorations alone.
+    - Choose Follow and build, Follow only or Stay home in your per-player mod settings.
+  Graphics:
+    - Lowered the rear pipe caps on nine machines, including the brew kettle.
+    - The Valley Ale mug now has a golden ear of barley.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.2
+Date: 2026-12-26
+  Sounds:
+    - A handful of small coins jingles when you move a stack. One coin drops into the rest at the end of a sale.
+  Graphics:
+    - Retained the original working speed of each machine while preparing additional animation frames.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 2026-12-25
+  Features:
+    - Harvest wild tea in the east and coffee cherries in the west. Both fields have map pins, including on existing farms.
+    - Steep six teas in a samovar and serve six coffees from a twin-lever espresso bar. Drink them, trade them or offer them at a tasting table.
+    - Nine new technologies reward gathering, hand crafting, carrying and inserter capacity.
+    - After the four original sittings, choose Coffee and tea for five short rounds. Finished banquets keep their victory.
+  Sounds:
+    - Small coins shuffle in your hands and a quiet tinkle marks each completed sale at the market.
+    - Added Turn of the Mill and Two Cups by the Window to the valley and main menu. Each adds three changing parts over a harp or piano foundation.
+    - Added recorded harvests, handling, drinking and machine sounds for the two new branches.
+  Graphics:
+    - Matched straight conveyors to the moving faces of all eight bends in both materials.
+    - Softened square edges in the springs and darkened roasted coffee in the roaster.
+  Changes:
+    - Planks burn in the same machines as firewood. Two planks give 3 MJ, compared with 4 MJ for the original wood.
+    - Keep completed and partly paid tastings. Research After-dinner service before the new round.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.4
+Date: 2026-12-25
+  Graphics:
+    - Rebuilt the brick oven dome and joined its arch to the firebox. The cold oven, fire, loaves and inventory icon share the new brickwork.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.3
+Date: 2026-12-25
+  Sounds:
+    - Each dish and drink now has five sounds of its own, from a crackling loaf to a popping champagne cork.
+    - The main menu plays only the songs of Kettlevale.
+  Changes:
+    - Underfloor pipes reach five tiles farther. Canvas and marble underfloor conveyors both reach three tiles farther.
+    - Completed research stays complete. Partly paid tastings keep their progress, with any new prerequisite queued first.
+  Balancing:
+    - Import store, Marble conveyors, Full trays and Cake decorating now use ale, cider, rum and cherry liqueur respectively. Each tasting is smaller.
+    - The Grand Banquet takes 140 of each dish and each cellar drink to research. The four menus are unchanged.
+    - The guide teaches liqueur before the first cake and includes drinks spent on the final research in its totals.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.2
+Date: 2026-12-25
+  Sounds:
+    - Gather wheat, kitchenware, stone, timber, salt and beets by ear. Trees and ruins have their own clearing sounds.
+    - The two gatherers now turn a wooden reel and rake the ground.
+    - All inventory items have pickup, movement and drop sounds chosen for their materials.
+    - Buildings, transport pieces and garden decorations have placement and removal sounds. Entities also have turning sounds. Long rows use quiet, varied contacts.
+    - Belts, arms, pipes, pumps, stores and workshops run with their own recorded sounds. No machine sounds like the original game any more.
+  Changes:
+    - Far less smoke. Thin, pale wisps of wood smoke fade within three seconds.
+  Bugfixes:
+    - Smoke and firelight stay at the chimney and the hearth when a machine is turned.
+    - Holding a pipe in alt mode shows the connected pipe network.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.1
+Date: 2026-12-25
+  Changes:
+    - Welcome to Kettlevale! The mod and the valley share a name. Existing farms keep their progress.
+    - Wild apple trees give two apples and three firewood once. A garden apple tree is a movable decoration.
+    - Eat an apple to walk 10% faster for 30 seconds. Another bite refreshes the timer. Apples have five new crunch sounds and do not count as dishes.
+    - The food tab is now called Pantry.
+  Bugfixes:
+    - Restored the gentle spring ripples from 0.2.1 alongside the new music and kitchen sounds.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.0
+Date: 2026-12-25
+  Features:
+    - Six original pieces follow the farm, dusk and the last sitting. Three instrumental parts change at phrase boundaries.
+    - Seventeen sounds now combine field recordings and room reflections. Seven machines have longer loops. Every short sound has five takes.
+    - Kettlevale pauses between pieces. The main menu keeps its own music. Recording sources and licences are in SOUND-CREDITS.txt.
+  Compatibility:
+    - Existing 0.2.0 farms keep their progress. No recipe, balance, tutorial or graphics changes.
+---------------------------------------------------------------------------------------------------
+Version: 0.2.1
+Date: 2026-12-25
+  Bugfixes:
+    - Fixed rapid back-and-forth shaking in shallow and deep spring water.
+---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2026-12-25
+  Features:
+    - Hear real fires, kitchen tools, farm animals and the valley. Recording credits are in SOUND-CREDITS.txt.
+    - Start beside an abandoned kitchen. Clear it for no loot or build over it. Watch for bees, butterflies, birds and fireflies.
+    - A small sign identifies a blocked output. Turn it off in map settings.
+    - Click a resource in the guide to find it on the map. Check supplies for the remaining banquet courses in phase four.
+    - Celebrate four signature dishes, earn twelve achievements and see the farm's totals at the last sitting.
+  Compatibility:
+    - Existing farms keep their progress and buildings. The abandoned kitchen appears only on new farms.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-25
+  Features:
+    - Bake Country Loaves, fill Orchard Tarts, pack Praline Boxes and decorate Banquet Cakes across four phases.
+    - Gather six wild resources in Kettlevale and build a kitchen with 51 buildings and 49 technologies.
+    - The 115 production and construction recipes are joined by 46 trade recipes, five garden recipes and four banquet sittings.
+    - Trade surplus food for coins at the market, export by the crate or import scarce ingredients.
+    - Brew Valley Ale, age Cellar Cider and Beet Rum, blend Cherry Chocolate Liqueur and bottle Valley Sparkling.
+    - Follow 67 short tutorial steps with research prompts and nine kitchen lessons. Click the header to fold the panel or a machine icon to open Factoriopedia.
+    - Serve 15 courses at each of four sittings to win the Grand Banquet.
